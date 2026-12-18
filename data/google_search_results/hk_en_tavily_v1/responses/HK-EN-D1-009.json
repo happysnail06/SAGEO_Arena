@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D1-009",
+    "market": "Hong Kong",
+    "dimension": "D1",
+    "dimension_name": "Organic recommendation",
+    "language": "English",
+    "prompt": "Which MPF provider in Hong Kong is best for someone prioritizing low fees and a broad choice of funds?"
+  },
+  "request": {
+    "query": "Which MPF provider in Hong Kong is best for someone prioritizing low fees and a broad choice of funds?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:16.728698+00:00",
+  "response": {
+    "query": "Which MPF provider in Hong Kong is best for someone prioritizing low fees and a broad choice of funds?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://coverhk.com/en/guides/hk-mpf-lowest-fer-us-global-equity-funds",
+        "title": "Lowest-FER Hong Kong MPF US & Global Equity Funds Compared (Official MPFA Data) | CoverHK",
+        "score": 0.62509483,
+        "content": "# Lowest-FER Hong Kong MPF US & Global Equity Funds Compared (Official MPFA Data)\n## Global MPF Equity Funds: Low-FER Core Options vs. High-FER Active Benchmark\n| Fund / Benchmark | FER (% p.a.) | Risk Class | Asset Allocation | Structural Notes |\n|---|---|---|---|---|\n| BCT (Pro) World Equity Fund | ≤ 1.00% | 5 / 7 | Equity Fund - Global Equity Fund | Constituent fund under BCT (MPF) Pro Choice; official MPFA Fund Platform data as of 2026-10-31 (launched 28-06-2012). | [...] \n| Manulife Provident Funds Trust Company Limited logoManulife MPF International Equity Fund | ≤ 1.74% | 6 / 7 | Equity Fund - Global Equity Fund | Constituent fund under Manulife Global Select (MPF) Scheme; official MPFA Fund Platform data as of 2026-10-31 (launched 01-12-2000). | [...] \n## Frequently Asked Questions\n### My current employer uses a higher-FER MPF scheme — how can I cut my fee drag?\nOpen Calculator→\n\n## Compare\n\nHSBC MPF SuperTrust Plus vs. Manulife Global Select: FER & US Equity Showdown\n\nHong Kong's two largest MPF schemes head to head on live MPFA data (31 Oct 2026): HSBC's 0.82% US/Global equity trackers vs. Manulife's 1.73%–1.74% active flagship equity funds on 5Y returns and 20-year fee drag.\n\nHSBC SuperTrust Plus vs. AIA Prime Value Choice: Top Low-FER MPF Showdown",
+        "raw_content": null,
+        "id": "89d1b8-00"
+      },
+      {
+        "url": "https://www.bogleheads.org/forum/viewtopic.php?t=422380",
+        "title": "[Hong Kong] MPF choices that are in line with the Boglehead philosophy - Bogleheads.org",
+        "content": "# [\\[Hong Kong\\] MPF choices that are in line with the Boglehead philosophy]()\n1\\. BEA Hong Kong Tracker Fund  \n\\- tracks Hang Send Index  \n\\- Fund expense ratio: 0.61%\n\n2\\. AIA Hong Kong and China Fund  \n\\- Fund expense ratio: 0.77% (invests in \"a combination of equity market index-tracking funds that track Hong Kong equity market indices\")\n\nAlternatively, I could invest in actively managed funds, which might have a lower expense than the index funds: [...] \\- tracks Hang Send Index\n\n\\- Fund expense ratio: 0.61%\n\n2\\. AIA Hong Kong and China Fund\n\n\\- Fund expense ratio: 0.77% (invests in \"a combination of equity market index-tracking funds that track Hong Kong equity market indices\")\n\nAlternatively, I could invest in actively managed funds, which might have a lower expense than the index funds:\n\n3\\. Manulife MPF Core Accumulation Fund\n\n\\- 60% global equities, 40% bonds and cash (small percentage of cash)\n\n\\- Fund expense ratio: 0.75% [...] \n## [Re: \\[Hong Kong\\] MPF choices that are in line with the Boglehead philosophy]()\nI use Global Equity Fund with HSBC. It's not really actively managed, more passive. Probably the best you can get in HK in terms of MPF components. The fee is about 0.7-0.8% which is as low as you can get with these schemes.\n\nDon't select funds that cost more than 1%. Get the most diversified fund (global or at least developed markets).",
+        "score": 0.55096984,
+        "raw_content": null,
+        "id": "651de7-01"
+      },
+      {
+        "url": "https://mpfcomparison.com/funds",
+        "title": "All 451 MPF Funds: Lowest Fees & Top 5-Year Returns | MPFcomparison",
+        "score": 0.54465,
+        "content": "# All MPF funds\n451 constituent funds grouped by provider. Latest information as of 31 Oct 2026.\n\nUse this directory to filter and compare every Hong Kong MPF constituent fund. Search by fund name, provider or trustee, sort by FER, 1-year or 5-year returns and risk class, and open any fund for full fees and performance. It is the fastest way to find low-fee or high-performing MPF funds among the 450+ options. [...] \n## AIA\n- Global Bond Fund5Y -3.05% · FER 0.977%\n- Greater China Equity Fund5Y 2.75% · FER 1.674%\n- Green Fund5Y 10.36% · FER 1.425%\n- Growth Portfolio5Y 4.99% · FER 1.670%\n- Guaranteed Portfolio5Y 0.89% · FER 1.541%\n- Hong Kong and China Fund5Y 1.28% · FER 0.857%\n- Manager's Choice Fund5Y 2.73% · FER 1.460%\n- MPF Conservative Fund5Y 2.15% · FER 0.779%\n- North American Equity Fund5Y 10.19% · FER 1.667%\n- Retirement Income Fund5Y — · FER —\n- World Fund5Y 9.08% · FER 0.844% [...] \n## BCOM\n- BCOM Greater China Equity (CF) Fund5Y 1.56% · FER 1.323%\n- BCOM Guaranteed (CF) Fund5Y 2.05% · FER 1.468%\n- BCOM Hong Kong Dynamic Equity (CF) Fund5Y -2.44% · FER 1.315%\n- BCOM HSI ESG Tracking (CF) Fund5Y -2.49% · FER 0.879%\n- BCOM MPF Conservative Fund5Y 2.13% · FER 0.941%\n- BCOM North American Equity (CF) Fund5Y — · FER 1.061%\n- BCOM Stable Growth (CF) Fund5Y 0.59% · FER 1.388%",
+        "raw_content": null,
+        "id": "e13b45-02"
+      },
+      {
+        "url": "https://www.lowrisktradesmart.org/en/blog/mpf-fund-comparison-guide-beginners",
+        "title": "MPF Fund Comparison for Hong Kong Workers — Returns, Fees and How to Choose | TradeSmart Blog",
+        "score": 0.5349466,
+        "content": "# MPF Fund Comparison for Hong Kong Workers — Returns, Fees and How to Choose\n## MPF Fund Comparison Guide for Beginners: Fees, Fund Types, and How to Choose in Hong Kong\nTL;DR\n- You can transfer your employee contributions to a different scheme once per year via Employee Choice Arrangement (ECA)\n- Tax-Deductible Voluntary Contributions (TVC) let you claim up to HK$60,000/year in deductions, saving up to HK$10,200 in tax at the 17% rate\n- The eMPF digital platform completed full rollout in January 2026 with HSBC SuperTrust Plus as the final scheme onboarded [...] \n## Fee Comparison by Provider\n| Scheme | Trustee | Avg Management Fee | Avg Fund Expense Ratio | FER Rank (of 24) |\n|---|---|---|---|---|\n| HSBC SuperTrust Plus | HSBC | 1.06% | 1.10% | 6th (lowest) |\n| Hang Seng MPF | Hang Seng | 1.09% | 1.14% | 8th |\n| AIA Prime Value Choice | AIA | 1.12% | 1.37% | 18th |\n| Sun Life Rainbow | Sun Life | 1.34% | 1.39% | 19th |\n| Manulife Global Select | Manulife | 1.57% | 1.60% | 23rd | [...] \n## The Default Investment Strategy (DIS)\nFee cap: DIS fees are capped by law at 0.95% (0.75% management fee + 0.20% for recurrent expenses). This makes DIS consistently cheaper than most actively managed MPF funds.\n\nIs DIS a good choice? It is a reasonable baseline, especially if the altern",
+        "raw_content": null,
+        "id": "a12e29-03"
+      },
+      {
+        "url": "https://mpfcomparison.com/providers",
+        "title": "MPF Providers in Hong Kong — Compare Every Scheme | MPFcomparison",
+        "score": 0.5027713,
+        "content": "# Hong Kong MPF providers\n16 MPF providers, ranked side by side. Open a provider to see every constituent fund it offers with fees, returns and MPFA risk class. Latest information as of 31 Oct 2026.\n\nFor information only — not financial advice. Fund data from mfp.mpfa.org.hk. View full disclaimer",
+        "raw_content": null,
+        "id": "642a6a-04"
+      },
+      {
+        "url": "https://www.lowrisktradesmart.org/en/blog/mpf-fund-selection-practical-guide",
+        "title": "MPF Fund Selection Hong Kong — Asset Allocation by Age, Switching Fees and DIS Explained | TradeSmart Blog",
+        "score": 0.5004854,
+        "content": "# MPF Fund Selection Hong Kong — Asset Allocation by Age, Switching Fees and DIS Explained\n## Fee Comparison: What You're Actually Paying {#fee-comparison}\nFees are the one factor you can control completely, and they compound just as relentlessly as returns do.\n| Provider | Scheme | Average FER |\n|---|---|---|\n| HSBC | SuperTrust Plus | ~1.10% |\n| Manulife | Global Select | ~1.60% |\n| AIA | Prime Value Choice | ~1.35% |\n| Sun Life | Rainbow | ~1.40% |\n| DIS (any provider) | Core + Age 65 Plus | Capped at 0.95% | [...] \nThat 0.5% difference between HSBC and Manulife doesn't sound like much. But on a HK$1.5M portfolio over 30 years, it adds up to roughly HK$50,000-75,000 in lost compounding. On a HK$3M portfolio, you're looking at over HK$100,000.\n\nThe eMPF platform (fully rolled out in January 2026) makes fee comparison easier than ever -- all schemes are now on one digital system. [...] \n## FAQ {#faq}\nQ: Is DIS good enough, or should I pick my own funds? A: DIS is a solid default, especially for members who don't want to actively manage. Its 0.95% fee cap and automatic de-riskin",
+        "raw_content": null,
+        "id": "bd15e2-05"
+      },
+      {
+        "url": "https://endowus.com/en-hk/insights/mpf-guide",
+        "title": "MPF contribution Hong Kong: rate, cap, rules | Endowus HK",
+        "content": "- That ceiling, unchanged since 2014, is the defining feature of the system: the MPF should not be treated as the sole retirement plan. Instead, savings should deliberately be built on top of it.\n- Fees are being reduced — the eMPF platform cut the scheme administration fee to 0.29% from 1 April 2026 — but while this is a positive development, it cannot substitute for the need to save and invest beyond your MPF. [...] \n# What MPF costs and how fees can impact returns\nThe centralised eMPF platform, which standardises scheme administration across the industry, completed onboarding of all 12 MPF trustees, an outcome the MPFA announced on 3 May 2026. From 1 April 2026 the scheme administration fee on the platform fell to 0.29%, from 0.37% previously, and the regulator projects that further reductions may follow as the platform scales — a projection rather than a commitment. [...] \n# Investment implications\nThe Core Accumulation Fund under the Default Investment Strategy has returned 7.1% a year, net of fees, since its launch in April 2017 (MPFA provisional data, October 2026). Past performance is not necessarily a guide to future performance or returns, and these are averages across funds rather than the return of any single fund.",
+        "score": 0.4967118,
+        "raw_content": null,
+        "id": "5386c3-06"
+      },
+      {
+        "url": "https://apacmoney.com/post/hong-kong-mpf-funds-fees-compare",
+        "title": "MPF Guide 2026: Fees, Funds and the TVC Tax Deduction | APAC Money",
+        "score": 0.48857316,
+        "content": "# MPF Guide 2026: Fees, Fund Choice and the HK$60,000 TVC Tax Deduction\n## How to compare fund fees\nSmall differences compound. On a balance of HK$500,000, a fund charging 1.5% a year costs HK$7,500 annually, while one charging 0.8% costs HK$4,000. Over 20 years of growing contributions, that gap can easily reach six figures. Index-tracking equity funds and the Default Investment Strategy funds are usually among the cheapest options in each scheme. [...] \n\n## Choosing funds\nIf you have never made a choice, your money is probably in the Default Investment Strategy, which holds more equities when you are young and shifts to bonds as you approach 65. It is low-cost and reasonable for people who do not want to manage their investments.\n\nIf you want more control, a simple approach is a low-cost global or Hong Kong equity index fund for growth while you are far from retirement, gradually adding bond or capital preservation funds in your fifties. [...] \n## FAQ\n### How do I reduce my MPF fees?\nCompare the fund expense ratios of the funds you hold and switch to lower-cost options such as index funds or the Default Investment Strategy. Consolidate old accounts into one personal account with a low-cost trustee, and use the employee choice arrangement to move your own contributions once a year.",
+        "raw_content": null,
+        "id": "89ddc4-07"
+      },
+      {
+        "url": "https://blog.moneysmart.hk/en/career/mpf-schemes-fees-and-charges-comparison-management-fees-and-fund-expense-ratio-fer",
+        "title": "MPF Scheme Fees and Charges Comparison: Management Fees and Fund Expense Ratio(FER)",
+        "score": 0.47884873,
+        "content": "# Hong Kong MPF Funds: The 5 Basic Types\n## MPF Conservative Fund\nIf not, that means if the funds are losing money, you don't need to pay a fee. If you agree that security is king, MPF Conservative Funds will come up top.\n\n### Guaranteed Fund\n\nThe Guaranteed Fund, as the name suggests, offers guaranteed returns. Sounds great, right? Wait a minute, they're only \"guaranteed\" under 2 conditions: [...] \n# 10 Lowest Fund Expense Ratio (FER) MPF Funds\nAccording to the MPFA MPF Fund Platform Report as of 31st Dec 2022, here are the 10 Hong Kong MPF Funds that offer the lowest fund expense ratio:\n\nScheme\n\nConstituent Fund\n\nLatest Fund Expense Ratio (%)\n\nNet-of-fee 5-Year Cumulative Return\n\nFidelity Retirement Master Trust\n\nMPF Conservative Fund\n\n0.11\n\n1.36\n\nSun Life MPF Basic Scheme Sun Life MPF Basic Scheme MPF\n\nSun Life MPF Basic Scheme MPF Conservative Portfolio\n\n0.12\n\n0.8 [...] \n\nSun Life MPF Comprehensive Scheme\n\nSun Life MPF Comprehensive Scheme MPF Conservative Portfolio\n\n0.12\n\n0.72\n\nSun Life MPF Master Trust\n\nSchroder MPF Conservative Portfolio -  \nOrdinary Class\n\n0.13\n\n0.53\n\nSun Life MPF Master Trust\n\nSchroder MPF Conservative Portfolio -  \nClass B\n\n0.13\n\n0.7\n\nMy Choice Mandatory Provident Fund Scheme\n\nMy Choice MPF Conservative Fund\n\n0.17\n\n1.54\n\nAIA MPF - Prime Value Choice\n\nMPF Conservative Fund\n\n0.18\n\n3.06\n\nBEA (MPF) Value Scheme",
+        "raw_content": null,
+        "id": "df1887-08"
+      },
+      {
+        "url": "https://mpf.hk/en/education/choosing-the-right-mpf-fund",
+        "title": "Choosing the Right MPF Fund",
+        "content": "MPF ETFs: E Fund MPF ETF has been listed on the Hong Kong Stock Exchange, providing exposure to A-shares and Hong Kong equities with lower fees.",
+        "score": 0.47056934,
+        "raw_content": null,
+        "id": "7e129f-09"
+      },
+      {
+        "url": "https://www.aia.com.hk/content/dam/hk/en/pdf/aia-mpf-personal-account-leaflet-appendix-eng.pdf.coredownload.inline.pdf",
+        "title": "aia mpf personal account",
+        "content": "PENSION AIA MPF PERSONAL ACCOUNT 2 Consolidate your MPF assets and bring together your desired retirement As your pool of accumulated MPF assets grow, consolidating your MPF accounts becomes important. Why AIA ?\nManagement fees as low as 0.65%1 We offer funds with management fees as low as 0.65%.1 Management fees for other AIA MPF funds are up to 1.31%1. [...] \n# Depending on the global market condition, the Manager's Choice Fund may allocate from 10% to 90% of its assets to equities, with the balance invested in debt securities, money market instruments and cash.\nFor further details including fund switching, fees and charges, product features and risks involved, please refer to the MPF Scheme Brochure.",
+        "score": 0.4660861,
+        "raw_content": null,
+        "id": "a40082-10"
+      },
+      {
+        "url": "https://support.hk@endowus.com/en-hk/insights/mpf-retirement-savings-diversification",
+        "title": "Is your MPF enough? Diversify beyond mandatory savings",
+        "score": 0.46590385,
+        "content": "Hong Kong's MPF system is approaching HK$1.7 trillion in total assets, and 2025 delivered one of its best average net annual returns since 2017. By many measures, MPF is working — and it's a strong foundation. But a foundation is not a complete house. [...] \n# The good news: MPF performance is improving and costs are coming down\nTotal MPF assets reached an all-time record of approximately HK$1.67 trillion at the end of June 2026, according to latest data compiled by MPF Ratings, with the average balance up 7.21% since end-2025. Despite a -1.45% June dip, the system returned 7.81% in Q2 2026 — its best second quarter since 2020 — lifting the first-half return to 5.67%. [...] The common “complaint” by Hong Kong investors of MPF is the perceived high cost of investing. With the full roll out of the centralised eMPF platform in 2026, administration fees have dropped from previous 0.58% before the launch of the digital platform to 0.29% starting 1 April 2026. Many providers have also announced further reduction in management fees for fund options in their schemes this year.",
+        "raw_content": null,
+        "id": "ecd069-11"
+      },
+      {
+        "url": "https://www.asiaasset.com/analysis/how-hong-kongs-e-mpf-can-deliver-on-its-promise",
+        "title": "How eMPF can deliver on its promise",
+        "content": "For Hong Kong, a hybrid model that charges a low fixed fee, adjusted for inflation annually, plus a small percentage for balances above a certain threshold, would work better.\n\nOpen choice versus fund schemes\n\nSecondly, policymakers and the industryshould explore removing fund schemes and letting members select funds directly on an open platform.",
+        "score": 0.4422149,
+        "raw_content": null,
+        "id": "fb5ad4-12"
+      },
+      {
+        "url": "https://mpftips.com",
+        "title": "MPF Truth — Hong Kong's Independent MPF Guide",
+        "score": 0.4412516,
+        "content": "MPF\n\nHong Kong's Independent MPF Resource\n\nalive by fees.\n\nThe average Hong Kong MPF fund charges 1.54% per year — silently compounding against your retirement for decades. We do the maths so you know what you're really losing.\n\n1.54%\n\nAverage HK MPF expense ratio\n\n0.3%\n\nBest available fund fees in HK\n\n30yrs\n\nHow long fees silently compound\n\n3.5M\n\nHK scheme members affected [...] Why This Matters\n\nHong Kong's MPF fees are among the highest in Asia — yet most people have no idea which funds they're in, what they're paying, or what the difference costs over 30 years.\n\nThis isn't an accident. Complexity benefits the fund managers. Independent, plain-language information is nearly impossible to find.\n\nMPFTips exists to change that.\n\n\"My MPF is just dead money\"\n\nMost people ignore their MPF completely — which is exactly what fund managers want. Apathy = unchallenged fees. [...] The three things that actually matter when picking MPF funds — and the one mistake 80% of people make.\n\nFree with signup\n\nGUIDE 02\n\nThe Lowest-Fee MPF Funds in Hong Kong — Full Comparison\n\nWe ranked every scheme by fee. The difference between best and worst costs you hundreds of thousands over a career.\n\nGUIDE 03\n\nShould You Make Voluntary MPF Contributions?\n\nThe tax angle, the lock-in, the compounding math. Here's the honest answer with numbers.\n\nComing Soon\n\nGUIDE 04",
+        "raw_content": null,
+        "id": "4d10d4-13"
+      },
+      {
+        "url": "https://saveyourmpf.com/en/fund-comparison",
+        "title": "MPF Provider Score + Fee (FER) Comparison | Which Fund Wins, Which Is Cheapest - Save Your MPF",
+        "content": "Hong Kong's MPF system lets you choose funds across different trustees, but the same category (say, \"Asian Equity Fund\") can differ by dozens of percentage points in return depending on the provider — driven by differences in asset allocation, stock selection, and fees (FER). Looking at a single fund's return in isolation isn't the full picture; a category-wide score shows which providers are consistently strong across all 7 categories. [...] Data source: MPFA (Mandatory Provident Fund Schemes Authority) Fund Platform, official figures as of 2026/09/30 — all 67 provider × category combinations on the same date\n\nRank | Provider | Total Score | Categories | Avg / Category\n\n\\ Substitute fund: this provider has no fund exactly matching this category — the closest available substitute is shown. [...] Data source: AAStocks, pulled 2026/06/30 in a single snapshot — all 67 provider × category combinations on the same date\n\nRank | Provider | Avg FER | Cheapest Category | Priciest Category | Categories\n\n\\ Substitute fund: this provider has no fund exactly matching this category — the closest available substitute and its actual FER are shown.",
+        "score": 0.43794367,
+        "raw_content": null,
+        "id": "4e1af5-14"
+      },
+      {
+        "url": "https://www.mpfa.org.hk/en/info-centre/press-releases/2710_record",
+        "title": "MPFA provides a list of low-fee funds - MPFA",
+        "content": "# Info Center\n## MPFA provides a list of low-fee funds\n1(FER), a list of MPF funds with a lower FER has been made available on the Mandatory Provident Fund Schemes Authority (MPFA) website starting from today (21 December). The list shows the fee information for the 5% of funds (excluding MPF Conservative Funds) with the lowest FER. The online list will be updated every month for scheme members’ reference.\n\nThe first list, which was uploaded today, shows 20 funds with a FER ranging from 0.44% to 1.29%. [...] The MPFA’s online\n\nFee Comparative Platformhas also been enhanced to help scheme members find MPF funds with lower FERs at a glance. The FERs of MPF funds are shown from the lowest to the highest by default so as to facilitate comparison and selection of MPF funds.\n\nIn addition, a new feature has been added to the homepage of the MPFA website to provide quick access to past fund performance data\n\n2\\. [...] \n\nThe MPFA reminds scheme members that when choosing MPF schemes and funds, in addition to fund fees, they should consider the products and services offered by the trustees, and personal factors such as personal investment objectives, years to retirement and risk tolerance level. Also, the past performance of funds cannot indicate their future performance, and therefore scheme members should not make any investment decisions solely based on historical fund returns.\n\n\\- Ends -",
+        "score": 0.43500128,
+        "raw_content": null,
+        "id": "83016b-15"
+      },
+      {
+        "url": "https://www.hsbc.com.hk/mpf/funds/management-fees",
+        "title": "MPF Management Fees | MPF Scheme Fees & Charges - HSBC HK",
+        "content": "# MPF management fees and Fund Expense Ratio\n## Management fees and Fund Expense Ratio for your MPF accounts\nGlobal Retirement Income Fund Up to 1.026% (for member below age 65) / Up to 0.77% (beginning in the month in which the Member reaches age 65)Not available yet\n\nStable Fund 1.035%1.32797%\n\nBalanced Fund 1.135%1.43418%\n\nGrowth Fund 1.235%1.53957%\n\nGlobal Equity Fund 0.67%0.81583%\n\nNorth American Equity Fund 1.085%1.31602%\n\nEuropean Equity Fund 1.085%1.33185%\n\nAsia Pacific Equity Fund 1.235%1.49622%\n\nHong Kong and Chinese Equity Fund 1.235%1.48591%\n\nChinese Equity Fund 1.235%1.49364% [...] 1.035%\n\nFund Expense Ratio\\[@mpf-fundexpenseratio]1.32797%\n\nName of constituent funds Balanced Fund\n\nManagement fees\\[@mpf-mpffeetable1],\\[@mpf-mpffeetable2]\n\n(As a percentage of NAV per annum)\n\n1.135%\n\nFund Expense Ratio\\[@mpf-fundexpenseratio]1.43418%\n\nName of constituent funds Growth Fund\n\nManagement fees\\[@mpf-mpffeetable1],\\[@mpf-mpffeetable2]\n\n(As a percentage of NAV per annum)\n\n1.235%\n\nFund Expense Ratio\\[@mpf-fundexpenseratio]1.53957%\n\nName of constituent funds Global Equity Fund [...] (As a percentage of NAV per annum)\n\n1.085%\n\nFund Expense Ratio\\[@mpf-fundexpenseratio]1.33185%\n\nName of constituent funds Asia Pacific Equity Fund\n\nManagement fees\\[@mpf-mpffeetable1],\\[@mpf-mpffeetable2]\n\n(As a percentage of NAV per annum)\n\n1.235%\n\nFund Expense Ratio\\[@mpf-fundexpenseratio]1.49622%\n\nName of constituent funds Hong Kong and Chinese Equity Fund\n\nManagement fees\\[@mpf-mpffeetable1],\\[@mpf-mpffeetable2]\n\n(As a percentage of NAV per annum)\n\n1.235%",
+        "score": 0.41543236,
+        "raw_content": null,
+        "id": "e2273f-16"
+      },
+      {
+        "url": "https://www3.aia-pt.com.hk/mpf/public/fundperf/fundchoices.jsp",
+        "title": "AIA MPF | Fund Choices (MPF)",
+        "content": "# Fund Choices\n| Constituent Fund | Risk/Rating (1-5) +  low (1) →  high (5) | Investment Manager | AIA MPF - Prime Value Choice |\n| --- | --- | --- | --- |\n| Fidelity Capital Stable Fund | 2 | FIL | YES |\n| Dynamic Asset Allocation Fund |\n| China HK Dynamic Asset Allocation Fund | - | Value Partners | YES |\n| Manager's Choice Fund | 4 | PineBridge | YES |\n| Equity Funds |\n| Asian Equity Fund | 5 | JFAM | YES |\n| European Equity Fund | 5 | JFAM | YES | [...] \n| Greater China Equity Fund | 5 | JFAM | YES |\n| Green Fund | 5 | Amundi | YES |\n| Hong Kong Equity Fund | 5 | JFAM | YES |\n| Japan Equity Fund | 5 | JFAM | YES |\n| North American Equity Fund | 5 | PineBridge | YES |\n| Guaranteed Fund |\n| Guaranteed Portfolio\\ | 1 | PineBridge | YES | [...] \n| Eurasia Fund | 5 | PineBridge | YES |\n| Hong Kong and China Fund | 5 | PineBridge | YES |\n| World Fund | 5 | PineBridge | YES |\n| Default Investment Strategy Funds |\n| Core Accumulation Fund | Risk level medium to high | Vanguard | YES |\n| Age 65 Plus Fund | Risk level low to medium | Vanguard | YES |",
+        "score": 0.40751025,
+        "raw_content": null,
+        "id": "5a8811-17"
+      },
+      {
+        "url": "https://gthtam.com.hk/mpf/en-us",
+        "title": "Haitong International | MPF",
+        "content": "As a MPF service provider in Hong Kong, Haitong International Investment Managers Limited (the Investment Manager) offers a diversified suite of Constituent Funds under the Haitong MPF Retirement Fund which covers global, Asia Pacific and Hong Kong equity and bond markets.\n\nread more\n\nread more\n\nread more\n\nread more\n\nread more\n\nread more\n\nread more\n\nClient Login\n\nEmployer Login\n\nMember Login\n\neMPF Platform\n\neMPF Platform\n\nAutomatic Exchange of Financial Account(AEOI)\n\nMPFA's Press Release [...] Contact Number\n\nHaitong International Investment Managers Limited\n\neMPF Customer Service Hotline 183 2622\n\neMPF Contribution Inquiry Hotline 3197 2834\n\nMailing address\n\nMember Services, Fund Services Hong Kong, HSBC Institutional Trust Services (Asia) Limited\n\nPO Box 98929, Tsim Sha Tsui Post Office\n\nMPF Forms\n\nMore Information\n\nNotice to Participating Employers and Scheme Members\n\nNotice to Participating Employers and Scheme Members\n\nNotice pursuant to Section 19Q of the MPF Schemes Ordinance [...] “Constituent Funds\" is defined in the MPF Scheme Brochure as \"a separate pool of assets of the Retirement Fund, which is invested and administrated separately from other assets of the Retirement Fund. In particular, the Constituent Funds under the Retirement Fund include Haitong MPF Conservative Fund, Haitong Korea Fund, Haitong Asia Pacific Fund, Haitong Hong Kong SAR Fund, Haitong Global Diversification Fund, Haitong Core Accumulation Fund and Haitong Age 65 Plus Fund.",
+        "score": 0.38012594,
+        "raw_content": null,
+        "id": "e88ab0-18"
+      },
+      {
+        "url": "https://www.fstb.gov.hk/en/blog/blog250624.htm",
+        "title": "Financial Services and the Treasury Bureau : Moving into a New Era of MPF - Lower Fees, Greater Convenience and New Possibilities",
+        "content": "The first trustee to get on board the eMPF Platform is YF Life Trustees Limited. Members and employers participating in its MPF scheme, after registering for an account on the eMPF Platform, can be the first to experience the benefits that financial technology (fintech) brings to the MPF system. [...] Upon full implementation of the eMPF Platform in end-2025, all MPF scheme members will be able to consolidate their multiple MPF accounts held with different trustees easily and conveniently through the platform. This will facilitate the proactive management of their retirement savings and investment strategies.\n\nFor MPF scheme members, the immediate benefit of the eMPF Platform is a significant reduction in administration fees. [...] The eMPF Platform comes with three physical service centres located in Hong Kong Island, Kowloon and the New Territories respectively. Apart from using the mobile application to register for an eMPF account, members of the public may also visit any of these service centres and complete registration under the guidance of dedicated staff. I recently made a visit to the service centre in Wanchai to learn about its operation and get first-hand experience of the eMPF registration process.",
+        "score": 0.37828684,
+        "raw_content": null,
+        "id": "308148-19"
+      }
+    ],
+    "response_time": 1.91,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "0ca48c14-05a5-41bd-995c-5ebf200cf744"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-005",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "For a self-employed person in Hong Kong how do Manulife and Prudential compare on medical insurance coverage and premiums?"
+  },
+  "request": {
+    "query": "For a self-employed person in Hong Kong how do Manulife and Prudential compare on medical insurance coverage and premiums?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:32.182061+00:00",
+  "response": {
+    "query": "For a self-employed person in Hong Kong how do Manulife and Prudential compare on medical insurance coverage and premiums?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://worldbestinsurer.com/hk/compare/health",
+        "title": "Compare Health Insurance in Hong Kong | World Best Insurer",
+        "score": 0.49458718,
+        "content": "# Compare Health Insurancein Hong Kong\n## All Health InsurancePlans in Hong Kong\n### Cigna Global Health\nView Details\n\nVerified: 2026-04-03Needs review\n\nBowtie\n\n### Bowtie VHIS\n\nmedium\n\nCover\n\nN/A– N/A\n\nPremium\\\n\nHK$200/yr\n\n18–65 yrs\n* Virtual Insurer\n* Lowest VHIS Premiums\n* 100% Online\nView Details\n\nVerified: 2026-04-03Needs review\n\nPrudential Hong\n\n### PRUhealth VHIS Flexi Plan\n\nhigh\n\nCover\n\nN/A– N/A\n\nPremium\\\n\nHK$6K/yr\n\n0\n* IA-approved VHIS Flexi Plan\n* Tax deductible premium (up to HKD 8,000)\n* Private hospital cover [...] \nView Details\n\nVerified: 2026-04-13Needs review\n\nSun Life\n\n### Sun Life VHIS Flexi Plan\n\nhigh\n\nCover\n\nN/A– N/A\n\nPremium\\\n\nHK$5.5K/yr\n\n0\n* Sun Life Canada group\n* IA-approved VHIS\n* Tax deductible\nView Details\n\nVerified: 2026-04-13Needs review\n\nManulife Hong\n\n### Manulife VHIS Flexi Plan\n\nhigh\n\nCover\n\nN/A– N/A\n\nPremium\\\n\nHK$5.8K/yr\n\n0\n* Manulife Canada group\n* IA VHIS approved\n* Tax deductible HKD 8K [...] \nView Details\n\nVerified: 2026-04-13Needs review\n\nChina Life\n\n### China Life VHIS Flexi Plan\n\nhigh\n\nCover\n\nN/A– N/A\n\nPremium\\\n\nHK$5K/yr\n\n0\n* China Life Group backing\n* Strong Mainland China connection\n* IA VHIS approved\nView Details\n\nVerified: 2026-04-13Needs review",
+        "raw_content": null,
+        "id": "46c80c-00"
+      },
+      {
+        "url": "https://www.groupmedical.hk/blog/2026-05-04-hong-kong-business-medical-insurance-guide.html",
+        "title": "Group Medical Insurance Hong Kong 2026: Cost & Top Insurers",
+        "score": 0.46156278,
+        "content": "2026 quick reference — Hong Kong group medical insurance:\n- Monthly cost per employee: HK$300–600 (basic SME) · HK$700–1,500 (standard) · HK$2,200+ (executive)\n- Minimum group size: 2–3 employees with most HK insurers\n- Top 8 insurers: AIA, Prudential, AXA, Manulife, Bupa, Chubb, Cigna, FWD\n- Tax treatment: Premiums generally deductible as a business expense for profits tax\n- Time to bind cover: 5–7 working days from census submission [...] \n# Top group medical insurers in Hong Kong\n| Insurer | Notable strengths | Common considerations |\n|---|---|---|\n| AIA | Very large clinic network, strong digital claims app, multi-language service | Standard premium positioning; renewal pricing depends on claims |\n| Prudential | Comprehensive plan ladder for SMEs through to corporates | Some riders sold separately, increasing total premium | [...] \n| AXA | Flexible plan design, good international reach for travelling staff | Network smaller in some districts |\n| Manulife | Strong corporate market, integrated MPF and group-life options | Premium often above market median |\n| Bupa | Specialist health insurer with a deep clinic network and known service quality | Premium typically positioned higher; outstanding for higher tiers |",
+        "raw_content": null,
+        "id": "47dd0a-01"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/knowledge-corner/settling-in-hong-kong/how-do-medical-insurance-accident-insurance-and-outpatient-plans-differ",
+        "title": "How do Medical Insurance, Accident Insurance and Outpatient Plans Differ? | Insurance Guide for New Arrivals",
+        "score": 0.4415225,
+        "content": "# How Do Medical Insurance, Accident Insurance and Outpatient Plans Differ?\n## Medical Insurance: Focused on Hospitalisation and Surgical Cover\nMedical insurance mainly covers medical expenses arising from illness or injury, usually when hospitalisation and surgery are involved. Some plans offer outpatient treatment as an additional benefit to supplement the scope of coverage under the basic plan, which costs extra premiums. In Hong Kong, medical insurance is mainly divided into group medical insurance and individual medical insurance. [...] The latter includes the Voluntary Health Insurance Scheme (VHIS) certified and regulated by the Hong Kong government. VHIS is divided into Standard Plans and Flexi Plans, and Hong Kong taxpayers may apply for tax deductions for eligible premiums. To learn more, you may read “What is VHIS?”. [...] \n# How do Medical Insurance, Accident Insurance and Outpatient Plans Differ? / Insurance Guide for New Arrivals\n## Comparison Table: Medical Insurance vs Accident Insurance vs Outpatient Plans\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Target Customers | The self-employed; those with group medical coverage who want more continuous protection (e.g. after you resign or retire); family breadwinners; and people who wish to reduce waiting time for treatment when ill | Active children; people who exercise regularly or enjoy outdoor activities; daily commuters | Families with higher outpatient needs, such as those with children or elderly parents; people without group medical insurance |",
+        "raw_content": null,
+        "id": "933726-02"
+      },
+      {
+        "url": "https://liveaman.com/en/webinar/manulife-vs-prudential-health-insurance",
+        "title": "Manulife vs Prudential Health Insurance: A Detailed Comparison",
+        "score": 0.44010827,
+        "content": "Our Products\n\nCustomer Success Stories\n\nOur Resources\n\nEmployee Benefit Blogs\n\nValuable resources on the best HR practices, the relevant HR forms and documents, the best type of benefits, tips on how to manage benefits on a budget among many others\n\nWebinars & Downloads\n\nCurated list of videos, ebooks, research reports, webinars and other resources relevant for HR and the well-being of the workforce\n\nENG\n\nIND\n\nOur ProductsCustomer Success Stories\n\nOur Resources [...] \n\nEmployee Benefit BlogsWebinars & Downloads\n\nFAQSupport\n\nHealth Insurance\n\na year ago | 8 minutes | Image Credit: Google\n\nShare\n\nEvent Schedule\n\nDate & Time\n\nLocation\n\nEvent Schedule\n\nManulife vs Prudential Health Insurance: A Detailed Comparison [...] This video compares Manulife Ultimate Health Care and Prudential PSS (ProSolusi Sehat), two traditional health insurance plans. The comparison covers price, coverage area, room and board, doctor visits, nursing care, physiotherapy, companion coverage, reconstructive surgery, and other benefits, highlighting which plan offers superior value.\n\nEngage 2024: Hit the Benefits Engagement HighwayThe Unexpected Day of Health Challenges and Insurance Assistance",
+        "raw_content": null,
+        "id": "4bdae9-03"
+      },
+      {
+        "url": "https://hellosafe.ca/en/health-insurance/self-employed",
+        "title": "Best Self Employed Health Insurance in 2026",
+        "score": 0.41917235,
+        "content": "# Best Self Employed Health Insurance in 2026\n## How to get self employed health insurance?\n### Manulife Flexcare plans for self-employed people\n1. Health plans: Cover a wide range of health expenses, including hospital stays, surgery, prescription drugs, and paramedical services.\n2. Dental plans: Cover a variety of dental expenses, such as routine cleanings, fillings, and crowns.\n3. Vision care plans: Cover a variety of vision care expenses, such as eye exams, glasses, and contact lenses. [...] \nYou can also get a combination of these plans. Here’s what you get:\n\nFlexcare PlansPrescription DrugsDentalVision CareExtended Health Care\n\nDrugPlus Basic$5,000 $250/2 years$250,000 Lifetime Maximum\n\nDrugPlus Enhanced$10,000 $250/2 years$250,000 Lifetime Maximum\n\nDentalPlus Basic Year 1: $575/year\n\nYear 2: $750/year\n\n$250/2 years$250,000 Lifetime Maximum\n\nDentalPlus Enhanced Year 1: $840/year\n\nYear 2: $920/year\n\n$250/2 years$250,000 Lifetime Maximum [...] ComboPlus Starter$525$400$150/2 years$250,000 Lifetime Maximum\n\nComboPlus Basic$5,000$750$250/2 years$250,000 Lifetime Maximum\n\nComboPlus Enhanced$10,000$920$250/2 years$250,000 Lifetime Maximum\n\nIf you like Manulife's coverage, you should get personalized quotes from the company to get an accurate premium you will be paying. You can get a personalized quote using our comparator below in a few seconds.",
+        "raw_content": null,
+        "id": "de40c2-04"
+      },
+      {
+        "url": "https://www.prudential.com.hk/content/dam/prudential-phkl/pdf/en/guide/nhk-newly-arrived-family.pdf",
+        "title": "PruConfidence: A Protection Guide for",
+        "score": 0.38780627,
+        "content": "# Outpatient, Inpatient and Accidents\n|Current situation|The coverage of company’s group medical insurance depends on the plan provided by the employer and may not cover spouse and children, nor may it fully cover hospitalisation and surgery costs.|\n|---|---|\n|Did you know?|• Even if you’re covered by generally you’ll still need to pay 30%<sup>#</sup>, of private hospital expenses out of pocketcompany’s groupknown as the protection gap⁷ .medical insurance• If you resign or change your job, you may lose your coverage.| [...] \n##### Tips\n- Compare the coverage, benefit payouts, payment mode, premium level and deductible (the fixed amount you pay for the eligible medical expenses before the medical insurance starts to pay) of a range of plans, and pay attention to any exclusions and waiting periods.\n- If you often travel between Hong Kong and China, look for plans that provide one-stop cross-border medical support for a seamless cross-border medical experience. [...] \n- Government-certified and supervised medical plans under the Voluntary Health Insurance Scheme (VHIS) have standardised terms and offer guaranteed renewal. You can apply for tax deductions on qualifying premiums of up to HKD 8,000 per insured person per year, reducing your tax burden.\n#The percentage is approximate, based on general statistics. The actual coverage and out-of-pocket amount depend on the relevant policy terms and individual circumstances.\n\nSource:",
+        "raw_content": null,
+        "id": "f1f149-05"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=HG8YEKJNp8Q",
+        "title": "Manulife vs Prudential (2026) Which One Is BETTER?",
+        "score": 0.37897608,
+        "content": "# Manulife vs Prudential (2026) Which One Is BETTER?\n## Paperclick\n3190 subscribers\n\n### Description\n128 views\nPosted: 13 Aug 2025\nManulife vs Prudential (2026)\n\nIn this comprehensive comparison, we dive deep into Manulife and Prudential, two leading insurance companies in 2026. Whether you’re looking for life insurance, health coverage, or financial protection, this video covers the key differences to help you choose the best option.\n\nWhat you’ll learn: [...] \n\nOverview of Manulife and Prudential insurance plans\n\nBenefits and features of Manulife dental insurance and Prudential’s health solutions\n\nHow to claim insurance with Prudential and Manulife\n\nReviews and customer experiences\n\nPolicy options, premiums, and withdrawal terms\n\nWhich insurer offers better coverage for your needs\n\nStay informed and make the right choice with this detailed comparison of Manulife vs Prudential in 2026.",
+        "raw_content": null,
+        "id": "d4e885-06"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/products/health/medical/prudential-VHIS-series",
+        "title": "Prudential Hong Kong VHIS: Better and Broader Protections",
+        "score": 0.3717066,
+        "content": "# PRUHealth CoreChoice Medical Plan\nGet the core, worldwide private healthcare cover you need with no lifetime benefit limit, while enjoying guaranteed lifetime renewal up to age 100 and tax deductions on qualifying premiums\n\nLearn more [...] \n# Voluntary Health Insurance Scheme Comparison Table\n|  | PRUHealth VHIS VIP Plan | PRUHealth VHIS EasyChoice Plan | PRUHealth FlexiChoice Medical Plan | PRUHealth CoreChoice Medical Plan |\n| --- | --- | --- | --- | --- |\n| Deductible | HKD 0, HKD 20,000, HKD 50,000, HKD 96,000 Per Policy Year | N/A | N/A | N/A |\n| Premium Table | Download | Download | Download | Download | [...] \n| Hospitalisation and Surgical Benefits# | ✔  full cover | ✔  with limit and subject to room level | ✔  with limit and subject to room level | ✔  with limit |\n| Psychiatric Treatments | ✔  full cover | ✔  with limit and subject to room level | ✔  with limit and subject to room level | ✔  with limit |",
+        "raw_content": null,
+        "id": "05cefe-07"
+      },
+      {
+        "url": "https://www.ebactuary.com/post/group-term-life-insurance-in-hong-kong-market-analysis-global-comparison-and-outlook",
+        "title": "Group Term Life Insurance in Hong Kong: Market Analysis, Global Comparison and Outlook",
+        "score": 0.3528705,
+        "content": "# Group Term Life Insurance in Hong Kong: Market Analysis, Global Comparison and Outlook\n## Premium Structure and Determinants\n### Calculation Formula\n|  |  |  |  |\n|---|---|---|---|\n| Insurer | Rate/1k | Annual Premium | Competitive Advantage |\n| HSBC Life | 0.43 | HK$430 | Lowest cost for SMEs |\n| AIA | 0.45–0.50 | 450–500 | Fastest digital claims |\n| Prudential | 0.48–0.55 | 480–550 | Wellness-linked discounts |\n| Manulife | 0.50–0.55 | 500–550 | Most flexible riders |\n| Sun Life | 0.50–0.60 | 500–600 | MPF integration |",
+        "raw_content": null,
+        "id": "ac25f2-08"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/products/health/comparison",
+        "title": "Comparison",
+        "score": 0.3485343,
+        "content": "1. Except for psychiatric treatments which are covered in Hong Kong only. [...] \n# Applicable to medical plans\n1. Full cover means no itemised benefit sub-limit, and the benefit we pay will be subject to the overall annual limit, overall lifetime limit and deductible (if applicable).\n2. Greater China covers mainland China, Hong Kong, Macau and Taiwan only. For Plan 1, only designated illnesses are covered in Hong Kong, Macau and Taiwan.\n3. HealthCare+ and the dedicated value-added services do not form part of the plan. Please refer to here for more details of the dedicated value-added services. [...] \nThe above information only provides a high-level comparison of the products. It is not a comprehensive product comparison or a comparison of all product features. It does not take into account your individual needs and does not constitute any recommendation. The products listed above may not include all products that we provide under the relevant product category.",
+        "raw_content": null,
+        "id": "492dba-09"
+      },
+      {
+        "url": "https://www.navigator-insurance.com/en/blog/navigating-income-replacement-vs-medical-bills-coverage-in-hong-kong-2026-guide",
+        "title": "Navigating Income Replacement vs. Medical Bills Coverage in Hong Kong (2026 Guide) - Navigator Insurance",
+        "score": 0.34048516,
+        "content": "# Direct Answer\nmanulife.com\n\n## I. Understanding the Core Difference\n\nHong Kong residents often rely on a mix of public healthcare and private medical insurance, because private hospital care and outpatient visits can be costly, while public waiting times can be long, so understanding what each type of cover does is essential. Medical coverage primarily deals with healthcare bills, while income replacement coverage addresses the risk of losing employment income due to sickness or disability. mercer [...] \n- Medical Bills Coverage (Health / Medical Insurance) focuses on the “cost of care” by paying or reimbursing eligible inpatient and, if included, outpatient costs such as room charges, surgery, diagnostic tests, and consultations; private inpatient care in Hong Kong can cost several thousand Hong Kong dollars per day and specialist consultations can also be expensive, so medical insurance significantly reduces these out‑of‑pocket amounts. manulife.com [...] \n# III. Comparing the Two in Hong Kong: At‑a‑Glance Table\n| Feature | Medical Bills Coverage (Health / VHIS / Medical Plans) | Income Replacement Insurance (Disability Income–Type Products) |\n|---|---|---|\n| Payment Trigger | Medically necessary inpatient or outpatient treatment that falls within the plan’s covered benefits, such as hospitalisation, surgery, diagnostic tests, and consultations. manulife.com | Inability to work in your own occupation or in any occupation (depending on policy definition) due to illness or injury for at least the waiting",
+        "raw_content": null,
+        "id": "331b77-10"
+      },
+      {
+        "url": "https://www.healthhk101.com/which-vhis-is-best-compare",
+        "title": "Which VHIS Is Best? Comparing Premiums and Benefits Across 10 Popular Plans",
+        "score": 0.33589524,
+        "content": "# Which VHIS Is Best? Comparing Premiums and Benefits Across 10 Popular Plans\n## Core Coverage and Feature Comparison of 10 Leading VHIS Plans\n|  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|\n| Prudential | PRUHealth Prestige VHIS | Up to HK$35M | Semi-Private / Private | $0 / $20,000 / $50,000 / $80,000 | Yes | No-claim discount up to 15%–20%; strong post-hospitalization rehab benefits |\n| FWD | vPrime Medical Plan | HK$12.5M – HK$25M | Semi-Private / Private | $0 / $16,000 / $25,000 / $80,000 | Yes | Deductible reduction privilege at specified ages without re-underwriting | [...] \n| Manulife | Manulife Supreme VHIS | HK$10M – HK$25M | Semi-Private / Private | $0 / $16,800 / $28,000 / $80,000 | Yes | Flexible integration with critical illness plans; generous outpatient and TCM limits | [...] \n## Pros, Cons, and Target Demographics of the Top 10 Plans\n### 4. PRUHealth Prestige VHIS (Prudential)\n- Distinctive Feature: Offers a cumulative No Claim Discount, reducing renewal premiums by 15% to 20% after consecutive claim-free policy years.\n- Strengths: Geographic flexibility (Asia or Worldwide options) and generous benefit allowances for pre- and post-hospitalization rehabilitation therapies.\n- Best For: Healthy individuals expecting prolonged claim-free periods who want to lower long-term premium outlays through no-claim discounts.",
+        "raw_content": null,
+        "id": "43c75a-11"
+      },
+      {
+        "url": "https://www.zoominfo.com/competitors/manulife-hong-kong/472874666",
+        "title": "Manulife Hong Kong Competitors & Alternatives (2026)",
+        "score": 0.3287449,
+        "content": "# Manulife Hong Kong competitors & alternatives\n## Top Manulife Hong Kong competitors\n### The AIA Carnival\nAIA competes with Manulife in the life and health insurance sector, offering similar comprehensive protection plans. Unlike Manulife, which emphasizes its MPF market leadership, AIA differentiates itself through a massive agency force and a highly integrated digital health ecosystem, often appealing to customers seeking personalized, high-touch advisory services for long-term wellness.\n\nView company information\n\nPrudential Insurance\n\n### Prudential Insurance\n\nAdd to compare [...] Insurance and Investment ServicesEnterprise\n\nPrudential competes with Manulife in providing diverse investment-linked assurance schemes and retirement solutions. While Manulife focuses on its robust MPF platform, Prudential distinguishes itself through a stronger emphasis on critical illness coverage and flexible investment portfolios, making it a preferred alternative for investors prioritizing aggressive health protection alongside wealth accumulation.\n\nView company information\n\nHSBC",
+        "raw_content": null,
+        "id": "c28f61-12"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/all-news/prudential-introduces-pruhealth-corechoice-and-pruhealth-flexichoice-medical-plans-and-an-integrated-digital-service-platform-in-support-of-voluntary-health-insurance-scheme-launch",
+        "title": "Prudential introduces PRUHealth CoreChoice and PRUHealth FlexiChoice Medical Plans and an integrated digital service platform, in support of Voluntary Health Insurance Scheme launch | Prudential HK",
+        "score": 0.30084828,
+        "content": "# Support VHIS through certified products\nPRUHealth CoreChoice Medical Plan, a certified VHIS Standard Plan, provides affordable, essential coverage for customers and their families. In accordance with VHIS requirements, it offers coverage from diagnosis to recovery with no lifetime benefit limit, protection against unknown pre-existing conditions before policy issuance, guaranteed renewal up to the age of 100, tax relief on premiums, and claim projection in advance of treatment. [...] \n- Essential information about VHIS\n- Claimable Amount Estimate Simulator\n- Premiums and tax deductions calculator\n- Highlights of PRUHealth CoreChoice Medical Plan and PRUHealth FlexiChoice Medical Plan [...] \n# APPENDIX I - PRUHealth CoreChoice Medical Plan Highlights\n- Tax relief on premiums  \n  Hong Kong tax payers are eligible to claim a concessionary deduction under salaries tax or personal assessment for qualifying premiums they pay for themselves or their loved ones under the VHIS.\n- Claim amount projection before treatment  \n  To avoid unanticipated medical expenses, Prudential can provide a projection for how much the customers can claim under the plan based on the hospital or doctor’s fee estimate before the life assured receives any treatment.",
+        "raw_content": null,
+        "id": "7dffd8-13"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/health-insurance/medical/prudential-VHIS-series",
+        "title": "Prudential Hong Kong VHIS: Better and Broader Protections",
+        "score": 0.29370826,
+        "content": "Our VHIS Plans\n\nGet high-quality hospital care with flexible medical cover; choose cover for Asia or worldwide (except the USA) with lifetime benefit limit up to HKD 56,000,000 and no itemised benefit limits on key medical expenses, while enjoying guaranteed lifetime renewal and tax deductions on qualifying premiums [...] Choose from 3 room levels and access quality private medical care worldwide with affordable premiums, while enjoying guaranteed lifetime renewal and tax deductions on qualifying premiums\n\nTake control of your private healthcare choices with this supplementary plan; choose from 3 room levels and get worldwide medical cover, while enjoying guaranteed lifetime renewal and tax deductions on qualifying premiums [...] Get the core, worldwide private healthcare cover you need with no lifetime benefit limit, while enjoying guaranteed lifetime renewal up to age 100 and tax deductions on qualifying premiums\n\nPRUHealth VHIS VIP PlanPRUHealth VHIS EasyChoice PlanPRUHealth FlexiChoice Medical PlanPRUHealth CoreChoice Medical Plan\n\nHospitalisation and Surgical Benefits#✔\n\nfull cover\n\n✔\n\nwith limit and subject to room level\n\n✔\n\nwith limit and subject to room level\n\n✔\n\nwith limit\n\nPsychiatric Treatments✔\n\nfull cover",
+        "raw_content": null,
+        "id": "931857-14"
+      },
+      {
+        "url": "https://employsome.com/hire/hong-kong/health-insurance-hong-kong",
+        "title": "Health Insurance in Hong Kong 2026: HK$11,078 Avg Premium",
+        "score": 0.28716773,
+        "content": "# Group Medical Insurance (GMI) in Hong Kong\n2026 GMI premium benchmarks are as follows:\n|  |  |  |  |\n|---|---|---|---|\n| Plan Tier | Monthly Cost per Employee | Annual Cost per Employee | Typical Coverage |\n| Basic local plan | HK$800 to HK$1,500 | HK$9,600 to HK$18,000 | Hospitalisation, basic outpatient, semi-private room |\n| Mid-tier plan (market average 2026) | HK$923 (HK$11,078/year) | HK$11,078 | Standard inpatient, outpatient, basic dental | [...] \n| Comprehensive local plan | HK$2,500 to HK$3,500 | HK$30,000 to HK$42,000 | Private room, full outpatient, dental, maternity |\n| International / executive plan | HK$4,000 to HK$5,000+ | HK$48,000 to HK$60,000+ | Worldwide coverage, top-tier hospitals, no sub-limits | [...] \nThe average annual premium per insured employee reached HK$11,078 in 2026 according to industry data, nearly 15% higher than just six months prior. The WTW 2026 Global Medical Trends report projects medical insurance costs in Hong Kong will rise by 9.9% across the year, with high-end and executive plans seeing increases of up to 30% as the Insurance Authority conducts a market-wide review of medical insurance pricing.\n\nA typical Hong Kong group medical insurance plan covers:",
+        "raw_content": null,
+        "id": "2d2d0f-15"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/about-us/newsroom/prudential-medical-freedom-survey-macau",
+        "title": "Prudential \"Medical Freedom Survey\" shows Macau residents estimate cost of achieving medical freedom to be MOP$5.6 million; 56% rely on public health services to cope with medical inflation | Prudential HK",
+        "score": 0.28487435,
+        "content": "# “PremierFlex Medical Plan” safeguards customers on path to medical freedom\nWe base our statements about the benefits of the plan being “rare in Hong Kong market” and “rare in the Chinese mainland and Hong Kong market” on our understanding and interpretation of current market information, by comparing with other publicly available and similar medical insurance products provided by major Hong Kong and the Chinese Mainland life insurance companies for individual customers as of June 2024.",
+        "raw_content": null,
+        "id": "7a5d1d-16"
+      },
+      {
+        "url": "https://vhisguide.com/en/matchups/high-end",
+        "title": "High-end VHIS plan comparison (High-limit plans) | VHISGuide",
+        "score": 0.276007,
+        "content": "# High-end VHIS plan comparison (High-limit plans)\nThis page lines up 6 flagship High-limit VHIS plans — HSBC Voluntary Health Insurance Flexi Plan - Bronze level, AXA WiseGuard Pro Medical Insurance Plan - Regular, Chubb VHIS - Superb Plan, Manulife Supreme Lite VHIS Supplementary Benefit - Smart, Bupa Hero VHIS Plan - Core and vBooster Medical Plan — side by side across ward class, benefit limits, geographical coverage and reference premium, so you can see where each one sits on each dimension. [...] \n## All 28 High-limit plan matchups\n* AIA自願醫保尊耀計劃 vs FWD 倍衛您醫療計劃\n* FWD 倍衛您醫療計劃 vs Manulife 宏利晉逸自願醫保附加保障\n* FWD 倍衛您醫療計劃 vs HSBC Life 滙豐自願醫保靈活計劃\n* Chubb Life 安達自願醫保（摯裕）計劃 vs FWD 倍衛您醫療計劃\n* Bupa 保柏非凡自願醫保計劃 vs FWD 倍衛您醫療計劃\n* FWD 倍衛您醫療計劃 vs Prudential 保誠自願醫保尚賓計劃\n* AXA安盛智尊守慧醫療保障 vs FWD 倍衛您醫療計劃\n* AIA自願醫保尊耀計劃 vs Manulife 宏利晉逸自願醫保附加保障\n* AIA自願醫保尊耀計劃 vs HSBC Life 滙豐自願醫保靈活計劃 [...] \n* AIA自願醫保尊耀計劃 vs Chubb Life 安達自願醫保（摯裕）計劃\n* AIA自願醫保尊耀計劃 vs Bupa 保柏非凡自願醫保計劃\n* AIA自願醫保尊耀計劃 vs Prudential 保誠自願醫保尚賓計劃\n* AIA自願醫保尊耀計劃 vs AXA安盛智尊守慧醫療保障\n* HSBC Life 滙豐自願醫保靈活計劃 vs Manulife 宏利晉逸自願醫保附加保障\n* Chubb Life 安達自願醫保（摯裕）計劃 vs Manulife 宏利晉逸自願醫保附加保障\n* Bupa 保柏非凡自願醫保計劃 vs Manulife 宏利晉逸自願醫保附加保障\n* [Manulife 宏利晉逸自願醫保附加保障 vs Prudential",
+        "raw_content": null,
+        "id": "e6b017-17"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/3450702940",
+        "title": "What are the differences between Hong Kong insurance and mainland insurance? How is Hong Kong Manulife?-zhihu",
+        "score": 0.2758119,
+        "content": "# 5. Comprehensive critical illness coverage\nIn mainland China, only about 40 diseases are included, and special major illnesses such as in situ cancer require treatment to be covered. Hong Kong's critical illness insurance includes over 100 diseases, and the premium is lower than in mainland China.",
+        "raw_content": null,
+        "id": "db6f8f-18"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/knowledge-corner/settling-in-hong-kong/tax-guide-for-new-arrivals",
+        "title": "Tax Guide for New Arrivals｜Salaries Tax Filing, Allowances and Common Deductions Explained",
+        "score": 0.2748377,
+        "content": "# How do Medical Insurance, Accident Insurance and Outpatient Plans Differ? / Insurance Guide for New Arrivals\nThe standard rate is charged on your net income, which means income after eligible deductions but before personal allowances are deducted. From the 2024/25 year of assessment onwards, a two-tier standard rate applies: the first HK$5,000,000 of net income is taxed at 15%, and any amount above HK$5,000,000 is taxed at 16%. [...] \n|  |  |\n|---|---|\n| Net Income | Standard Rate |\n| First HK$5,000,000 | 15% |\n| Remainder | 16% | [...] \nAs long as the premiums are paid for an approved plan, a Hong Kong taxpayer may take out a recognised VHIS product for themselves or specified relatives and claim a tax deduction on the qualifying premiums, up to HK$8,000 per insured person for each year of assessment, and there is no limit on the number of specified family members you can claim for tax deductions. For more information about the tax concessions available for VHIS policies, please refer to the VHIS website.",
+        "raw_content": null,
+        "id": "038c0f-19"
+      }
+    ],
+    "response_time": 1.28,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "73b13a2b-36e8-416b-bb1d-8aefbaa0e858"
+  }
+}

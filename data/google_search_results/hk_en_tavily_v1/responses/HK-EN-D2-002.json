@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-002",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "For someone seeking affordable term life insurance in Hong Kong which is a better fit: Prudential or Manulife?"
+  },
+  "request": {
+    "query": "For someone seeking affordable term life insurance in Hong Kong which is a better fit: Prudential or Manulife?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:22.893302+00:00",
+  "response": {
+    "query": "For someone seeking affordable term life insurance in Hong Kong which is a better fit: Prudential or Manulife?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.insure.com/life-insurance/best-term-life-insurance-companies",
+        "title": "Best Term Life Insurance Companies of 2026 - Insure.com",
+        "content": "# Which companies rank best for term life insurance coverage?\nBest for smokers: Prudential  \nPrudential stands out for competitive smoker rates and more flexible underwriting. It’s a strong fit for applicants with complex health profiles who still want reliable term coverage.\n\nBest buying experience: Ethos  \nEthos makes buying life insurance simple with a quick, digital application and personalized support. Backed by Banner Life (A+ AM Best), it’s the best online broker for easy, transparent coverage. [...] \n# 10. Prudential — Best for smokers and flexible underwriting\n## Our take\nPrudential’s Term Essential 20 policy combines accessible pricing with a reputation for working with tobacco users and applicants who may not fit standard risk categories. Its blend of financial strength, experienced underwriting and advisor support makes it a dependable option for families needing stable, long-term protection. [...] \n## Potential drawbacks\n- Premiums for healthy, non-smoking applicants may be higher than competing insurers\n- Underwriting can be slower for buyers needing full medical review\n- Limited no-exam options reduce convenience for applicants seeking fast approval",
+        "score": 0.51965845,
+        "raw_content": null,
+        "id": "dc6560-00"
+      },
+      {
+        "url": "https://www.shopback.sg/blog/finance/sg-term-life-aia-vs-great-eastern-vs-prudential-vs-manulife-2026",
+        "title": "Term life: AIA vs Great Eastern vs Prudential vs Manulife Singapore 2026 | ShopBack Blog",
+        "score": 0.44408253,
+        "content": "# Term life: AIA vs Great Eastern vs Prudential vs Manulife Singapore 2026\n## The verdict\n- Prudential PRUActive Term: best-in-class critical illness rider ecosystem via PRUEarly Stage Crisis Cover. Deep bundling with other Prudential products.\n- Manulife ManuProtect Term: often the sharpest level-term price at younger ages (20s and early 30s), clean product structure. [...] \n## The 2026 four-way side-by-side\n| Attribute | AIA Secure Flexi Term | Great Eastern GREAT Term | Prudential PRUActive Term | Manulife ManuProtect Term |\n|---|---|---|---|---|\n| Term type options | Level, decreasing, renewable | Level, decreasing, renewable | Level, decreasing, renewable | Level, decreasing, renewable |\n| Term length options | 5, 10, 15, 20, 25, 30 years, to age 65/70/75/85 | Similar range | Similar range | Similar range | [...] \n| Distribution | Tied agents + FA channels | Tied agents + FA channels | Tied agents + FA channels | Tied agents + FA channels |\n| Free-look period | 14 days | 14 days | 14 days | 14 days |\n| ShopBack Singapore partner | No | No | No | No |",
+        "raw_content": null,
+        "id": "488b59-01"
+      },
+      {
+        "url": "https://www.zoominfo.com/competitors/manulife-hong-kong/472874666",
+        "title": "Manulife Hong Kong Competitors & Alternatives (2026)",
+        "score": 0.4424257,
+        "content": "# Manulife Hong Kong competitors & alternatives\n## Top Manulife Hong Kong competitors\nManulife Hong Kong competitors include The AIA Carnival, Prudential Insurance, HSBC, AXA Hong Kong and BOC Group Life Assurance.\n\n12 Alternatives\n\nThe AIA Carnival\n\n### The AIA Carnival\n\nAdd to compare\n\nLife Insurance ProviderMid Market [...] AIA competes with Manulife in the life and health insurance sector, offering similar comprehensive protection plans. Unlike Manulife, which emphasizes its MPF market leadership, AIA differentiates itself through a massive agency force and a highly integrated digital health ecosystem, often appealing to customers seeking personalized, high-touch advisory services for long-term wellness.\n\nView company information\n\nPrudential Insurance\n\n### Prudential Insurance\n\nAdd to compare [...] Insurance and Investment ServicesEnterprise\n\nPrudential competes with Manulife in providing diverse investment-linked assurance schemes and retirement solutions. While Manulife focuses on its robust MPF platform, Prudential distinguishes itself through a stronger emphasis on critical illness coverage and flexible investment portfolios, making it a preferred alternative for investors prioritizing aggressive health protection alongside wealth accumulation.\n\nView company information\n\nHSBC",
+        "raw_content": null,
+        "id": "bf6d19-02"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/about-us/promotion/maturity-program-scb-2026-b3",
+        "title": "2026 Paid-up/ Maturity Policy Promotion SCB | Prudential HK",
+        "score": 0.43086562,
+        "content": "# Selected life insurance plans\nPlan name\n\nPolicy currency\n\nPlan type\n\nLiveFree Protector Insurance Plan II\n\n(applicable to policies of 5/10/20/30-year premium terms only)\n\nUSD\n\nBasic plan\n\nPremierFlex Medical Plan\n\n(including the optional supplementary benefit – Outpatient Care Benefit (if applicable))\n\nUSD/HKD\n\nBasic plan / Supplementary benefit\n\nPrudential Entrust Multi-Currency Insurance Plan\n\n(applicable to policies of 5-year premium term only)\n\nUSD / HKD / RMB /  \nAUD / CAD / GBP\n\nBasic plan [...] \n\nPrudential Enlight Savings Insurance Series\n\n(applicable to policies of 5-year premium term only)\n\nPrudential Enlight Savings Insurance\n\nPrudential Baby Enlight Savings Insurance\n\nUSD\n\nBasic plan\n\nPrudential Encash Hospital Cash Savings Insurance\n\nUSD\n\nBasic plan\n\nPRUCancer 360\n\nUSD/HKD\n\nBasic plan\n\nPRUHealth Baby Guardian Critical Illness Insurance Plan\n\nUSD/HKD\n\nBasic plan\n\nPRUHealth Guardian Critical Illness Insurance Plan\n\nUSD/HKD\n\nBasic plan [...] USD/HKD\n\nBasic plan / Supplementary benefit\n\nPRUhealth medical plus\n\nUSD/HKD\n\nBasic plan / Supplementary benefit\n\nPRULife Protector Insurance Plan II\n\nUSD/HKD\n\nBasic plan\n\nPRUmyhealth prestige medical plan\n\nUSD/HKD\n\nBasic plan / Supplementary benefit\n\nPRURetirement Deferred Annuity Plan1\n\nUSD\n\nBasic plan\n\nJuvenile PRUmed hospital care plan\n\nUSD/HKD\n\nSupplementary benefit\n\nPRUmed hospital care plan\n\nUSD/HKD\n\nSupplementary benefit\n\nPRUmed lifelong care plan\n\nUSD/HKD\n\nSupplementary benefit",
+        "raw_content": null,
+        "id": "c7d1e2-03"
+      },
+      {
+        "url": "https://terminsurancebrokers.com/prudential-vs-pacific-life-term-insurance",
+        "title": "Prudential vs. Pacific Life: Term Life Insurance | TIB",
+        "content": "# Placement Patterns We See\n- A buyer in their 40s planning to convert to a Prudential permanent policy within a few years, coordinated with a financial advisor. EssentialTerm Plus is the pattern that tends to fit: the conversion credit in the first seven years and any-product conversion are the reasons to accept a higher premium than Pacific Life. [...] \n# The Verdict\n## Don’t Stop at Two Carriers\nPrudential and Pacific Life are only two of the companies that may fit your situation. Prices and underwriting can vary from one carrier to the next based on your age, health history, and the amount you need, so it is worth checking several companies, not just the two in this comparison. We work with 30+ carriers as a licensed independent insurance agent. Call us at 888-972-0024 or email info@terminsurancebrokers.com today and we will compare quotes across carriers for you. [...] \n# Frequently Asked Questions\n## Is Prudential or Pacific Life cheaper for term insurance?\nPacific Life was cheaper in all five profiles in our October 2026 Compulife check for $500,000 of 20-year term. For a 45-year-old male in Preferred Plus, Prudential was $49.88 a month versus $44.99 for Pacific Life, and at age 55 the gap widened to $18.24 a month ($130.38 vs. $112.14). Compare both at your own age and health class.",
+        "score": 0.39589298,
+        "raw_content": null,
+        "id": "dfb0fc-04"
+      },
+      {
+        "url": "https://old.lata.travel/pulse/understanding-prudential-life-insurance-in-hong-kong-uia7",
+        "title": "Understanding Prudential Life Insurance in Hong Kong: Coverage, Benefits, and How to Choose | The Sovereign",
+        "score": 0.38260272,
+        "content": "# Understanding Prudential Life Insurance in Hong Kong: Coverage, Benefits, and How to Choose\n## Core Types of Policies Available\n* Term Life – Pure protection for a fixed period (e.g., 10, 20, or 30 years). No cash value builds up.\n* Whole Life / Endowment – Lifetime coverage that accumulates a guaranteed payout (the sum assured) and may include a cash-value component.\n* Investment-Linked – Premiums are split between insurance protection and a fund that you choose, allowing potential market-linked growth.\nKey Features to Expect. Across these products, Prudential typically offers: [...] \n## How to Compare Prudential Policies with Other Providers\nWhen evaluating life-insurance options, consider the following comparison matrix:\n| Attribute | Prudential Typical Offering | What to Verify |\n| --- | --- | --- |\n| Policy term flexibility | 10-30 years for term; whole life available | Does the competitor offer longer or shorter terms? |\n| Premium payment frequency | Monthly, quarterly, annual | Check for discounts on annual pay. | [...] \n## Steps to Purchase a Prudential Life-Insurance Plan\n1. Assess your protection needs – calculate the amount needed to replace income, cover debts, and fund education or retirement.\n2. Choose a policy type – term for pure protection, whole life for legacy planning, or investment-linked for growth potential.\n3. Request a quotation – use Prudential’s online quote tool or contact a licensed agent in Hong Kong.",
+        "raw_content": null,
+        "id": "71cd6f-05"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-hong-kong-launches-genesis-centurion-insurance-plan-and-prestige-achiever-insurance-plan.html",
+        "title": "Manulife Hong Kong Launches Genesis Centurion Insurance Plan and Prestige Achiever Insurance Plan | Manulife HK",
+        "score": 0.38047117,
+        "content": "For Immediate Release\n\nHong Kong – Manulife Hong Kong today announced the launch of two new participating life insurance savings plans — Genesis Centurion Insurance Plan and Prestige Achiever Insurance Plan — designed to help customers achieve financial goals with enhanced flexibility and growth potential. [...] Prestige Achiever Insurance Plan, on the other hand, provides immediate financial security with a high guaranteed cash value, up to 83% of the total premium paid from day one, and the potential to achieve a TIRR of 4.6% by the end of the 10th policy year1. Together, these plans empower customers to access personalized financial solutions, offering different options to support their needs at every stage of life. [...] 9 The description about this policy service being 'first-in-market' is based on comparisons with other publicly available long-term participating life insurance products with a savings element issued by Hong Kong’s major life insurance companies for individual customers as at January 4, 2026.\n\nAbout Manulife Hong Kong",
+        "raw_content": null,
+        "id": "1dbabe-06"
+      },
+      {
+        "url": "https://finance.yahoo.com/personal-finance/insurance/article/best-life-insurance-companies-185541475.html",
+        "title": "7 best life insurance companies of 2026",
+        "content": "# 7 best life insurance companies of 2026\n## 3. Nationwide: Best for policy flexibility\nWe also like that you can apply for Nationwide life insurance online and find out your premium during the quote process. Many insurance companies point you directly to an agent, which isn't always the most favorable experience for every potential customer.\n\n## 4. Prudential Financial: Best for core products and riders\n\nPros | Cons\n\nStar rating: 4.5 out of 5 ⭐ [...] Why we like it: Prudential Financial, along with New York Life and Nationwide, received perfect scores in our rubric for its core product availability, policy flexibility, and riders. This means it hits all the right notes for what it offers in core life insurance products and riders, including term life insurance, universal life insurance, no-exam policies, and more.\n\nPrudential also provides an easy-to-use online quote tool to view your estimated premium, all without speaking to an agent. [...] Where does Prudential fall short? The number of complaints: It's well above the average when compared to other top-rated life insurance providers.\n\nRead more: Your comprehensive guide to life insurance riders\n\n## 5. Lincoln Financial: Best for claims experience\n\nPros | Cons\n\nStar rating: 4.5 out of 5 ⭐",
+        "score": 0.37771282,
+        "raw_content": null,
+        "id": "dfd8e0-07"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/products/life/life-protection.html",
+        "title": "Life Insurance | Term Life, Whole Life | Manulife HK",
+        "content": "Manulife provides well-rounded life protection, allowing you to pursue your life goals without worries. [...] Manulife's life insurance products include Whole Life Insurance (also known as permanent life insurance, which is a life insurance with savings elements), Term Life Insurance (also known as pure life insurance) offering multi-faceted life coverage for you and your loved ones. Choose a life insurance plan with death benefits that meet your or your family’s needs, providing financial support in unfortunate circumstances, so you can navigate the future with peace of mind.\n\nWhole life insurance [...] Term Life Insurance, also known as Pure Life Insurance, provides life coverage to the life insured for a fixed term. Common coverage periods include 5 years, 10 years, 20 years, or up to certain age etc.",
+        "score": 0.3634209,
+        "raw_content": null,
+        "id": "24c1af-08"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=HG8YEKJNp8Q",
+        "title": "Manulife vs Prudential (2026) Which One Is BETTER?",
+        "score": 0.36139008,
+        "content": "# Manulife vs Prudential (2026) Which One Is BETTER?\n## Paperclick\n3190 subscribers\n\n### Description\n128 views\nPosted: 13 Aug 2025\nManulife vs Prudential (2026)\n\nIn this comprehensive comparison, we dive deep into Manulife and Prudential, two leading insurance companies in 2026. Whether you’re looking for life insurance, health coverage, or financial protection, this video covers the key differences to help you choose the best option.\n\nWhat you’ll learn: [...] \n\nOverview of Manulife and Prudential insurance plans\n\nBenefits and features of Manulife dental insurance and Prudential’s health solutions\n\nHow to claim insurance with Prudential and Manulife\n\nReviews and customer experiences\n\nPolicy options, premiums, and withdrawal terms\n\nWhich insurer offers better coverage for your needs\n\nStay informed and make the right choice with this detailed comparison of Manulife vs Prudential in 2026. [...] \n### Transcript:\nCredential offers deeper US retirement products, a massive asset base and strong institutional offerings, but carries more volatility and underperform in recent equity returns. If you prioritize growth in Asia, stable dividends and value performance, Manual Life is well suited. If your focus is US retirement solutions, institutional strengths and scale, credential might be the better choice. Consider your regional focus and financial goals when deciding.",
+        "raw_content": null,
+        "id": "c4314c-09"
+      },
+      {
+        "url": "https://www.nerdwallet.com/insurance/life/best-term-life-insurance",
+        "title": "5 Best Term Life Insurance Companies in 2026 | NerdWallet Rankings - NerdWallet",
+        "content": "# Is term life insurance worth it?\nIn general, term life is the most affordable type of life insurance and sufficient for most people. Term life insurance is intended to provide a safety net for families that might suffer financially if a loved one dies. It’s especially helpful for those who have financial responsibilities with a set end date, such as a mortgage, or people with young children. [...] \n# Pros\n- Affordable premiums.\n- Covers years when financial burden would be the greatest.\n## Cons\n- Usually can't make changes once coverage begins.\n- Beneficiaries don't get any money if you outlive the policy.\n## Alternatives to term life insurance\n\nTerm life insurance is temporary and while it’s sufficient for most people, there may be some situations where another type of coverage is a better fit. [...] \n# Frequently asked questions\nTerm life insurance is more affordable and usually sufficient for most people. However, if you have a special needs child or would like to have life insurance that provides lifelong coverage for some other reason, you may want to look into whole life insurance.",
+        "score": 0.31079894,
+        "raw_content": null,
+        "id": "81799f-10"
+      },
+      {
+        "url": "https://thekopinotes.com/articles/life-insurance/prudential-term-life-insurance-singapore",
+        "title": "Prudential Term Life Insurance Singapore 2026: PRUActive Term Reviewed, Premiums & Alternatives - The Kopi Notes",
+        "score": 0.3098584,
+        "content": "# Prudential Term Life Insurance Singapore 2026: PRUActive Term Reviewed, Premiums & Alternatives\nPRUActive Term’s real cost vs 6 other insurers, its critical illness riders, and when PRUVital Cover or the DIY DIRECT plan beats it on price. [...] \n## PRUActive Term vs Other Insurers\n| Insurer & Plan | Annual Premium | Total Premium |\n|---|---|---|\n| China Taiping i-Protect | $498 | $19,920 |\n| Singlife Elite Term | $535 | $21,400 |\n| AIA Secure Flexi Term | $536 | $21,440 |\n| Tokio Marine Term Assure (II) | $545 | $21,800 |\n| Manulife ManuProtect Term (II) | $637 | $25,480 |\n| Prudential PRUActive Term | $685 | $27,400 |\n| NTUC Income TermLife Solitaire | $733 | $29,320 | [...] \nOne thing PRUActive Term doesn’t offer: a conversion privilege to switch into a permanent whole life plan later without new medical underwriting. If you think you might want to convert down the road, Manulife’s ManuProtect Term (II) is worth comparing — it’s one of the plans in this market that does offer conversion.\n\nPrudential PRUActive Term vs other Singapore insurers annual premium comparison chart",
+        "raw_content": null,
+        "id": "2caffb-11"
+      },
+      {
+        "url": "https://accuquote.com/best-term-life-insurance-companies",
+        "title": "Best Term Life Insurance Companies (2026): AM Best Ratings | AccuQuote",
+        "content": "# Which company is cheapest?\nThere’s no single answer. The cheapest term life insurance company for a healthy 35-year-old nonsmoker may not be the cheapest for a 50-year-old with high blood pressure, or for someone who wants a 30-year term instead of a 20-year term. In our calculator model, a healthy 35-year-old man might pay about $22 to $34 a month for $500,000 of 20-year term, but actual quotes from different carriers can fall anywhere around that range. [...] See affordable term life insurance rates for sample prices by age, and use the term life insurance calculator for an estimate. [...] \n# The bottom line\nThe best term life insurance company is the one that combines strong financial ratings, the term length you need, and the lowest price for your health profile. Every company on this list is rated A or better by AM Best, but ratings, prices, and products change. Before you buy, confirm the current rating, compare at least three quotes, and make sure the policy’s conversion terms fit your future plans.",
+        "score": 0.30850264,
+        "raw_content": null,
+        "id": "0e9ee0-12"
+      },
+      {
+        "url": "https://www.cnbc.com/select/best-cheap-life-insurance",
+        "title": "Cheapest Life Insurance Companies of December 2026",
+        "content": "CNBC Select picked the best affordable term life insurance in a variety of categories, including coverage limits, convertibility, age restrictions and customer service. For more on how we made our list, check out our methodology.\n\nWe want to hear your story. Do you have a financial success, goal or stressor you're comfortable sharing with a reporter? Please fill out this quick form. [...] \n# Types of life insurance\nWhile all life insurance is designed to provide a financial cushion to your loved ones when you die, there are a variety of options available.  \nTerm life: Only in force for a set period, typically 10 to 30 years. After that, the policy expires, and there is typically no payout. Term life is usually the cheapest kind of life insurance available, making it a good fit for young families with a mortgage, tuition payments or other large financial obligations. [...] \n# Life insurance FAQs\n## What is the cheapest kind of life insurance?\nTerm life is usually the cheapest product because it's only in force for a limited number of years and it doesn't generate cash value. If your needs or financial situation change, there are term life policies that can be converted into permanent life insurance later.",
+        "score": 0.2849738,
+        "raw_content": null,
+        "id": "dfde84-13"
+      },
+      {
+        "url": "https://www.cbsnews.com/moneywatch/insurance/term-life-insurance",
+        "title": "Best term life insurance companies of 2026: Compare coverage and costs - CBS News",
+        "content": "# Best term life insurance companies of 2026: Compare coverage and costs\n## Best term life insurance companies of 2026\n### Banner Life: Best for long-term coverage\nFind out more about Banner's coverage options now.\n\n### Pacific Life: Best for converting to permanent coverage\n\nBest for: Buyers who want affordable temporary protection but may need permanent life insurance later.\n\nKey details [...] That feature may be particularly useful for someone who initially needs affordable income replacement but later decides that lifelong coverage is appropriate for estate planning or supporting a dependent. Pacific Life also offers permanent insurance products, providing more options than term-focused companies.\n\nPros\n- Multiple term lengths\n- Conversion options without new medical underwriting\n- Broad permanent life insurance product lineup\n- Accelerated death benefit features\nCons [...] \n## Is term life insurance worth it?\nSimilarly, if you're looking for a policy that comes with a cash reserve that you can borrow from after it's been established, a term life insurance plan won't be worth it. In this instance, a whole life insurance policy may be a better fit. Consider, then, speaking to a life insurance company representative directly as they can help you decide which type is more valuable for your unique needs and circumstances.",
+        "score": 0.2656899,
+        "raw_content": null,
+        "id": "5c74f7-14"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Bsx6Po5vYOk",
+        "title": "Best Term Life Insurance Companies Ranked (Honest Comparison)",
+        "content": "# Best Term Life Insurance Companies Ranked (Honest Comparison)\nUnderstand term life insurance and see real examples with Lemonade here:\n\nInterested in getting the best life insurance for your situation? \nBook a free call here with our team:\n\nIn this video, I go over the top ranked term life insurance companies for 2026, what each one is actually good at, and why different ranking sites disagree so you stop guessing which list to trust. [...] Thanks for watching, and best of luck!\n\n– Eric\n\n#Insurance #PersonalFinance #SaveMoney\n\nTimeline:\n00:00 - Intro\n01:02 -  Quick Refresher: What Term Life Is and Why It's Cheap\n01:46 - The Top-Ranked Companies and What Each Is Good For\n04:00 - Why the Rankings Disagree\n04:40 - The Factor That Matters More Than the Company Name\n06:22 - Top Term Life Insurance Companies for 2026\n06:41 - Outro [...] \n- Author: InsuranceWise\n- Channel: \n- Published: 2026-07-23\n- View count: 2,267 views\n- Chapters: Intro, Quick Refresher: What Term Life Is and Why It's Cheap, The Top-Ranked Companies and What Each Is Good For, Why the Rankings Disagree, The Factor That Matters More Than the Company Name, Top Term Life Insurance Companies for 2026, Outro",
+        "score": 0.2600135,
+        "raw_content": null,
+        "id": "c6dcf0-15"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/121609004",
+        "title": "Hong Kong Insurance Rankings?-zhihu",
+        "score": 0.2501793,
+        "content": "logo\n\nThe Prudential Insurance Company of Britain, Hong Kong AIA Insurance Company, Hong Kong AXA Insurance Company, Hong Kong Manulife Insurance Company. [...] First: Prudential from the UKInsurance companies are renowned for their stable performance and higher dividends, and they have long held the top position in Hong Kong. They have been operating in Hong Kong for the longest time, starting to serve the people of Hong Kong and the Greater China region in the 1960s. [...] Currently, the Prudential Group of Britain is one of the largest life insurance companies in the world (see details), with over 160 years of experience, and is also favored by the British royal family. The Hong Kong Prudential has the most popular products among mainland friends: Prudential Ideal Life, Prudential Junsheng, Prudential Better Life, Prudential Guardian Star, Prudential Carefully for You, Prudential Prosperous, and Prudential Prosperous Life Insurance.",
+        "raw_content": null,
+        "id": "9918a7-16"
+      },
+      {
+        "url": "https://www.aia.com.hk/en/health-and-wellness/healthy-living-with-aia/healthy-finances/life-insurance-compare",
+        "title": "What Is Life Insurance? Which Is Better—Term Life or Whole Life Insurance?",
+        "content": "Follow us on\n\nicon icon icon icon icon icon icon\n\nARTICLE\n\n# What Is Life Insurance? Which Is Better—Term Life or Whole Life Insurance?\n\n8-min read\n\nUpdated on 2026-11-12\n\nAuthor: AIA Content Editorial Team\n\nAs the pandemic continues to reshape public awareness, more people are recognising the importance of life protection and security. [...] According to theInsurance Authority, Hong Kong recorded HKD 169 billion in new premiums from non-linked individual business in the first quarter of 2025, clearly reflecting demand for life insurance1. By understanding the different types of life insurance and their coverage scope, individuals can take early action to build a solid protection shield for their families. [...] \n## Term Life vs Whole Life Insurance: Product Structure\nTo address different life stages and financial objectives, insurance companies in Hong Kong offer a wide range of life insurance products. Among them, the two most common types are term life insurance and whole life insurance.\n\n### Term Life Insurance (Pure Life Insurance)\n\nTerm life insurance, commonly referred to as pure life insurance, provides protection only and does not include any savings or investment component.",
+        "score": 0.23739909,
+        "raw_content": null,
+        "id": "76b023-17"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/ZVI6JUMDmhW9",
+        "title": "Prudential plc",
+        "content": "# Prudential plc\nwww.prudentialplc.com\nLegal name: Prudential Corporation Asia\nIndustry: Financial Services\nHeadquarters: Central, Hong Kong\nLinkedIn: www.linkedin.com/company/prudentialplc · 86,646 followers [...] Description: We are Prudential. For Every Life, For Every Future. Prudential provides life and health insurance and asset management in Greater China, ASEAN, India and Africa. Prudential’s mission is to be the most trusted partner and protector for this generation and generations to come, by providing simple and accessible financial and health solutions. We are headquartered in Hong Kong and have dual primary listings on the Stock Exchange of Hong Kong and the London Stock Exchange. [...] \n## Locations\n- Headquarters: 13/F, One International Finance Centre, 1 Habour View Street, Central, HK\n- Offices:\n  - 5th Floor, 10 Old Bailey, London, England EC4M 7NG, GB\n  - 13/F, One International Finance Centre, 1 Habour View Street, Central, HK\n  - 1 Angel Ct; London, Greater London EC2R 7AG, United Kingdom\n## Similar companies\nfidelity investments, m&g, metlife, manulife, aia, lifeworks, american income life, massmutual\n\nLast updated at: 2026-11-23",
+        "score": 0.22456521,
+        "raw_content": null,
+        "id": "77a3be-18"
+      },
+      {
+        "url": "https://www.policygenius.com/life-insurance/best-term-life-insurance-companies",
+        "title": "Best Term Life Insurance Companies – Policygenius",
+        "content": "Term life insurance is the most affordable way to provide a financial safety net to your loved ones in the event of your death. It’s easy to manage and covers you for a set number of years — usually between 10 and 30 — during the period of your life when you have the biggest expenses, such as when your children are still young or you have a mortgage to pay off. Term life also doesn’t have any complex tax implications or restrictions. [...] \n# Best no-medical-exam term life insurance: Pacific Life\nPacific Life offers some of the most flexible rules for people age 18 to 70 applying for term life insurance, which is the most affordable type of life insurance for most people because it only provides financial protection during the period of your life when you have the biggest expenses. You can apply for coverage between $50,000 and $3 million. [...] \n# What is term life insurance?\nTerm life insurance can be a good fit for:\n- Newlyweds, married couples, and people who share expenses with a partner. Term life can help\nyour spouse replace your income in your absence.\n- Parents, guardians, and people planning on having children. Term life provides an affordable financial safety net when raising\nchildren.\n- Homeowners with a mortgage, or people with other significant debt. A term life policy can help your dependents cover any",
+        "score": 0.22354652,
+        "raw_content": null,
+        "id": "ac2706-19"
+      }
+    ],
+    "response_time": 1.97,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "06461b77-aff2-485a-8fa2-d79defc0a69c"
+  }
+}

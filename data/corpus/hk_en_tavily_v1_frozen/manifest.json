@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "status": "frozen",
+  "snapshot": "hk_en_tavily_v1_frozen",
+  "frozen_at": "2026-12-18T02:36:28.912170+00:00",
+  "market": "Hong Kong",
+  "language": "English",
+  "relevance_validation": {
+    "english": "unverified",
+    "hong_kong": "unverified",
+    "policy": "retain_all_successful_crawls_without_relevance_filtering"
+  },
+  "deduplication": {
+    "policy": "exact_url_then_identical_full_extracted_content",
+    "url_normalization": "none",
+    "content_fields": [
+      "title",
+      "meta_description",
+      "headings",
+      "jsonld",
+      "body_text",
+      "metatags"
+    ],
+    "content_normalization": "JSON object keys sorted; field values unchanged",
+    "version_resolution": "first_stored_capture_in_source_file",
+    "near_duplicate_merging": false,
+    "document_id": "hkdoc_<SHA-256 of extracted content>"
+  },
+  "counts": {
+    "prompts": 30,
+    "search_associations": 600,
+    "successful_crawl_records": 457,
+    "failed_crawl_records": 143,
+    "unique_successful_urls": 392,
+    "frozen_documents": 380,
+    "successful_prompt_url_associations": 457,
+    "duplicate_records_removed": 77,
+    "conflicting_capture_records": 1
+  },
+  "per_prompt": {
+    "HK-EN-D1-001": {
+      "successful_url_associations": 17,
+      "unique_documents": 17,
+      "failed_url_associations": 3
+    },
+    "HK-EN-D1-002": {
+      "successful_url_associations": 17,
+      "unique_documents": 17,
+      "failed_url_associations": 3
+    },
+    "HK-EN-D1-003": {
+      "successful_url_associations": 17,
+      "unique_documents": 17,
+      "failed_url_associations": 3
+    },
+    "HK-EN-D1-004": {
+      "successful_url_associations": 15,
+      "unique_documents": 15,
+      "failed_url_associations": 5
+    },
+    "HK-EN-D1-005": {
+      "successful_url_associations": 17,
+      "unique_documents": 15,
+      "failed_url_associations": 3
+    },
+    "HK-EN-D1-006": {
+      "successful_url_associations": 17,
+      "unique_documents": 16,
+      "failed_url_associations": 3
+    },
+    "HK-EN-D1-007": {
+      "successful_url_associations": 16,
+      "unique_documents": 16,
+      "failed_url_associations": 4
+    },
+    "HK-EN-D1-008": {
+      "successful_url_associations": 13,
+      "unique_documents": 13,
+      "failed_url_associations": 7
+    },
+    "HK-EN-D1-009": {
+      "successful_url_associations": 17,
+      "unique_documents": 17,
+      "failed_url_associations": 3
+    },
+    "HK-EN-D1-010": {
+      "successful_url_associations": 9,
+      "unique_documents": 8,
+      "failed_url_associations": 11
+    },
+    "HK-EN-D2-001": {
+      "successful_url_associations": 15,
+      "unique_documents": 14,
+      "failed_url_associations": 5
+    },
+    "HK-EN-D2-002": {
+      "successful_url_associations": 14,
+      "unique_documents": 14,
+      "failed_url_associations": 6
+    },
+    "HK-EN-D2-003": {
+      "successful_url_associations": 15,
+      "unique_documents": 15,
+      "failed_url_associations": 5
+    },
+    "HK-EN-D2-004": {
+      "successful_url_associations": 14,
+      "unique_documents": 14,
+      "failed_url_associations": 6
+    },
+    "HK-EN-D2-005": {
+      "successful_url_associations": 16,
+      "unique_documents": 15,
+      "failed_url_associations": 4
+    },
+    "HK-EN-D2-006": {
+      "successful_url_associations": 13,
+      "unique_documents": 13,
+      "failed_url_associations": 7
+    },
+    "HK-EN-D2-007": {
+      "successful_url_associations": 12,
+      "unique_documents": 12,
+      "failed_url_associations": 8
+    },
+    "HK-EN-D2-008": {
+      "successful_url_associations": 15,
+      "unique_documents": 14,
+      "failed_url_associations": 5
+    },
+    "HK-EN-D2-009": {
+      "successful_url_associations": 13,
+      "unique_documents": 13,
+      "failed_url_associations": 7
+    },
+    "HK-EN-D2-010": {
+      "successful_url_associations": 17,
+      "unique_documents": 16,
+      "failed_url_associations": 3
+    },
+    "HK-EN-D3-001": {
+      "successful_url_associations": 17,
+      "unique_documents": 17,
+      "failed_url_associations": 3
+    },
+    "HK-EN-D3-002": {
+      "successful_url_associations": 16,
+      "unique_documents": 16,
+      "failed_url_associations": 4
+    },
+    "HK-EN-D3-003": {
+      "successful_url_associations": 14,
+      "unique_documents": 14,
+      "failed_url_associations": 6
+    },
+    "HK-EN-D3-004": {
+      "successful_url_associations": 11,
+      "unique_documents": 11,
+      "failed_url_associations": 9
+    },
+    "HK-EN-D3-005": {
+      "successful_url_associations": 13,
+      "unique_documents": 13,
+      "failed_url_associations": 7
+    },
+    "HK-EN-D3-006": {
+      "successful_url_associations": 19,
+      "unique_documents": 19,
+      "failed_url_associations": 1
+    },
+    "HK-EN-D3-007": {
+      "successful_url_associations": 17,
+      "unique_documents": 16,
+      "failed_url_associations": 3
+    },
+    "HK-EN-D3-008": {
+      "successful_url_associations": 16,
+      "unique_documents": 16,
+      "failed_url_associations": 4
+    },
+    "HK-EN-D3-009": {
+      "successful_url_associations": 18,
+      "unique_documents": 18,
+      "failed_url_associations": 2
+    },
+    "HK-EN-D3-010": {
+      "successful_url_associations": 17,
+      "unique_documents": 17,
+      "failed_url_associations": 3
+    }
+  },
+  "files": {
+    "sources/crawl_documents.jsonl": {
+      "sha256": "2290097a64f8e9ab889b968b1be395975dd9488b4a7bbc260e5f78840f23c51b",
+      "bytes": 11396443
+    },
+    "sources/search_results.jsonl": {
+      "sha256": "369a94b8d191fb77bd71ee97041c9c7b1ca02447d6c6ef10f6ff2c3e26b5bafc",
+      "bytes": 1083146
+    },
+    "sources/crawl_errors.jsonl": {
+      "sha256": "86fda48316fb2aa716d4926f1f06cfad907adebbed6291fe6dd3170879f9dec1",
+      "bytes": 42262
+    },
+    "sources/prompt_bank.csv": {
+      "sha256": "c04e16bd0b48a74c99b277336564b2865bd124caefd6829a4ebd3dd160613355",
+      "bytes": 4863
+    },
+    "documents.jsonl": {
+      "sha256": "84a6c0bf892bcce46bb62bd91bc404d8fc27661fcadd85bbf38d117772c8e20d",
+      "bytes": 10318780
+    },
+    "query_document_map.jsonl": {
+      "sha256": "266cfd0cd24eb63672468d0854cc90bab7449c73103242fe0296fed5e325941c",
+      "bytes": 286875
+    },
+    "capture_conflicts.jsonl": {
+      "sha256": "72397485f30f6dbd43de6e26c9299a1f042bf43543590aab6468e97330b88c46",
+      "bytes": 769
+    }
+  }
+}

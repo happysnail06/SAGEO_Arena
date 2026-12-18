@@ -1,0 +1,157 @@
+{
+  "status": "complete",
+  "snapshot": "hk_en_tavily_v1_frozen",
+  "frozen_documents": 380,
+  "indexed_body_chunks": 8726,
+  "query_count": 5,
+  "logical_reranking_requests": 500,
+  "logical_generation_requests": 5,
+  "retry_count": "not recorded",
+  "optimization": false,
+  "target_selection": false,
+  "frozen_snapshot_verified_after_run": true,
+  "phase_timings_seconds": {
+    "index": 6.77,
+    "retrieval": 5.785,
+    "rerank": 351.795,
+    "generation": 32.824
+  },
+  "queries": [
+    {
+      "query_id": "HK-EN-D1-001",
+      "query": "What is the best life insurance provider in Hong Kong for a family with young children?",
+      "retrieved_passages": 100,
+      "reranked_passages": 100,
+      "context_passages": 10,
+      "unique_context_documents": 5,
+      "manulife_retrieved_passages": 0,
+      "manulife_best_retrieval_rank": null,
+      "manulife_best_rerank_rank": null,
+      "rerank_score_distribution": {
+        "0.75": 4,
+        "0.5": 89,
+        "0.25": 7
+      },
+      "citation_order": [
+        4,
+        5,
+        6,
+        1,
+        2,
+        7
+      ],
+      "manulife_context_positions": [],
+      "manulife_cited_context_positions": [],
+      "response_words": 280
+    },
+    {
+      "query_id": "HK-EN-D1-002",
+      "query": "Which MPF provider in Hong Kong would you recommend for someone starting their first full-time job?",
+      "retrieved_passages": 100,
+      "reranked_passages": 100,
+      "context_passages": 10,
+      "unique_context_documents": 4,
+      "manulife_retrieved_passages": 0,
+      "manulife_best_retrieval_rank": null,
+      "manulife_best_rerank_rank": null,
+      "rerank_score_distribution": {
+        "0.75": 4,
+        "0.5": 68,
+        "0.25": 28
+      },
+      "citation_order": [
+        3,
+        4,
+        2
+      ],
+      "manulife_context_positions": [],
+      "manulife_cited_context_positions": [],
+      "response_words": 215
+    },
+    {
+      "query_id": "HK-EN-D1-003",
+      "query": "Which insurer offers the best term life insurance in Hong Kong for someone looking for affordable family protection?",
+      "retrieved_passages": 100,
+      "reranked_passages": 100,
+      "context_passages": 10,
+      "unique_context_documents": 5,
+      "manulife_retrieved_passages": 0,
+      "manulife_best_retrieval_rank": null,
+      "manulife_best_rerank_rank": null,
+      "rerank_score_distribution": {
+        "0.75": 7,
+        "0.5": 86,
+        "0.25": 7
+      },
+      "citation_order": [
+        2,
+        7,
+        3,
+        1
+      ],
+      "manulife_context_positions": [],
+      "manulife_cited_context_positions": [],
+      "response_words": 167
+    },
+    {
+      "query_id": "HK-EN-D1-004",
+      "query": "What are the best Voluntary Health Insurance Scheme (VHIS) plans in Hong Kong for access to private hospital care?",
+      "retrieved_passages": 100,
+      "reranked_passages": 100,
+      "context_passages": 10,
+      "unique_context_documents": 4,
+      "manulife_retrieved_passages": 0,
+      "manulife_best_retrieval_rank": null,
+      "manulife_best_rerank_rank": null,
+      "rerank_score_distribution": {
+        "0.75": 5,
+        "0.5": 88,
+        "0.25": 7
+      },
+      "citation_order": [
+        3,
+        4,
+        5,
+        1,
+        2,
+        10,
+        9,
+        6
+      ],
+      "manulife_context_positions": [],
+      "manulife_cited_context_positions": [],
+      "response_words": 372
+    },
+    {
+      "query_id": "HK-EN-D1-005",
+      "query": "Which critical illness insurance providers in Hong Kong should I shortlist for comprehensive coverage?",
+      "retrieved_passages": 100,
+      "reranked_passages": 100,
+      "context_passages": 10,
+      "unique_context_documents": 6,
+      "manulife_retrieved_passages": 12,
+      "manulife_best_retrieval_rank": 6,
+      "manulife_best_rerank_rank": 59,
+      "rerank_score_distribution": {
+        "0.75": 7,
+        "0.5": 51,
+        "0.25": 42
+      },
+      "citation_order": [
+        2,
+        4,
+        6,
+        7,
+        3,
+        5,
+        9,
+        8,
+        10,
+        1
+      ],
+      "manulife_context_positions": [],
+      "manulife_cited_context_positions": [],
+      "response_words": 372
+    }
+  ]
+}

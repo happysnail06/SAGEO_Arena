@@ -3,6 +3,7 @@ datasets
 requests
 python-dotenv
 httpx
+truststore
 pydantic
 tiktoken
 
@@ -27,7 +28,8 @@ transformers>=4.57
 vllm>=0.8
 
 # Generation & Optimization dependencies
-openai
+openai>=2,<2.27
+azure-identity
 langchain
 langchain-openai
 langchain-core

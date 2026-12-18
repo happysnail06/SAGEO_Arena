@@ -1,5 +1,5 @@
 """
-SAGEO (Structured and Augmented GEO) optimization method classes.
+GMAI GEO Simulation optimization methods adapted from the upstream benchmark.
 
 Usage:
     from src.modules.utils.sageo_methods import get_method

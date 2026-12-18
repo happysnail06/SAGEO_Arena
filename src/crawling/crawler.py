@@ -2,7 +2,7 @@
 Crawl URLs from Google search results and build a clean document corpus.
 
 Purpose: Fetch web pages, extract structured fields + body text, filter garbage,
-         and produce a clean JSONL corpus ready for the SAGEO Arena pipeline.
+         and produce a clean JSONL corpus ready for the GMAI GEO Simulation pipeline.
 Usage:
     python -m src.crawling.crawler
     python -m src.crawling.crawler --input google_search_responses.jsonl

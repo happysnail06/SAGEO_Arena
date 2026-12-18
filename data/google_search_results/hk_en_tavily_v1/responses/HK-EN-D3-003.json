@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-003",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "How do customers describe Manulife's communication when an insurance claim is disputed in Hong Kong?"
+  },
+  "request": {
+    "query": "How do customers describe Manulife's communication when an insurance claim is disputed in Hong Kong?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:53.024513+00:00",
+  "response": {
+    "query": "How do customers describe Manulife's communication when an insurance claim is disputed in Hong Kong?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/customer-feedback.html",
+        "title": "Customer Feedback | Insurance Services | Manulife HK",
+        "score": 0.43314204,
+        "content": "We are committed to always putting you first throughout the customer journey. If you feel you have not been treated in this way or if you want to share with us your experience, good or bad, we’d love to hear from you.\n\nWe treat all customer feedback and concerns with the highest priority. Please reach out to us either through your Manulife Insurance Advisor or one of the channels listed below.\n\nHow to Contact Us?\n\nHK [...] For example:  \nCompliment – \"Your contact center representative was very knowledgeable and helped answer my policy question in less than 5 minutes!\"  \nComplaint – \"I would like to know why my claim is taking so long to process? I was expecting an outcome 2 days ago.\"\n\nWe have several channels you can use to provide us with feedback.\n\nYour concerns are our concerns - it is best for you to contact us as soon as you feel something isn’t meeting your expectations. [...] Anonymous complaints are investigated; however, if there is insufficient information, we may decide not to pursue your complaint.",
+        "raw_content": null,
+        "id": "72ed46-00"
+      },
+      {
+        "url": "https://tsflaw.ca/complaints",
+        "title": "TSF Law ⚖️ Manulife Complaints: Ombudsman, Appeals and Insurance Dispute",
+        "score": 0.37805718,
+        "content": "# Manulife Complaints: Ombudsman, Appeals and Insurance Dispute\nBy obtaining TSF lawyers as a legal asset, especially when handling a Manulife complaint, be sure that your claim is going to get the full, if not more coverage than you are entitled to.\n\n## Manulife Customer Service Center\n\nIt is Manulife’s pledge that they are committed to providing:\n\n> “high quality service and products…If customers have any questions or concerns about our products, services or representatives, we want to make sure that these concerns are handled fairly and efficiently.” [...] \n### Personal Injury & Manulife\nIf your initial concern is not resolved to your satisfaction, escalate the matter and ask to speak with a manager in that area. Continue to take note of whom you are talking with, what their employee ID is, as well as the Call # ID. This information is very important and can be a huge asset when fighting a Manulife denied claim.\n\nSome Manulife customer service centre complaints revolve around long waits times, especially for those seeking help while abroad. [...] \n## Manulife Complaints\n### Manulife Denied My Claim\nThere are numerous reports of policy holders being told that specific customer service email addresses are the only way to correspond in regards to certain claims; these same customers are are then greeted with zero replies from the insurance company. When calling the Manulife customer service centre, to try and seek guidance on this matter, they are then told they must email their complaints to the very same email addresses they were already trying to correspond with.",
+        "raw_content": null,
+        "id": "5bad5d-01"
+      },
+      {
+        "url": "https://ca.trustpilot.com/review/www.manulife.ca?page=3",
+        "title": "Manulife Reviews | Read Customer Service Reviews of www.manulife.ca | 3 of 29",
+        "score": 0.26855758,
+        "content": "# dishonest and highly unprofessional behavior\nI am writing to formally lodge a complaint regarding the systemic mishandling of my claim for a custom-made item. The claims process has been defined by continuous administrative delays, invalid excuses, and a direct breach of their own organizational guidelines. Originally, I submitted the claim alongside the required doctor’s note. The organization failed to acknowledge this submittal. [...] They then demanded the manufacturer's contact information, which was already clearly visible on the same receipt. After I provided this information multiple times, they falsely claimed the purchase occurred prior to my coverage start date. I successfully disproved this claim as well. Ultimately, the claim was settled at only 5% of the total cost. According to their own policy manual, I am entitled to a 25% reimbursement. [...] \n# Manulife is a joke\nI was told a decision would be made in early March, but the process dragged on for another two months. At one point, my doctor even suggested that I consider seeking legal advice because of how my case was being handled.  \nThere have been so many issues over the past four months that I can't fit them all into one review. In my experience, the communication, consistency, and handling of my claim have been extremely frustrating and disappointing.",
+        "raw_content": null,
+        "id": "2d0684-02"
+      },
+      {
+        "url": "https://e2gold.ca/guides/manulife-travel-insurance-review",
+        "title": "Manulife Travel Insurance Review for Canadian Travellers | e2gold.ca",
+        "score": 0.24835184,
+        "content": "# Critical Rules and Requirements for Coverage\nThe process for seeking clarification on policy questions is also structured around a callback system, where customers cannot hold to speak to an agent but are promised a return call.\n\n## Common Challenges with Claims and Customer Service\n\nNumerous consumer reviews highlight profound dissatisfaction with Manulife's claim processing and customer service. The challenges typically follow a consistent pattern from the initial incident through to final resolution. [...] Customers describe a process where they must act as liaisons between the insurance company and medical professionals, spending hours per day on the phone to relay information and seek approvals. A common issue is the lack of continuity, as callers often speak with a different representative each time, requiring them to retell their story repeatedly. Even when assigned a case manager, direct communication with that person is frequently not possible. [...] \n# Frequently asked questions\n## Can you speak directly to the person who assesses your claim?\nNo, company policy prohibits direct communication with claim assessors. Customers are told that assessors do not have phones and cannot be contacted. All communication must go through customer service administrators, which can create a barrier to understanding the specific reasons for a denial. This process forces customers to relay information repeatedly to different representatives.",
+        "raw_content": null,
+        "id": "8869ae-03"
+      },
+      {
+        "url": "https://www.reference.com/business-finance/escalate-complaint-manulife-financial-customer-service",
+        "title": "When to Escalate a Complaint with Manulife Financial Customer Service - Reference.com",
+        "score": 0.24274375,
+        "content": "# When to Escalate a Complaint with Manulife Financial Customer Service\nWhether the issue involves a denied life insurance claim, delays on a disability payment, billing errors on a group benefits account, or questions about account transfers, understanding when to escalate a complaint matters. Not every problem needs to be elevated immediately: many matters can be resolved through front-line customer service with a single call or an email. [...] \n## How to prepare your escalation: documents and evidence to collect\nAt minimum, collect policy numbers, claim IDs, copies of relevant correspondence, notes from phone calls (including dates, times and names), billing statements, and any medical or financial documentation that underpins your claim. A clear timeline of events is especially helpful. To streamline preparation, you can use a checklist such as the one below, which many consumer advocates recommend when dealing with insurance complaints: [...] \n* Policy details: policy number, type of product, effective dates.\n* Communication log: dates, times, names of representatives, and summaries of what was said.\n* Written evidence: emails, letters, claim forms, receipts, and decision letters.\n* Supporting documents: medical reports, invoices, proof of payment, beneficiary forms.\n* Desired outcome: a short statement of what resolution you are seeking (payment, correction, reversal, apology, etc.).",
+        "raw_content": null,
+        "id": "151b8a-04"
+      },
+      {
+        "url": "https://www.manulife.com/sg/insurance/complaint-handling-resolution-process",
+        "title": "Complaint Resolution Process",
+        "score": 0.23265864,
+        "content": "# Customer Satisfaction & Complaint Resolution\nCustomer satisfaction is our priority. We value your feedback and use it to continuously improve our products, services, and overall customer experience.\n\n## Our complaints policy\n\nManulife is committed to providing a transparent, efficient, independent, and fair complaint resolution process; all complaints are reviewed thoroughly, with consideration to all facts surrounding each case. [...] \n\n## Manulife has a simple complaint resolution process\n### 1. Reach out to us\nWe’re here to listen and help. If you would like to leave a feedback or suggestion regarding your experience with us, our Client Services team is here to assist you.\n- Email us\n- Call us [...] \n### 2. What to expect next\n- Acknowledge receipt within 2 business days after the date on which the complaint is received.\n- Contact you to clarify any information you have provided, request for additional information and/or conduct an interview where necessary, to ensure we understand your concerns.\n- Commence our investigation and review all facts thoroughly.",
+        "raw_content": null,
+        "id": "5cdf97-05"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/services/file-a-claim/group-claims-procedure.html",
+        "title": "Group medical claims | File an Insurance Claim | Manulife HK",
+        "score": 0.15405756,
+        "content": "# Important Notice: Information Security Incident\nWe take this matter very seriously and have reported it to the Insurance Authority. We are coordinating with the regulatory body for further investigations and reserve the right to take any necessary legal action.\n\nIf you have any doubts, please contact us immediately at (852) 2108 1188 (HK) or (853) 8398 0383 (Macau), or email us at service\\_hk@manulife.com (HK & Macau) for assistance.\n\nView more [...] • Using a strong, unique password for your account and change it regularly.  \n• Checking the source of any message you receive. If in doubt, contact Manulife or your servicing agent through our official channels.  \n• Calling the Anti-Scam Helpline 18222 or use Scameter if you suspect fraud.\n\n \n\nView more [...] We take this matter very seriously and have reported it to the Insurance Authority. We are coordinating with the regulatory body for further investigations and reserve the right to take any necessary legal action.\n\nPlease also note that Manulife will only send SMS message to Hong Kong mobile phone numbers using the registered SMS sender name start with “#Manulife”.",
+        "raw_content": null,
+        "id": "734aaf-06"
+      },
+      {
+        "url": "https://www.dbs.com.hk/personal/support/insure-make-a-claim-li.html",
+        "title": "How do I make a claim - Help & Support | DBS Bank Hong Kong",
+        "score": 0.15190639,
+        "content": "* English\n* English\n* 中文\n* Help & Support>\n* Insure>\n* How do I make a claim [...] \n\n# How do I make a claim\nContact Manulife via their hotline\n\nYou may contact Manulife if you need to make a claim:\n* Call the Manulife customer service hotline at (852) 2510 3941 (Office Hours: Monday to Friday, from 9:00am to 6:00pm, except public holidays)\n* Refer to the individual insurance claims procedure on Manulife Hong Kong’s website for more details\n## Related Information\n* Where can I find product details and features\n* How to apply [...] \n\n## Need more help?\n## We Welcome your Feedback\n\nContact support and we'll try to resolve your issue quickly.\n\nContact Customer Support\n\nAbout Us\n* What's New\n* Newsroom\n* Social Good\n* Careers in DBS Group\n* Other Policies\nBack to Top\n\nQuick Links\n* Rates and Fee Schedule\n* Survey\n* DBS HK Branches\n* DBS ATM Services\n* DBS ATM Overseas\n* Internet Banking\n* DBS digibank HK\nOthers\n* Customer Feedback\n* Forms\n* Survey on DBS Website\nTalk to our Staff\n* Contact Us",
+        "raw_content": null,
+        "id": "8e8c4e-07"
+      },
+      {
+        "url": "https://www.facebook.com/Manulife/posts/this-world-cancer-day-were-proud-to-highlight-our-ongoing-partnership-with-the-c/1305042584992569",
+        "title": "Manulife on Facebook: \"This World Cancer Day, we’re proud to highlight our ongoing partnership with the Canadian Cancer Soc…\"",
+        "score": 0.14608724,
+        "content": "# Comments\n- Hung Vuong: Hi Manulife, I’ve recently had several frustrating experiences with your customer service team, and I’d like to file a complaint. The representatives I spoke to had very difficult-to-understand English, which made communication challenging. There was significant background noise during our calls, making it hard to hear and resolve my issue. Some representatives seemed to be unaware of the information I was asking about, and I didn’t get the help I needed. Could you please assist me [...] \n- Merafe Salvador Defensor: Amping diha Noy Azure!!!!!!\n- Ian Maseko: Anyone from Manulife I want to enquire about something urgently, keep up the good work and I look forward to hearing from you!\n- Rachel N Rob: If only it were true .....you will probably never see a check\n- Eric Agcopra Oclarit: dont buy/invest in manulife, waiting for your money until you die... [...] \n- Mosab Abusamra: I called in July 2025 and a Manulife representative confirmed my coverages . When I filed a claim Manulife denied it and gave me the run around until this month when it was denied citing coverages are not covered . Coverages were confirmed by a representative on the phone. Manulife is a blood sucking company that does not care about Canadians or its client just the money . Greedy in honest company .",
+        "raw_content": null,
+        "id": "301303-08"
+      },
+      {
+        "url": "https://www.manulife.com/sg/about-us/news/manulife-hong-kong-joins-hands-with-hong-kong-baptist-hospital",
+        "title": "Manulife Hong Kong joins hands with Hong Kong Baptist Hospital to strengthen health solutions offering | Manulife",
+        "score": 0.04426588,
+        "content": "# Manulife Hong Kong joins hands with Hong Kong Baptist Hospital to strengthen health solutions offering\nUnder the collaboration, eligible Manulife medical insurance customers can now use its Cashless Day Surgery eService, the market’s first fully digitized cashless service for day surgeries, at the HKBH Ambulatory Medical Centre. The enhanced eService enables customers to obtain quick and convenient claim pre-approvals for colonoscopy and gastroscopy (OGD) day procedures at this new medical centre. [...] We look towards further developing our holistic and long-lasting relationships by making healthcare simple and seamless for customers.”\n\nMs. Grace Wong, General Manager of Hong Kong Baptist Hospital, said, “We are pleased to enter this alliance with Manulife to create synergies and provide digitized claim pre-approval service in our first ambulatory medical centre. Day surgery centre will continue to play a key role in Hong Kong’s healthcare sector. [...] About Manulife Hong Kong\n\nManulife Hong Kong, through Manulife International Holdings Limited, owns Manulife (International) Limited, Manulife Investment Management (Hong Kong) Limited and Manulife Provident Funds Trust Company Limited. As a member of the Manulife group of companies, Manulife Hong Kong offers a diverse range of protection and wealth products and services to individual and corporate customers in Hong Kong and Macau. \n\nAbout Manulife",
+        "raw_content": null,
+        "id": "3af57e-09"
+      },
+      {
+        "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/manulife-hong-kongs-earnings-up-8-in-first-half-230368.aspx",
+        "title": "Manulife Hong Kong’s earnings up 8% in first half | Insurance Business",
+        "score": 0.039490405,
+        "content": "# Manulife Hong Kong’s earnings up 8% in first half\n“We have delivered very solid business performance in the first half of 2020, with consistent growth year-on-year in APE sales for seven years consecutively,” said Damien Green, Manulife’s CEO for Hong Kong and Macau. “It not only shows the great diversity and underlying strength of our businesses, but also demonstrates our unwavering focus to help our customers navigate the challenges they face in light of the COVID-19 pandemic. [...] “We have leveraged the strength and agility of our agency force to better serve customer needs during this unprecedented period. In particular, we had a very strong close in the month of June with a rebound in insurance sales, reflecting the continued demand for health and retirement products. We remain committed to driving our digital capabilities and are actively looking for opportunities to drive strategic initiatives that can benefit customers in Hong Kong, Macau and the Greater Bay Area.” [...] Free newsletter\n\nWe'll keep you up-to-date with the latest breaking news, cutting edge opinion, and expert analysis affecting both your business and the industry as whole.\n\nSIGN UP\n\n### LATEST NEWS\n\nRising Stars 2026: rebuilding trust, one insurance claim at a time\n\nRising Stars 2026: rebuilding trust, one insurance claim at a time Insurance News\n\nSouth Korea life insurance ownership shifts to domestic buyers\n\nSouth Korea life insurance ownership shifts to domestic buyers Life & Health",
+        "raw_content": null,
+        "id": "abeb9d-10"
+      },
+      {
+        "url": "https://content.edgar-online.com/ExternalLink/EDGAR/0000950135-09-002438.html?hash=55675937b31bc0ccb238ac77a1c685ee1226e2212ef993c790c2f0f97699353f&dest=B74813A1EXV99W24XBYX3YXIIY_TXT",
+        "title": "JOHN HANCOCK LIFE INSURANCE CO (USA) SEPARATE ACCOUNT H (Form: 485APOS, Received: 04/01/2009 07:42:24)",
+        "content": "Topic: CODE OF BUSINESS CONDUCT AND ETHICS - LIVING MANULIFE FINANCIAL'S VALUES\n\nII - LIVING MANULIFE FINANCIAL'S VALUES\n\nAt Manulife Financial, our values guide everything we do, whether it's strategic planning, day-to-day decision making or the way we treat customers and others with a stake in the Company. These values are:\n\nPROFESSIONALISM [...] We must give co-workers the same respect and service we give customers. When we communicate with each other within the organization, we need to be open and honest. It's one way to ensure quality in everything we do. Abusive, threatening and violent behaviour are prohibited.\n\nKEEP YOUR WORKPLACE SAFE\n\nManulife Financial must provide a safe and healthy work environment for all employees. [...] We must treat customers with high standards of honesty, fairness and courtesy. Customers must be able to voice their concerns easily and we must deal with complaints and disputes fairly and quickly.\n\nWe seek to outperform our competitors fairly and honestly. We seek competitive advantage through superior performance, never through unethical or illegal business practices.",
+        "score": 0.03882902,
+        "raw_content": null,
+        "id": "1c80b3-11"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/NpEDzdbYcbFs",
+        "title": "Manulife",
+        "content": "# Manulife\nwww.manulife.com\nLegal name: Manulife Financial Corporation\nAlso known as: the manufacturers life insurance company\nIndustry: Insurance\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/manulife-financial · 421,645 followers\n\nDescription: Manulife is a leading international financial services group that helps people make their decisions easier and lives better. [...] \n## Products and services\n- Business areas: Insurance Services, Wealth Management, Financial Planning, Retirement Planning\n- Products: Life Insurance, Annuities, Investment Products, Retirement Planning Services, Wealth Management Services, Financial Advisory Services\n- Categories: insurance, finance/finance, customers, canada, advisors, services, finance, financial exchanges, financial services, financial-services, financial-management, investment-management [...] \n## Locations\n- Offices:\n  - 500 King St N, Waterloo, ON N2L, CA\n  - 223-231 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 25 Water St S, Kitchener, ON N2G 4Z4, CA\n  - 200 Bloor St E, Toronto, Ontario M4W, CA\n  - 250 Bloor St E, Toronto, ON M4W 1E6, CA\n  - 223 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 51 Bras Basah Rd, Singapore, Singapore 189554, SG\n  - Quezon Ave 1050, Quezon City, National Capital Region, PH\n  - Jalan Jenderal Sudirman, Lombok Barat, West Nusa Tenggara 83311, ID",
+        "score": 0.023734685,
+        "raw_content": null,
+        "id": "08881a-12"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1478482/000119312523257006/d539366d485bpos.htm",
+        "title": "John Hancock Exchange-Traded Fund Trust",
+        "content": "Manulife, Manulife Investment Management, Stylized M Design, and Manulife Investment Management & Stylized M Design are trademarks of The Manufacturers Life Insurance Company and are used by its affiliates under license. [...] Operating primarily as John Hancock in the United States and Manulife elsewhere, it provides financial protection products and advice, insurance, as well as wealth and asset management services through its extensive network of solutions for individuals, groups, and institutions. Its global headquarters are in Toronto, Canada, and it trades as ‘MFC’ on the Toronto Stock Exchange, NYSE, and the Philippine Stock Exchange, and under '945' in Hong Kong. [...] Manulife Investment Management (North America) Limited\n\nManulife Investment Management (Hong Kong) Limited\n\nPT Manulife Aset Manajemen Indonesia\n\nManulife Investment Management (Japan) Limited Manulife\n\nInvestment Management (Malaysia) Bhd. Manulife Investment\n\nManagement and Trust Corporation\n\nManulife Investment Management (Singapore) Pte. Ltd.\n\nManulife IM (Switzerland) LLC\n\nManulife Investment Management (Taiwan) Co., Ltd.\n\nManulife Investment Management (Europe) Limited",
+        "score": 0.015543648,
+        "raw_content": null,
+        "id": "41563e-13"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1478482/000119312523201190/d473179d485apos.htm",
+        "title": "John Hancock Exchange-Traded Fund Trust",
+        "content": "Manulife, Manulife Investment Management, Stylized M Design, and Manulife Investment Management & Stylized M Design are trademarks of The Manufacturers Life Insurance Company and are used by its affiliates under license. [...] Operating primarily as John Hancock in the United States and Manulife elsewhere, it provides financial protection products and advice, insurance, as well as wealth and asset management services through its extensive network of solutions for individuals, groups, and institutions. Its global headquarters are in Toronto, Canada, and it trades as ‘MFC’ on the Toronto Stock Exchange, NYSE, and the Philippine Stock Exchange, and under '945' in Hong Kong. [...] Manulife Investment Management (North America) Limited\n\nManulife Investment Management (Hong Kong) Limited\n\nPT Manulife Aset Manajemen Indonesia\n\nManulife Investment Management (Japan) Limited Manulife\n\nInvestment Management (Malaysia) Bhd. Manulife Investment\n\nManagement and Trust Corporation\n\nManulife Investment Management (Singapore) Pte. Ltd.\n\nManulife IM (Switzerland) LLC\n\nManulife Investment Management (Taiwan) Co., Ltd.\n\nManulife Investment Management (Europe) Limited",
+        "score": 0.015543648,
+        "raw_content": null,
+        "id": "11f55e-14"
+      },
+      {
+        "url": "https://mnpdebt.ca/-/media/files/mnpdebt/corporate/corporate-engagements/receivership/turuss-canada-industry-co-ltd/sale-approval-motion-record-receiver-june-1-2021.pdf",
+        "title": "Sale Approval Motion Record - Receiver - June 1, 2021",
+        "content": "24. The Emix Statement of Claim identifies Fortune Gate as the indemnifier of Turuss’ lease obligations for the Total Hardwood Pickering location. Elite International Forest Ltd. 25. In its initial meeting with the Company’s only known employee Hingston, the onsite property manager, Hingston advised that Turuss had provided him with group health benefits through Manulife (the “Manulife Plan”). 26.",
+        "score": 0.01461567,
+        "raw_content": null,
+        "id": "4b5d8d-15"
+      },
+      {
+        "url": "https://www.jhinvestments.com/content/dam/jhi-investments/JHINV/public/Target-DateFunds/Documents/SAIs/target-date-2070-sai-jhi.pdf",
+        "title": "Statement of Additional Information Supplement",
+        "content": "Manulife, Manulife Investments, Stylized M Design, and Manulife Investments & Stylized M Design are trademarks of The Manufacturers Life Insurance Company and John Hancock, and the Stylized John Hancock Design are trademarks of John Hancock Life Insurance Company (U.S.A.). Each are used by it and by its affiliates under license. [...] Its global headquarters are in Toronto, Canada, and it trades as ‘MFC’ on the Toronto Stock Exchange, NYSE, and the Philippine Stock Exchange, and under '945' in Hong Kong.\nManulife Financial can be found on the Internet at manulife.com. [...] Appendix A Manulife IM advisory affiliates in scope of policy and investment management business only Manulife Investment Management Limited Manulife Investment Management (North America) Limited Manulife Investment Management (Hong Kong) Limited PT Manulife Aset Manajemen Indonesia1 Manulife Investment Management (Japan) Limited Manulife Investment Management (Malaysia) Bhd. Manulife Investment Management and Trust Corporation Manulife Investment Management (Singapore) Pte. Ltd. Manulife IM",
+        "score": 0.01450358,
+        "raw_content": null,
+        "id": "05a73a-16"
+      },
+      {
+        "url": "https://www.jhinvestments.com/content/dam/jhi-investments/JHINV/public/MutualFunds/Documents/SAIs/fye-may-31-sai-jhi.pdf",
+        "title": "fye-may-31-sai-jhi.pdf",
+        "content": "> Manulife, Manulife Investments, Stylized M Design, and Manulife Investments & Stylized M Design are trademarks of The Manufacturers Life Insurance Company and John Hancock, and the Stylized John Hancock Design are trademarks of John Hancock Life Insurance Company (U.S.A.). Each are used by it and by its affiliates under license. [...] \n# Statement of Additional Information Supplement\nIts global headquarters are in Toronto, Canada, and it trades as ‘MFC’ on the Toronto Stock Exchange, NYSE, and the Philippine Stock Exchange, and under '945' in Hong Kong. Manulife Financial can be found on the Internet at manulife.com. The following table sets forth each fund's inception date: \n\nFund Commencement of Operations \n\nBond Fund September 15, 1995 (successor to Transamerica Investment Quality Bond Fund, which commenced operations on November 9, 1973) California Municipal Bond Fund [...] \n# Manulife IM advisory affiliates in scope of policy and investment management business only\n# Appendix A \n\nManulife Investment Management Limited \n\nManulife Investment Management (North America) Limited Manulife Investment Management (Hong Kong) Limited \n\nPT Manulife Aset Manajemen Indonesia 1\n\nManulife Investment Management (Japan) Limited",
+        "score": 0.0139557095,
+        "raw_content": null,
+        "id": "58e075-17"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/855886/000119312523252106/d554931d424b3.htm",
+        "title": "JOHN HANCOCK PREMIUM DIVIDEND FUND",
+        "content": "an indirect principally owned subsidiary of John Hancock Life Insurance Company (U.S.A.), a subsidiary of Manulife Financial Corporation (“Manulife Financial” or the “Company”). Manulife Financial is the holding company of The\nManufacturers Life Insurance Company (the “Life Company”) and its subsidiaries. John Hancock Life Insurance Company (U.S.A.) and its subsidiaries (“John Hancock”) today offer a broad range of financial products and services, [...] groups and institutions. Its global headquarters are in Toronto, Canada, and it trades as ‘MFC’ on the Toronto Stock Exchange, New York Stock Exchange (the “NYSE”), and the Philippine Stock Exchange, and under ‘945’ in\nHong Kong. Manulife Financial Corporation can be found on the Internet at manulife.com.\n\nThe Advisor serves as investment advisor to the Fund and is\nresponsible for monitoring the Subadvisor’s services to the Fund. [...] Any deviation from this\npolicy will only be permitted with the prior approval of the chief investment officer or chief administrative officer (or their designee), with the counsel of the chief compliance officer/general counsel.\n\nAppendix A\n\nManulife IM advisory affiliates in scope of\npolicy and investment management business only.\n\nManulife Investment Management Limited\n\nManulife Investment Management (North America) Limited\n\nManulife\nInvestment Management (Hong Kong) Limited",
+        "score": 0.0130707845,
+        "raw_content": null,
+        "id": "851e05-18"
+      },
+      {
+        "url": "https://www.stocktitan.net/sec-filings/JHI/n-2-john-hancock-investors-trust-sec-filing-e96383f0f11a.html",
+        "title": "John Hancock Investors Trust may offer up to 1M shares | JHI SEC Filing - Form N-2",
+        "content": "# John Hancock Investors Trust may offer up to 1M shares\n## FAQ\n### How much debt did JHI report at October 31, 2026?\n2015)3\n\nBoard Member, United of Omaha Life Insurance Company (since\n\n2022); Board Member, Mutual of Omaha Investor Services, Inc.\n\n(since 2022);  Foresters Financial, Chief Executive Officer\n\n(2018–2022) and board member (2017–2022); Manulife\n\nFinancial and John Hancock, more than 20 years, retiring in 2012\n\nas Chief Executive Officer, John Hancock and Senior Executive\n\nVice President, Manulife  Financial.\n\nTrustee of various trusts within the John Hancock Fund Complex [...] Any deviation from this policy will only be permitted with the prior approval of the global chief investment officer in consultation with the chief sustainability officer, Manulife IM.\n\nAppendix A\n\nManulife IM advisory affiliates in scope of policy and investment management business only\n\nManulife Investment Management Limited\n\nManulife Investment Management (North America) Limited\n\nManulife Investment Management (Hong Kong) Limited\n\nPT Manulife Aset Manajemen Indonesia1 [...] Manulife Investment Management (Japan) Limited\n\nManulife Investment Management (Malaysia) Bhd. Manulife Investment Management and Trust Corporation\n\nManulife Investment Management (Singapore) Pte. Ltd.\n\nManulife IM (Switzerland) LLC\n\nManulife Investment Management (Taiwan) Co., Ltd.1\n\nManulife Investment Management (Europe) Limited\n\nManulife Investment Management (US) LLC",
+        "score": 0.011463797,
+        "raw_content": null,
+        "id": "501f70-19"
+      }
+    ],
+    "response_time": 2.99,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "8a17359c-5d56-47cb-a5f2-7a6bcdfde8ec"
+  }
+}

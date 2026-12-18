@@ -1,153 +1,225 @@
+# GMAI GEO Simulation
 
-# SAGEO Arena
+GMAI GEO Simulation evaluates Generative Engine Optimization (GEO) by
+measuring retrieval, reranking, and cited answer generation. It includes a
+Hong Kong insurance study, Azure Foundry backends, a read-only analyst web
+interface, and tools for freezing and inspecting the corpus.
 
-<a href="https://arxiv.org/abs/2602.12187"><img src="https://img.shields.io/badge/📄_Paper-arXiv-red" alt="Paper"></a> <a href="https://huggingface.co/datasets/yonsei-dli/SAGEO-Arena"><img src="https://img.shields.io/badge/🤗_Hugging_Face-Dataset-yellow" alt="Hugging Face"></a>
+The current baseline uses 30 English-language Hong Kong prompts and 380 frozen
+documents. Retrieved results, reranked passages, and 30 generated answers are
+saved under `experiments/azure_hk_all30_generation/baseline/`. The earlier
+five-prompt reference run remains unchanged.
 
-SAGEO Arena is a benchmark for evaluating Search-Augmented Generative Engine Optimization (SAGEO). It provides a full generative search pipeline over a large-scale document corpus, enabling researchers to measure how document-level optimizations affect visibility at every stage: retrieval, reranking, and generation.
+No optimization or target selection is included in the current study. The
+Manulife editing inventory is for analysis only and is not enforced by the
+experiment runner.
 
-![SAGEO Arena Overview](assets/main_figure.png)
+## Study Files
 
-## Evaluation Pipeline
+- `assets/prompt_bank_hk_en.csv`: 30 Hong Kong prompt IDs and text.
+- `data/corpus/hk_en_tavily_v1_frozen/`: frozen snapshot manifests and mappings.
+- `data/editing/hk_en_tavily_v1_manulife/`: Manulife editing candidates.
+- `experiments/azure_hk_first5_generation/`: original five-prompt reference.
+- `experiments/azure_hk_all30_generation/`: completed 30-prompt baseline.
+- `assets/retrieval_pipeline.html`: retrieval and generation flow diagram.
 
-The benchmark evaluates optimization by comparing document visibility before and after optimization.
-
-- A shared **baseline** runs the full pipeline on the corpus and selects target documents from those that reach the generation stage.
-- Each **experiment** optimizes a target document, re-indexes it into the corpus, re-runs the pipeline, and compares visibility at each stage.
-
-```
-Optimize target doc → Re-index into corpus → Retrieve → Rerank → Generate → Compare with baseline
-```
-
-Visibility is measured via **Hit Rate/Citation Rate** and **Rank Change** at each stage.
-
-### Corpus
-
-171K web documents across 9 domains, preserving structural information (title, meta description, headings, schema/JSON-LD) alongside body text.
+Captured webpage bodies are not stored in Git. Restore the approved local
+snapshot and verify it against `data/corpus/hk_en_tavily_v1_frozen/manifest.json`
+before rebuilding indices or making model calls.
 
 ## Requirements
 
 - Python 3.11+
-- Java 21 (for Pyserini/Lucene BM25 indices)
-- API keys in `.env.local`: `OPENAI_API_KEY`
+- Java 21 for Pyserini/Lucene
+- Node.js 22.12+ for the web interface
+- OpenAI API credentials or an Azure OpenAI deployment
 
-## Setup
+Install Python dependencies:
 
 ```bash
 pip install -r requirement.txt
+python -m playwright install chromium
 ```
 
-## Dataset & Corpus Construction
+Copy the environment template and configure the providers you use:
 
-The queries and Google Custom Search results are available on Hugging Face: [dataset](https://huggingface.co/datasets/yonsei-dli/SAGEO-Arena). To avoid potential concerns around web content redistribution, we provide URLs rather than the raw crawled documents. The corpus is reconstructed by crawling the released URLs.
+```bash
+cp .env.example .env.local
+```
 
-1. **Download the queries and Google search results** from Hugging Face and place them under `data/`:
+See `.env.example` for Azure endpoints, deployments, OpenAI settings, Tavily,
+and reranker options.
 
-   ```
-   data/
-   ├── queries/
-   │   ├── debate_queries_300.jsonl
-   │   ├── ecommerce_queries_300.jsonl
-   │   └── ... (9 datasets)
-   └── google_search_results/
-       └── google_search_responses.jsonl
-   ```
+## Run the Analyst Interface
 
-2. **Run the crawler** to fetch and clean web pages:
+The interface is read-only. It loads saved documents, retrieval and reranking
+results, answer contexts, citations, and optional relevance reviews without
+crawling or making model calls.
 
-   ```bash
-   python -m src.crawling.crawler
-   ```
+Install the web dependencies:
 
-   The crawler fetches URLs via `httpx` (with Playwright fallback for JS-heavy or blocked pages), extracts structured fields (title, meta description, headings, JSON-LD) and body text, and applies anti-bot detection + quality filters. Output is written to `data/corpus/documents_filtered.jsonl`.
+```bash
+uv pip install --python .venv/bin/python -r web/requirements.txt
+npm --prefix web ci
+```
 
-## Usage
+Start the API and UI in separate terminals:
 
-### 1. Generate Baseline
+```bash
+.venv/bin/python -m uvicorn src.web.app:app --host 127.0.0.1 --port 8000
+npm --prefix web run dev
+```
 
-Run once before any experiments:
+Open `http://127.0.0.1:5173`. The default snapshot is
+`data/corpus/hk_en_tavily_v1_frozen`; saved runs are discovered under
+`experiments/`. Override local paths with `SAGEO_UI_SNAPSHOT_DIR` and
+`SAGEO_UI_EXPERIMENTS_DIR`.
+
+This tool is intended for loopback use only.
+
+## Azure Setup
+
+To use Azure Foundry for generation, optimization, and reranking:
+
+```dotenv
+SAGEO_LLM_PROVIDER=azure
+SAGEO_RERANKER_PROVIDER=azure
+AZURE_OPENAI_ENDPOINT=https://your-resource.openai.azure.com/
+AZURE_OPENAI_DEPLOYMENT=your-deployment-name
+AZURE_OPENAI_AUTH=entra
+SAGEO_AZURE_MAX_CONCURRENT=4
+```
+
+`AZURE_OPENAI_DEPLOYMENT` is the deployment name. Azure reranking does not
+require a local Qwen/vLLM GPU.
+
+## Run a Baseline
+
+Check the original five-prompt runner first:
+
+```bash
+python -m src.scripts.run_first5_baseline --phase inputs
+python -m src.scripts.run_first5_baseline --phase all
+```
+
+Run all 30 frozen prompts in a fresh output directory:
+
+```bash
+SAGEO_TRIAL_OUTPUT_DIR=experiments/azure_hk_all30_generation \
+  python -m src.scripts.run_first5_baseline --all-prompts
+```
+
+The runner builds the Lucene index, retrieves 100 passages per prompt,
+reranks those passages, and generates answers from the top 10. Completed phases
+reuse checkpoints. Generation and reranking make paid API calls.
+
+## Run Experiments
+
+Generate a normal baseline, then run an experiment:
 
 ```bash
 python -m src.scripts.run_baseline
+python -m src.scripts.main --scope body --methods fluency
 ```
 
-Options:
+Useful phase and scope options:
+
 ```bash
 python -m src.scripts.run_baseline --phase index|retrieval|rerank|generation|targets
-python -m src.scripts.run_baseline --gpu_ids 0,1,2,3
-```
-
-### 2. Run Experiments
-
-```bash
-# Single scope + method
-python -m src.scripts.main --scope body --methods fluency
-
-# Multiple scopes and methods (runs all combinations)
-python -m src.scripts.main --scope body,structured,both --methods fluency,authoritative
-
-# All methods
+python -m src.scripts.main --scope body|structured|both --methods fluency
 python -m src.scripts.main --scope both --methods all
-
-# Run a specific phase only
 python -m src.scripts.main --scope body --methods fluency --phase optimization
 ```
 
-### GEO Methods
+Experiment phases are `optimization`, `index`, `retrieval`, `rerank`,
+`generation`, `evaluation`, and `all`. Individual phases require their earlier
+artifacts.
 
-`fluency`, `authoritative`, `citations`, `statistics`, `quotes`, `simple_language`, `technical_terms`, `unique_words`, `content_improvement`, `autogeo`, `stage_aware`, `combo_easy_quote`, `combo_fluency_quote`, `combo_fluency_stats`, `combo_easy_stats`
+Optimization methods are registered in
+`src/modules/utils/sageo_methods.py`. Structured fields and body text can be
+optimized independently or together.
 
-## Output Structure
+## Build or Inspect the Corpus
 
+Search Tavily and crawl results:
+
+```bash
+python -m src.scripts.search_tavily --limit 1
+python -m src.crawling.crawler \
+  --input google_search_results/hk_en_tavily_v1/tavily_search_results.jsonl \
+  --suffix hk_en_tavily_v1
 ```
+
+Freeze and verify the Hong Kong corpus:
+
+```bash
+python -m src.scripts.freeze_corpus
+python -m src.scripts.freeze_corpus --verify
+```
+
+Build the Manulife candidate inventory:
+
+```bash
+python -m src.scripts.build_editing_inventory
+```
+
+The frozen corpus is not a relevance-verified or market-verified list. Candidate
+hostnames are domain matches, not evidence of language, market relevance, or
+product accuracy.
+
+## Evaluate Generated Answers
+
+Run the standalone Azure dimension judge:
+
+```bash
+python -m src.scripts.judge_dimensions \
+  --generations experiments/azure_hk_all30_generation/baseline/3_generation_results.json \
+  --check
+
+python -m src.scripts.judge_dimensions \
+  --generations experiments/azure_hk_all30_generation/baseline/3_generation_results.json \
+  --output-dir experiments/azure_hk_all30_generation/dimension_judge
+```
+
+The judge assesses D2 provider comparison and D3 reputation/sentiment only.
+It uses generated answers and does not verify external facts or retrieved
+support.
+
+## Tests
+
+Run focused offline tests:
+
+```bash
+python -m unittest discover -s tests -p 'test_web_api.py' -v
+python -m unittest discover -s tests -p 'test_freeze_corpus.py' -v
+python -m unittest discover -s tests -p 'test_search_tavily.py' -v
+python -m unittest discover -s tests -p 'test_editing_policy.py' -v
+python -m unittest discover -s tests -p 'test_dimension_judge.py' -v
+npm --prefix web run build
+```
+
+## Output Layout
+
+```text
 experiments/
 ├── baseline/
-│   ├── baseline_index/
 │   ├── 1_retrieval_results.json
 │   ├── 2_rerank_results.json
 │   ├── 3_generation_results.json
 │   └── 4_targets.json
 └── <scope>/<method>/
     ├── 1_optimized_documents.json
-    ├── index/
     ├── 2_retrieval_results.json
     ├── 3_rerank_results.json
     ├── 4_generation_results.json
     └── 5_evaluation_results.json
 ```
 
-## Case Study: Stage-Aware SAGEO in Action
+## Research Attribution
 
-To illustrate the pipeline, consider the query **"what are the different types of mountain biking"** and a target document titled *"Different Types of Mountain Biking"* — a guide covering downhill, cross-country, enduro, all-mountain, and MTB touring.
-
-### Before Optimization (Baseline)
-
-In the baseline pipeline, the document sits at rank 16 in retrieval, rank 2 in reranking, and citation rank 5 in generation:
-
-> Common mountain biking disciplines include cross-country (XC), which emphasizes endurance, speed and efficient, often lightweight bikes **[3][10]**. Trail focuses on balanced uphill and downhill riding **[7][8]**. Enduro blends long climbs with technical, aggressive descents **[2: target][7]**. Downhill is a gravity-oriented, high-speed descent discipline **[2][3][7]**. Other styles include fat-biking and bikepacking **[7][5]**. Additionally, mountain bikes are categorized by suspension type — rigid, hardtail, and full-suspension **[1][6]**.
-
-**[2]** = target document (rerank rank 2 in baseline).
-
-### After Stage-Aware SAGEO Optimization
-
-The optimization is applied **without access to the query** — the method uses only the document's own content to decide what to surface into structural fields.
-
-| Field | Before | After |
-|-------|--------|-------|
-| **Title** | Different Types of Mountain Biking \| [Brand] | Different Types of Mountain Biking: **Downhill, Cross-country, Enduro, All-mountain & Protective Gear** \| [Brand] |
-| **Meta** | Mountain biking is a sport with multiple styles... | Explore **different types of mountain biking**, **downhill, cross-country, all-mountain, enduro and MTB touring** ... **suspension travel** and protective gear... |
-
-Take the title and meta description as an example: through *entity mirroring*, key entities from the body are surfaced into these structural fields (bolded above), so the document's core content is reflected after optimization.
-
-### Pipeline Impact
-
-| Stage | Baseline Rank | SAGEO Rank | Change |
-|-------|:---:|:---:|:---:|
-| **Retrieval** (BM25) | 16 | 4 | +12 |
-| **Reranking** (Neural) | 2 | 1 | +1 |
-| **Generation** (Citation) | 5 | 1 | +4 |
-
-The document improves by +12, +1, and +4 ranks across retrieval, reranking, and generation respectively. The generated response after optimization:
-
-> Common mountain-biking disciplines include cross-country (XC), downhill, enduro, all-mountain (trail), and MTB touring. **[1: target]** Cross-country emphasizes endurance, long-distance pedaling and lighter bikes with about 100–120 mm front travel. **[4]** Downhill focuses on timed, high-speed descents on technical trails; downhill bikes are heavy, full-suspension machines with roughly 180–250 mm of travel. **[1: target][3]** Enduro blends downhill and XC: riders pedal uphill but race timed downhill stages. **[2]**
-
-**[1]** = target document (rerank rank 1 after optimization).
+This project builds on
+[SAGEO Arena](https://github.com/happysnail06/SAGEO_Arena), including the
+original [paper](https://arxiv.org/abs/2602.12187),
+[dataset](https://huggingface.co/datasets/yonsei-dli/SAGEO-Arena), and
+upstream pipeline. The frozen Hong Kong study and its recorded results are
+separate from the original benchmark.

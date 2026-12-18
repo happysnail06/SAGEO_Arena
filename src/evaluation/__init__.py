@@ -1,5 +1,5 @@
 """
-Evaluation module for SAGEO experiments.
+Evaluation module for GMAI GEO Simulation experiments.
 
 Core metrics (metrics.py):
 - find_doc_rank: Find document rank in reranked results

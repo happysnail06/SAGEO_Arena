@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-003",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "How do Manulife and AXA compare on VHIS coverage and out-of-pocket costs for private hospital care in Hong Kong?"
+  },
+  "request": {
+    "query": "How do Manulife and AXA compare on VHIS coverage and out-of-pocket costs for private hospital care in Hong Kong?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:26.467518+00:00",
+  "response": {
+    "query": "How do Manulife and AXA compare on VHIS coverage and out-of-pocket costs for private hospital care in Hong Kong?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://blog.moneysmart.hk/en/vhis/voluntary-health-insurance-scheme-vhis-flexi-plan",
+        "title": "Voluntary Health Insurance Scheme (VHIS) Flexi Plan",
+        "score": 0.47073665,
+        "content": "# Compare VHIS flexi plan: Which one is more value for money?\nBesides relatively affordable premium, benefit items and benefit limits are also important to be considered. From the same example, Manulife First VHIS Flexi Plan (Ward) with Major Medical covers various benefit items such as room and board, intensive care, prescribed diagnostic imaging tests, surgeon’s fee, and pre- and post- confinement/day case procedure outpatient care. For each of these items, it ranks either the first or second –making it better value for money. [...] \n|  |  |  |  |  |\n|---|---|---|---|---|\n| Manulife First VHIS Flexi Plan (Ward) (With Major Medical) | AIA Voluntary Health Insurance Flexi Scheme (Ward) (With Supplemental Major Medical) (Non-Network Benefit) | PRUHealth FlexiChoice Medical Plan(Ward) (With PRUHealth Major Option 1) | AXA Smart Medicare (Regular) (With Supplemental Major Medical) |  |\n| Annual premium rate(Female, ageof 30) | HK$4,522 | HK$4,820.8 | HK$5,547.92 | HK$4,472 | [...] \n# Understand the VHIS Flexi plan details & long-term factors for consideration\n|  |  |  |  |  |\n|---|---|---|---|---|\n| Compare Manulife with AIA/ Prudential/ AXA |  |  |  |  |\n| Manulife First VHIS Flexi Plan (Ward) | AIA Voluntary Health Insurance Flexi Scheme (Ward) (Non-Network Benefit) | PRUHealth FlexiChoice Medical Plan (Ward) | AXA Smart Medicare (Regular) |  |",
+        "raw_content": null,
+        "id": "c6fbc5-00"
+      },
+      {
+        "url": "https://coverhk.com/en",
+        "title": "CoverHK — Comprehensive Hong Kong Insurance, Savings, ILAS & MPF Clause Comparison",
+        "score": 0.45795473,
+        "content": "# Look past opaque star ratings. Compare real policy clauses, IRRs, and fees.\n## Guides\n### 7 Flagship HK Semi-Private Deductible VHIS Plans Compared: Age 35 to Age 70 Premiums & Fine Print\nOfficial Health Bureau data comparing Bowtie Pink, Bupa Hero, AIA Privilege, Manulife Supreme, Cigna Superior, AXA WiseGuard Pro, and PRUHealth VIP across limits, sub-limits, and age 35–70 premiums.\n\nEditorial illustration of Hong Kong semi-private VHIS medical insurance coverage comparison\n\nHigh-End Medical·9 min read·2026-11-23",
+        "raw_content": null,
+        "id": "a30851-01"
+      },
+      {
+        "url": "https://www.10life.com/en/blog/Protection-from-Massive-Medical-Bills-Comparing-VHIS-Semi-Private-Plans",
+        "title": "Protect yourself against exorbitant medical costs! Compare Voluntary Health Insurance Scheme semi-private ward plans. | 10Life",
+        "score": 0.44592163,
+        "content": "As shown in the chart above, for total knee replacement surgery, products that impose itemised limits, such as Manulife and Prudential, are estimated to provide approximately 91% coverage, meaning that the insured person would have to pay around HK$25,000 out of pocket. By contrast, products offering “full reimbursement”, such as AIA, AXA and Bupa, provide almost 100% reimbursement. [...] However, the estimated coverage provided by Manulife and Prudential was only 72%, because the extremely expensive targeted drugs were classified as “non-surgical cancer treatment”, for which the products imposed a limit of HK$120,000. The insured person might therefore have to pay as much as HK$166,000 out of pocket. It should be noted, however, that this case represents only a general scenario. [...] However, “full reimbursement” is still subject to the treatment being “medically necessary” and the expenses being “reasonable and customary”; otherwise, the insurer may reject the claim.\n\n“Full reimbursement” sounds very attractive, but is it necessarily much more expensive than products that “set limits for individual items”? As shown in the chart above, the premiums for the item-limited Manulife and Prudential plans are HK$1,000 to HK$2,000 cheaper for men.",
+        "raw_content": null,
+        "id": "70df44-02"
+      },
+      {
+        "url": "https://www.healthhk101.com/which-vhis-is-best-compare",
+        "title": "Which VHIS Is Best? Comparing Premiums and Benefits Across 10 Popular Plans",
+        "score": 0.36421204,
+        "content": "醫療保險\n\n# Which VHIS Is Best? Comparing Premiums and Benefits Across 10 Popular Plans\n\nWith private hospital medical expenses continuing to climb in Hong Kong, securing a Voluntary Health Insurance Scheme (VHIS) plan has become a cornerstone financial strategy for locals seeking reliable medical coverage alongside tax deductions of up to HK$8,000 per insured person annually. [...] \n## Core Coverage and Feature Comparison of 10 Leading VHIS Plans\n|  |  |  |  |  |  |  |\n|---|---|---|---|---|---|---|\n| Manulife | Manulife Supreme VHIS | HK$10M – HK$25M | Semi-Private / Private | $0 / $16,800 / $28,000 / $80,000 | Yes | Flexible integration with critical illness plans; generous outpatient and TCM limits | [...] \n| AXA | WiseGuard Pro VHIS | HK$10M – HK$20M | Ward / Semi-Private / Private | $0 / $20,000 / $50,000 / $80,000 | Yes | Dedicated post-stroke and cancer rehabilitation; coverage for ancillary therapies |\n| HSBC Life | Health ECX VHIS Plan | HK$10M – HK$30M | Semi-Private / Private | $0 / $20,000 / $50,000 / $80,000 | Yes | Seamless integration with HSBC Online Banking and PayMe; up to 15% family discount |",
+        "raw_content": null,
+        "id": "e9d3e0-03"
+      },
+      {
+        "url": "https://www.pacificprime.com/blog/best-vhis-plans-in-hong-kong.html",
+        "title": "Top 5 VHIS Options in Hong Kong",
+        "score": 0.34798014,
+        "content": "# Top 5 VHIS Options in Hong Kong\n## AXA VHIS-Certified Plans in Hong Kong\n### Smart Medicare\n|  |  |  |  |\n|---|---|---|---|\n| Benefit Item | Regular | Superior | Premier |\n| Room and Board | HKD $800/day | HKD $1,600/day | HKD $4,500/day |\n| Miscellaneous Charges | HKD $14,000/year | HKD $20,000/year | HKD $35,000/year |\n| Specialist Fee | HKD $4,300/year | HKD $5,000/year | HKD $10,000/year |\n| Pre/Post-Confinement Outpatient Care | HKD $580/visit, max HKD $3,000/year | HKD $780/visit, max HKD $5,000/year | HKD $980/visit, max HKD $7,000/year | [...] \n### WiseGuard Medical\nWiseGuard Medical has the following annual benefit limits:\n|  |  |\n|---|---|\n| Benefit Item | Limit |\n| Room and Board | HKD $750/day |\n| Miscellaneous Charges | HKD $14,000/year |\n| Specialist Fee | HKD $4,300/year |\n| Pre/Post-Confinement Outpatient Care | HKD $580/visit, max HKD $3,000/year | [...] \n### WiseGuard Pro\n|  |  |\n|---|---|\n| Benefit Item | Limit |\n| Room and Board | HKD $800/day |\n| Miscellaneous Charges | HKD $14,000/year |\n| Specialist Fee | HKD $4,300/year |",
+        "raw_content": null,
+        "id": "3558ba-04"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/blog/health/private-hospital-fees-reach-record-high-in-2024",
+        "title": "Private hospital fees reach record high in 2026: A breakdown of common surgery and daily hospital room charges!",
+        "score": 0.34004676,
+        "content": "As medical costs continue to rise annually, many people opt for the relatively affordable services of public hospitals. However, with years-long waiting times in public facilities, private hospital care becomes a viable consideration for many, though it is generally acknowledged to be several times more expensive than public hospitals. In this article, we provide a comprehensive comparison of room charges at 13 private hospitals in Hong Kong for your reference. \n\nAXA Medical Insurance Series [...] 【AXA Medical Insurance Series】  \nMultiple medical coverage options tailored to meet your needs.\n\nComparison of intensive care unit (ICU) charges\n\nIf, unfortunately, a patient’s condition deteriorates and requires admission to an Intensive Care Unit (ICU), the costs are significantly higher than standard hospital rooms, with daily fees ranging from HKD 2,500 to HKD 28,800. Below is a comparison of ICU charges at various private hospitals: [...] AXA has won the 10 Life 5-Star Insurance Award for 2026 in both the ‘5-Star VHIS Award” and “5-Star High End Medical Insurance Award” categories. AXA is the only company to have received a 5-star rating for its voluntary health insurance plan for five consecutive years6, showcasing its excellence in health insurance and leadership in the field. It provides you with the market’s only 5-star healthcare protection experience.\n\nKey features of AXA Medical Insurance Series",
+        "raw_content": null,
+        "id": "0ce8a5-05"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/health/manulife-shelter-vhis-standard-plan-leaflet.pdf",
+        "title": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/health/manulife-shelter-vhis-standard-plan-leaflet.pdf",
+        "score": 0.32756075,
+        "content": "It is a VHIS Standard Plan certified by the Health Bureau of the Government of the Hong Kong Special Administrative Region (‘HHB’). The plan is guaranteed renewable annually up to age 100 of the insured person. You will enjoy dedicated protection along your treatment journey. What’s more, you can apply for tax deduction for the premiums paid. If you maintain a healthy lifestyle, you may enjoy premium discounts as special rewards. [...] Dedicated protection along the treatment journey Claimable amount estimate enables better preparations Enjoy special incentives for healthy living Extra savings from tax deduction HealthCompanion – Holistic support throughout your health journey (value-added services) Features highlights Manulife Shelter VHIS Standard Plan is an indemnity hospital insurance product provided and underwritten by Manulife. This product leaflet provides only general information on this product. [...] \n1. Hospitalization benefits Charges for room and board, doctor’s visit, specialist’s fee, intensive care, etc.\n2. Diagnostic benefits Advanced diagnostic imaging tests on inpatient and outpatient basis (see note 1), including CT scan, MRI scan, PET scan, etc.\n3. Surgical benefits Surgeries on inpatient and outpatient basis 4. Pre- and post-treatment benefits Outpatient visit, including physiotherapy, occupational therapy, etc.",
+        "raw_content": null,
+        "id": "c03e50-06"
+      },
+      {
+        "url": "https://top10grid.com/top-10-best-vhis-medical-insurance-plans-hong-kong-2026",
+        "title": "Bowtie Pink VHIS Plan vs. Bupa Hero VHIS Plan: 10 Best HK",
+        "score": 0.32487765,
+        "content": "# Bowtie Pink VHIS Plan vs. Bupa Hero VHIS Plan? VHIS Medical Insurance 2026\n## Institutional Standings by Audited Figure\n07. #7 AXA WiseGuard Pro Medical Insurance VHIS — Bowtie Pink VHIS vs. Bupa Hero VHIS? VHIS Medical Insurance 2026 [...] \n#7\n    \n    ### AXA WiseGuard Pro Medical Insurance VHIS\n    \n    Room Tier: Ward / Semi-Private / Private · Annual Limit: HK$25,000,000 / yr\n    \n    ▲Vote Up▼Vote Down\n    \n    \\+ Compare\n    \n    Why #7? AXA WiseGuard Pro Medical Insurance (VHIS) provides full reimbursement across key inpatient and outpatient cancer benefits up to HK$25,000,000 per year with no lifetime benefit cap and Emma by AXA digital claims.\n    \n    Source:↗ AXA\n    \n    Read more ▾ [...] #8\n    \n    ### Manulife VHIS Flexi Plan (First Choice)\n    \n    Room Tier: Ward / Semi-Private / Private · Annual Limit: HK$22,000,000 / yr\n    \n    ▲Vote Up▼Vote Down\n    \n    \\+ Compare\n    \n    Why #8? Manulife First VHIS Flexi Plan enhances certified VHIS hospital protection with high annual limits up to HK$22,000,000, cashless day-case endoscopy settlement, and step-tracking renewal discounts via ManulifeMOVE.\n    \n    Source:↗ Manulife\n    \n    Read more ▾",
+        "raw_content": null,
+        "id": "e16830-07"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/blog/health/selecting-the-right-vhis-plan-a-handy-quick-guide",
+        "title": "Selecting the right VHIS plan: A handy quick guide!",
+        "score": 0.3063195,
+        "content": "Key features of VHIS\n\nVHIS mainly cover inpatient expenses, surgical fees, and pre/post-confinement outpatient care. Additionally, VHIS may offer a range of value-added services, such as medical consultation and cash allowance for hospitalisation. Importantly, taxpayers in Hong Kong can apply for a tax deduction on qualifying VHIS premiums, with a maximum deduction allowable of qualifying premiums paid of HKD 8,000 per insured person per tax year2. [...] VHIS premiums vary among insurers and are typically determined based on factors such as age and health status. When selecting a plan, it's important to compare premiums and coverage across different insurers to identify a cost-effective option.\n\nFor example, WiseGuard Pro offers full coverage5 for hospitalisation and surgical benefits, with the ‘Standard’ plan option featuring a daily premium as low as HKD 96, providing accessible yet comprehensive healthcare protection. [...] AXA has earned the 10Life 5-star Insurance Award – 2026 for 'VHIS' and '5-star High-End Medical Insurance' (marketing exclusive9 the only VHIS plan in the market that achieved 5-star rating of 10Life Medical Coverage for 5 consecutive years, across all three ward classes), highlighting AXA’s excellence and leadership in healthcare, offering you the only 5-star medical protection experience in the market.\n\nChoosing a comprehensive VHIS plan",
+        "raw_content": null,
+        "id": "6af8f3-08"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/blog/health/grade-3a-hospitals-supporting-your-cross-border-lifestyle",
+        "title": "[Recommended read] The Greater Bay Area&#39;s extensive medical network – Grade 3A hospitals supporting your cross-border lifestyle (2026 update)!",
+        "score": 0.28967303,
+        "content": "1. Check your coverage: First, verify whether your insurance policy covers mainland medical services. Many Hong Kong insurers have expanded their coverage to include treatment in hospitals in the GBA. For instance, AXA's health insurance has a medical network spanning multiple countries - over 2,000 hospitals1 in Hong Kong and mainland China, and more than 10,000 medical service providers around the globe2. [...] \nAlso, AXA has been recognised with prestigious awards, including the 10Life 5-Star VHIS Award and the 10Life 5-Star High End Medical Insurance Award, reflecting AXA’s outstanding performance in the medical insurance field and their leading position, providing the most solid support for your health protection. AXA’s health insurance product is the only4 VHIS plan in the market that achieved 5-Star rating of 10Life Medical Coverage for all three ward classes with no lifetime benefit limit. [...] The term \"market exclusive\" refers to AXA WiseGuard Pro Medical Insurance Plan, which is the only VHIS plan to win the 10Life 5-Star Insurance Award for five consecutive years across all room categories (general ward, semi-private room, and standard private room).",
+        "raw_content": null,
+        "id": "c9fda4-09"
+      },
+      {
+        "url": "https://expatlife.ai/hong-kong/healthcare",
+        "title": "Hong Kong Healthcare 2026: HK$300–600/mo Insurance & Hospitals",
+        "score": 0.28477487,
+        "content": "# Healthcare\n## Private Healthcare for Expats\n* Most employers in Hong Kong provide group medical insurance covering private hospital inpatient and outpatient\n* Employer insurance typically covers: GP visits, specialist referrals, hospital admission, and often dental and maternity\n* VHIS (Voluntary Health Insurance Scheme): government-regulated plans with standard benefits - 1.4 million enrolled; tax-deductible premiums up to HK$8,000/year [...] \n## Health Insurance Options for Expats\n* Employer group insurance: most common; typically covers private hospital inpatient (semi-private ward), outpatient GP and specialist, and sometimes dental\n* International plans (Cigna, Bupa, AXA, Allianz Care): HK$15,000–60,000/year depending on age, coverage area, and deductible\n* Local insurers (AIA, Prudential, Manulife): competitive for Hong Kong-only coverage; 20–30% cheaper than international plans [...] \n* VHIS plans: government-certified with standardized benefits; tax-deductible; good baseline but may not cover all private hospital costs\n* Maternity coverage: private hospital delivery costs HK$60,000–150,000+ (natural/cesarean); ensure maternity is explicitly included in your policy, usually with a 12-month waiting period\n* Pre-existing conditions: most group employer plans cover pre-existing conditions; individual plans typically have waiting periods or exclusions",
+        "raw_content": null,
+        "id": "8e459f-10"
+      },
+      {
+        "url": "https://vhisguide.com/en/plan/manulife-f00019-宏利全護航自願醫保靈活計劃-半私家房+高額醫療保障",
+        "title": "Manulife First VHIS Flexi - Semi-private with SMM | VHISGuide",
+        "score": 0.28378138,
+        "content": "# Manulife First VHIS Flexi Plan - Semi-private Room with SMM\n## Benefits\n(d) 專科醫生費\n\nHK$6,000/year.Written attending-doctor recommendation required.\n\n(e) Intensive care\n\n(e) 深切治療\n\nHK$5,600/day; 25days/year.No duplicate room-and-board payment.\n\nSurgeon's fee — Minor\n\n外科醫生費 — 小型\n\nHK$7,350/surgery.\n\nSurgeon's fee — Intermediate\n\n外科醫生費 — 中型\n\nHK$18,375/surgery.\n\nSurgeon's fee — Major\n\n外科醫生費 — 大型\n\nHK$36,750/surgery.\n\nSurgeon's fee — Complex\n\n外科醫生費 — 複雜\n\nHK$73,500/surgery.\n\n(g) Anaesthetist's fee\n\n(g) 麻醉科醫生費 [...] (l) 精神科治療\n\nHK$35,000/year.Hong Kong inpatient psychiatric treatment on specialist recommendation.\n\nExtra Benefits\n\nIsolation ward charges benefit\n\n隔離病房\n\nHK$2,300/day; 180days/year.Defined infectious diseases and isolation requirements; covers costs above the basic room limit.\n\nHospital companion bed fee reimbursement\n\n住院陪床費\n\nOutpatient kidney dialysis\n\n門診腎臟透析 [...] <!--THE END-->\n- Home nursing出院後私家看護HK$960/visit; HK$19,000/year; 15 within90 days after discharge.Registered-nurse home visits after covered surgery/ICU, on written attending-doctor recommendation.\n- Emergency outpatient treatment for Accident急症門診護理HK$11,000/year.Hospital emergency outpatient treatment within 24 hours after injury; basic cover pays first.\n<!--THE END-->",
+        "raw_content": null,
+        "id": "80f143-11"
+      },
+      {
+        "url": "https://www.manulife.com/en/news/manulife-supreme-offers-full-coverage-major-medical-expenses-including-psychiatric-treatment.html",
+        "title": "Manulife Supreme offers full coverage of major items of medical expenses including psychiatric treatment",
+        "score": 0.28328544,
+        "content": "# Manulife Supreme offers full coverage of major items of medical expenses including psychiatric treatment\nHong Kong – Manulife Hong Kong is pleased to announce the launch of the Manulife Supreme Voluntary Health Insurance Scheme (“VHIS”) Flexi Plan (“Manulife Supreme”), which offers comprehensive, lifetime protection against illness and injuries. Providing full coverage of major medical expenses, with no sub-limits, the plan offers customers access to timely, quality medical care, easing the worry of burdensome medical expenses, including those incurred by psychiatric treatment. [...] Manulife Supreme is an indemnity hospital insurance plan certified under Hong Kong Food and Health Bureau’s VHIS program. Hong Kong residents can apply for tax deductions of up to HK$8,000 per insured person per year on the premiums they pay for the plan. There is no upper limit on the number of dependents eligible for those deductions. [...] \n* All-round lifetime protection: Manulife Supreme is guaranteed renewable annually throughout the lifetime of the insured person. Treatment can take place in a semi-private room in Hong Kong, Australia or New Zealand, or in a standard private room anywhere else in the world. The policy offers full coverage of major treatments and a wide range of benefits, including hospitalization, diagnostic, surgical and other enhancements such as full cover for psychiatric care (limited to Hong Kong only), ",
+        "raw_content": null,
+        "id": "8c95ad-12"
+      },
+      {
+        "url": "https://alea.care/blog/best-international-health-insurance-in-hong-kong-2026",
+        "title": "Best International Insurance Compared (2026) | Hong Kong",
+        "score": 0.28032076,
+        "content": "# Best International Health Insurance in Hong Kong 2026\n## VHIS or international health insurance?\n| VHIS Standard Plan | International health insurance |  |\n|---|---|---|\n| Who sets the terms | Government-certified, the same on every insurer | Each insurer's own policy wording |\n| Tax deduction | Up to HK$8,000 per insured person a year | Only for a VHIS-certified part, if the policy includes one |\n| Renewal | Guaranteed up to age 100, whatever your health | Depends on the insurer's wording | [...] \n| Unknown pre-existing conditions | No cover in year 1, 25% in year 2, 50% in year 3, full from year 4 | Depends on underwriting (full medical declaration or moratorium) |\n| Annual limit | HK$420,000 per policy year, no lifetime limit | Set by each plan |\n| Where you are covered | Worldwide, except psychiatric treatment (Hong Kong only) | The area you choose, for example Asia, worldwide excluding the US, or worldwide | [...] \n| Outpatient care | Only before and after a hospital stay or day procedure: HK$580 per visit, up to HK$3,000 a year | Optional on most plans |\n| Maternity | Not covered | Optional on many plans, after a waiting period |\n| Who can apply | Insurers must consider Hong Kong residents aged 15 days to 80 years | Expats of any nationality, subject to the insurer's acceptance |",
+        "raw_content": null,
+        "id": "3238ea-13"
+      },
+      {
+        "url": "https://expatinsurance.com.hk/vhis-hong-kong-explained",
+        "title": "VHIS Hong Kong Explained: What You Need to Know 2026",
+        "score": 0.27894375,
+        "content": "# What VHIS Hong Kong Certified Plans Must Include\nPublished premiums. Certification requires “premium transparency with premium schedule easily accessible” on the scheme’s website and the insurers’ own[\\[1\\]](#src-8132). You can check what an insurer charges a 55-year-old before you speak to anybody. [...] \n# Guaranteed Renewal, the Clause That Matters Most\nThe second is that it cannot single you out on price either. Where a renewal premium is adjusted, “the rate of adjustment in your case must equally apply to other customers within the same age-gender group of your insurance plan”[\\[2\\]](#src-8132). Premiums still rise — with age, and with medical inflation, which AXA has put at 10.3% for Hong Kong against general inflation[\\[14\\]](#src-8132) — but they rise for your whole age-gender group, not for you personally because you claimed. [...] \n# VHIS Standard and Flexi Explained\nIt offers “basic hospital insurance protection at the level of general ward class”, covering room and board, miscellaneous charges, attending doctor’s visit fee, specialist’s fee, intensive care, surgeon’s fee, anaesthetist’s fee, operating theatre charges, prescribed diagnostic imaging tests, prescribed non-surgical cancer treatments, and pre- and post-confinement outpatient care[\\[3\\]](#src-8132). Every Standard Plan on the market carries the same terms; only the insurer and the price differ.",
+        "raw_content": null,
+        "id": "a97fe6-14"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/medical-protection",
+        "title": "Medical Insurance Plan | Medical Protection | AXA Hong Kong",
+        "score": 0.27425417,
+        "content": "Each month, there are over 2,129,100 doctor consultations in Hong Kong, costing on average HK$260 per private medical consultation. With AXA’s Medical Insurance, not only can you reimburse these charges, but also other medical bills such as surgery,treatment and hospitalization. This enables you to be prepared when faced with unexpected medical expenses. AXA VHIS series provides you comprehensive and flexible medical protection with coverage for unknown pre-existing conditions. [...] Eligible plans under VHIS also allow policy holders to enjoy tax deductions for premiums.\n\nEnjoy up to\n\n7 Months' Premium Refund\n\nUnder the Voluntary Health Insurance Scheme (“VHIS”), AXA brings you “AXA WiseGuard Pro Medical Insurance Plan”, “AXA WiseGuard Medical Insurance Plan” and “Smart Medicare”, providing you comprehensive and flexible protection.\n\n4 months' Premium Refund",
+        "raw_content": null,
+        "id": "42fb91-15"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/health/vhis-supreme-leaflet.pdf",
+        "title": "Manulife Supreme VHIS Flexi Plan",
+        "score": 0.27347738,
+        "content": "# Manulife Supreme VHIS Flexi Plan\n(see note 1), including:\n- Other enhanced benefits: Psychiatric treatments, hospital companion bed, outpatient kidney dialysis, pregnancy complications, emergency outpatient care and emergency dental care Wide coverage on pre- and post-hospitalization care to safeguard you throughout the healthcare journey, including follow-up outpatient visits, home nursing, additional outpatient ancillary benefits, Chinese medicine practitioner outpatient care, rehabilitation, etc. To support you in the [...] \nMr Lee underwent a complex liver resection at a private hospital in Hong Kong.\n\n1<sup>st</sup> claim $700,000 $700,000 $4,300,000 $800,000 Liver cancer surgery ($5,000,000 -$700,000)\n\nAfter the surgery, Mr Lee received a series of targeted therapy in Hong Kong.\n\n2<sup>nd</sup> claim $1,800,000 $1,800,000 $2,500,000 $800,000 Targeted therapy ($4,300,000 -$1,800,000)\n\nMr Lee participated in a clinical trial in United States involving a targeted drug not yet widely available. [...] 3<sup>rd</sup> claim $600,000 $600,000 $1,900,000 $200,000 Non-conventional ($2,500,000 -$600,000) ($800,000 -$600,000) treatment\n\nMr Lee was infected with pneumonia. He was confined to an isolation room of a private hospital in Hong Kong for 2 weeks.\n\n4<sup>th</sup> claim $400,000 $400,000 $1,500,000 $200,000 Confinement due ($1,900,000 -$400,000) to pneumonia",
+        "raw_content": null,
+        "id": "2e55fc-16"
+      },
+      {
+        "url": "https://www.pacificprime.com/blog/top-hong-kong-insurance-companies-expats.html",
+        "title": "Top 10 Insurance Companies in Hong Kong for Expats (2026)",
+        "score": 0.26683465,
+        "content": "# Top 10 Insurance Companies for Expats in Hong Kong (2026)\n## 10 Recommended Health Insurance Companies for Expats in Hong Kong\n### AXA Insurance: Tailored Health Plans for Expats in Hong Kong\nThese plans were created to be compliant with Hong Kong’s Voluntary Health Insurance Scheme (VHIS). This scheme was introduced by Hong Kong’s Health Bureau in 2019 and was designed to improve consumers’ access to private healthcare. \n\nEach of these plans shares core benefits of inpatient and cancer coverage while varying in benefits and coverage limits. Their plans also include coverage for unknown pre-existing conditions and guaranteed renewal up to age 100.",
+        "raw_content": null,
+        "id": "70f0b4-17"
+      },
+      {
+        "url": "https://www.bignewsnetwork.com/news/279150041/what-is-vhis-insurance-a-practical-guide-to-coverage-and-tax-benefits",
+        "title": "What Is VHIS Insurance? A Practical Guide to Coverage and Tax Benefits",
+        "score": 0.2654994,
+        "content": "# What Is VHIS Insurance? A Practical Guide to Coverage and Tax Benefits\n## What VHIS Is, and What It Is Not\nBecause participation is voluntary, not every private health policy in Hong Kong is certified. Coverage scope, premiums, acceptance terms, and claims handling still vary by insurer and plan.\n\n## Standard vs Flexi Plans at a Glance\n\nVHIS-certified policies fall into two categories: [...] \n## What VHIS Typically Covers\nIt helps to see how this looks in a live product. The VHIS insurance series from AXA Hong Kong, for example, sets out Standard and Flexi options with their benefits and limits, which gives you a concrete sense of how certified plans present coverage before you compare the certified wording across insurers. [...] \n## How to Choose a VHIS Plan: A 3-Step Checklist\nIf you are comparing providers, review how each certified series presents its Standard and Flexi options. Use any single insurer's plan as a reference point only, and confirm details with official scheme documents and the insurer.\n\n## Before You Buy\n\nVHIS gives Hong Kong residents a clearer way to evaluate private hospital insurance and may offer a tax benefit for certified plans. The scheme sets the floor, not the ceiling, and not every plan will suit every person or family.",
+        "raw_content": null,
+        "id": "271b7d-18"
+      },
+      {
+        "url": "https://adamfayed.com/review-articles/manulife-hong-kong-products-review",
+        "title": "Manulife Hong Kong Products Review | Adam Fayed",
+        "score": 0.26435837,
+        "content": "# Manulife Hong Kong Products Review\n## Manulife Hong Kong Products\n### Manulife Insurance\nThe yearly tax break for VHIS premiums is limited to 8,000 Hong Kong dollars per covered individual, although the number of dependents that qualify for this deduction is not restricted.\n\n##### Manulife Supreme VHIS Flexi Plan\n\nThis reimbursement-based hospital insurance plan offers complete coverage for hospital stays, outpatient care, and procedures, among other medical costs.\n\nHK$0, HK$8,000, HK$22,800, or HK$45,000 yearly deductible options are available. [...] Outpatient services will be covered right away after the policy starts.\n\n##### Manulife First VHIS Flexi Plan\n\nThis is designed for young people or families that want basic coverage at a lower cost for their health insurance.  \nOffers reduced premium costs in comparison to larger all-inclusive plans.\n\nFit for people who are younger or have lower medical costs. [...] \n\n##### Manulife Shelter VHIS Standard Plan\n\nThis is a more basic choice that provides medical coverage with a primary focus on hospitalization under the VHIS offering.\n\nHas more limitations than flexi plans, but it covers different hospitalization costs.\n\nClients are not required to submit medical records to renew their policies yearly.\n\nReasonably priced premiums that are appropriate for anyone on a strict budget.",
+        "raw_content": null,
+        "id": "46cd6c-19"
+      }
+    ],
+    "response_time": 3.16,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "166c283e-8eb0-49fc-b5c9-ab154d39f949"
+  }
+}

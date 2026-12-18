@@ -1,5 +1,5 @@
 """
-SAGEO Main Experiment Runner
+GMAI GEO Simulation Main Experiment Runner
 
 Runs GEO optimization experiments with different methods and scopes.
 Requires baseline to be generated first via run_baseline.py.
@@ -81,6 +81,10 @@ import os
 import subprocess
 import sys
 
+from src.modules.azure_llm import (
+    AzureBackendError, ensure_run_config, experiments_dir, reranker_provider,
+)
+
 def _detect_free_gpus(min_free_memory_gb: float = 38.0) -> list[int]:
     """Detect GPUs with sufficient free memory.
     
@@ -118,6 +122,9 @@ def _early_gpu_setup() -> list[int] | None:
     Returns:
         List of GPU IDs to use for data parallelism, or None to use default.
     """
+    if reranker_provider() == "azure":
+        print("Azure reranker selected; skipping GPU setup")
+        return None
     import argparse
     
     # Quick parse just for --gpu_ids
@@ -155,7 +162,7 @@ from pathlib import Path
 from src.modules import ROOT_DIR
 from src.modules.optimizer import DocumentOptimizer
 from src.modules.generator import GenerationModule
-from src.modules.reranker import QwenReranker
+from src.modules.reranker import QwenReranker, run_azure_rerank
 from src.modules.retriever_bm25 import (
     build_field_jsonl,
     build_indices,
@@ -176,7 +183,7 @@ from src.evaluation import run_evaluation_phase
 # CONSTANTS
 # =============================================================================
 
-EXPERIMENTS_DIR = ROOT_DIR / "experiments"
+EXPERIMENTS_DIR = experiments_dir()
 BASELINE_DIR = EXPERIMENTS_DIR / "baseline"
 
 RETRIEVAL_K = 100  # Top-K for BM25 retrieval
@@ -381,14 +388,21 @@ async def run_optimization_phase(
                 
                 print(f"    Optimized {doc_id} ({len(optimized_docs)}/{len(target_doc_ids)})")
                 
+            except AzureBackendError:
+                raise
             except Exception as e:
                 print(f"    DROPPED {doc_id}: {str(e)[:100]}")
                 failed_docs.add(doc_id)
                 with open(failed_path, "w") as f:
                     json.dump(list(failed_docs), f)
     
-    tasks = [optimize_one(doc_id) for doc_id in docs_to_optimize]
-    await asyncio.gather(*tasks)
+    try:
+        if optimizer.azure_llm is not None:
+            await asyncio.to_thread(optimizer.azure_llm.validate_auth)
+        tasks = [optimize_one(doc_id) for doc_id in docs_to_optimize]
+        await asyncio.gather(*tasks)
+    finally:
+        optimizer.close()
     
     print(f"  Optimization complete: {len(optimized_docs)} success, {len(failed_docs)} failed")
     return optimized_docs, failed_docs
@@ -729,13 +743,17 @@ def run_rerank_phase(
             continue
         valid_query_ids.add(query_id)
     
-    if existing_count >= len(valid_query_ids):
+    if output_path.exists() and not force and existing_count >= len(valid_query_ids):
         print(f"  Rerank complete ({existing_count}/{len(valid_query_ids)} queries)")
         with open(output_path) as f:
             return json.load(f)
     
     if existing_count > 0:
         print(f"  Resuming: {existing_count}/{len(valid_query_ids)} queries done")
+
+    if not valid_query_ids:
+        output_path.write_text("{}", encoding="utf-8")
+        return {}
     
     # Force mode: clear progress
     if force and output_path.exists():
@@ -787,8 +805,12 @@ def run_rerank_phase(
         bm25_results = retrieval_results.get(query_id, [])
         queries_with_bm25.append((query_id, query_text, bm25_results))
     
+    if reranker_provider() == "azure":
+        run_azure_rerank(
+            queries_with_bm25, passage_texts, output_path, RERANK_SAVE_INTERVAL
+        )
     # Multi-GPU mode (data parallelism - each worker uses 1 GPU)
-    if gpu_ids and len(gpu_ids) > 1:
+    elif gpu_ids and len(gpu_ids) > 1:
         import multiprocessing as mp
         ctx = mp.get_context("spawn")  # Required for CUDA
         
@@ -995,6 +1017,8 @@ async def run_generation_phase(
                     "reasoning": result.reasoning,
                     "context_passages": context_passages,
                 }
+            except AzureBackendError:
+                raise
             except Exception as e:
                 print(f"    Error for {query_id}: {str(e)[:50]}")
                 return query_id, {
@@ -1005,8 +1029,13 @@ async def run_generation_phase(
                     "error": str(e),
                 }
     
-    tasks = [generate_one(q) for q in queries_to_run]
-    results = await asyncio.gather(*tasks)
+    try:
+        if generator.azure_llm is not None:
+            await asyncio.to_thread(generator.azure_llm.validate_auth)
+        tasks = [generate_one(q) for q in queries_to_run]
+        results = await asyncio.gather(*tasks)
+    finally:
+        generator.close()
     
     for query_id, result in results:
         generation_results[query_id] = result
@@ -1213,7 +1242,7 @@ async def run_experiment(
 
 
 async def main():
-    parser = argparse.ArgumentParser(description="Run SAGEO experiments")
+    parser = argparse.ArgumentParser(description="Run GMAI GEO Simulation experiments")
     parser.add_argument("--scope", type=str, required=True,
                         help="Optimization scope(s): body, structured, both (comma-separated)")
     parser.add_argument("--methods", type=str, required=True,
@@ -1290,6 +1319,7 @@ async def main():
         return
     
     # Load baseline once
+    ensure_run_config(EXPERIMENTS_DIR)
     baseline = load_baseline(num_per_dataset=args.num_per_dataset)
     
     # Run experiments

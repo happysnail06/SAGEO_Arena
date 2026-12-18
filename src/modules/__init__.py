@@ -1,13 +1,13 @@
 """
-Modules package for SAGEO_Arena.
+Modules package for GMAI GEO Simulation.
 
 Submodules:
     - retriever_bm25: BM25 multi-field retrieval using Pyserini
     - reranker: Neural reranking with Qwen3-Reranker
     - generator: LLM-based answer generation
-    - optimizer: Document-level SAGEO optimization
+    - optimizer: Document-level GEO optimization
     - utils/
-        - sageo_methods: SAGEO optimization method definitions
+        - sageo_methods: GEO optimization method definitions (legacy module name)
         - jsonld_extractor: JSON-LD structured data extraction
 """
 from pathlib import Path

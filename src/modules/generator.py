@@ -18,6 +18,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from pydantic import BaseModel, Field
 
 from src.modules import ROOT_DIR
+from src.modules.azure_llm import AzureLLM, llm_provider
 from src.modules.utils.jsonld_extractor import filter_jsonld_for_generator
 
 
@@ -74,6 +75,12 @@ class GenerationModule:
         self.api_key = api_key
         self.service_tier = service_tier
         self.max_retries = max_retries
+        self.azure_llm = None
+
+        if llm_provider() == "azure":
+            self.azure_llm = AzureLLM("generation", max_retries=max_retries)
+            self.model = self.azure_llm.model
+            return
 
         self.llm = ChatOpenAI(
             model=model,
@@ -177,6 +184,10 @@ class GenerationModule:
 
     async def _invoke_with_flex_retry(self, prompt_text: str) -> GenerationResponse:
         """Invoke LLM with Flex tier retry and fallback to standard."""
+        if self.azure_llm is not None:
+            return await asyncio.to_thread(
+                self.azure_llm.parse, prompt_text, GenerationResponse
+            )
         last_error = None
 
         for attempt in range(self.max_retries):
@@ -252,3 +263,7 @@ class GenerationModule:
         """
         prompt_text = self.build_prompt_from_chunks(query, chunks)
         return await self._invoke_with_flex_retry(prompt_text)
+
+    def close(self) -> None:
+        if self.azure_llm is not None:
+            self.azure_llm.close()

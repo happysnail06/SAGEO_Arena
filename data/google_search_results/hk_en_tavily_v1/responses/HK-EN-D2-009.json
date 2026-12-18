@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-009",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "For someone approaching retirement in Hong Kong how do Manulife and HSBC Life compare on annuity income options?"
+  },
+  "request": {
+    "query": "For someone approaching retirement in Hong Kong how do Manulife and HSBC Life compare on annuity income options?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:43.116278+00:00",
+  "response": {
+    "query": "For someone approaching retirement in Hong Kong how do Manulife and HSBC Life compare on annuity income options?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://coverhk.com/en/guides/hk-hkmc-annuity-vs-qdap-vs-mpf-tvc-retirement",
+        "title": "Hong Kong Retirement Income Blueprint: Official HKMC Annuity Payout Table vs. 8 Private QDAPs & MPF TVC | CoverHK",
+        "score": 0.49909827,
+        "content": "# Hong Kong Retirement Income Blueprint: Official HKMC Annuity Payout Table vs. 8 Private QDAPs & MPF TVC\n## Live Comparison Matrix: HKMC Annuity Plan & 8 Verified Hong Kong QDAPs\n| Plan | Structure | Verified Key Metrics |\n|---|---|---|\n| Manulife (International) Limited logoManulife ManuLeisure Deferred Annuity (QDAP) | Participating QDAP (To Age 85) | Guaranteed IRR (Annual): 1.50%–1.74% p.a.Projected Total IRR: 3.84%–4.29% p.a.Payout Runway: To Age 85 (15–30Y)Yr-1 Surrender Value: 30.2%–41.0% | [...] \n| AIA Deferred Annuity Plan 2 (Participating QDAP) | Participating QDAP | Guaranteed IRR (Age 45M): 0.10%–2.00% p.a.Projected Total IRR: 1.77%–3.87% p.a.Pay / Payout: 5/10Y Pay · 10Y PayoutStart Age: Selectable Age 50–75 |\n| HSBC Life Deferred Income Goal (QDAP) | Bank Participating QDAP | Guaranteed IRR (HKD/USD): 0.94%–1.85% p.a.Projected Total IRR: 4.02% HKD / 4.22% USDGrowth Asset Mix: 0%–40%Tax Deduction Cap: HK$60,000 / yr | [...] \n## Compare\nHong Kong's two major bank-channel QDAPs side by side: BOC Life's 100% guaranteed 3.10%–3.30% HKD/USD IRR vs. HSBC Income Goal's 0.94%–1.65% guaranteed / 3.82%–4.02% projected HKD IRR (up to 4.22% USD).\n\nMulti-Currency Participating Savings (AIA Global Power 3) vs. 100%-Guaranteed QDAP (BOC Life)",
+        "raw_content": null,
+        "id": "fd7d36-00"
+      },
+      {
+        "url": "https://giraffy.com/hk/en/banking/pensions",
+        "title": "Compare the Best Pensions in Hong Kong for August 2026 | Giraffy",
+        "score": 0.4923712,
+        "content": "# Compare Pensions in Hong Kong\n## Live offers\n### 匯豐強積金退休儲蓄計劃 HSBC Life HK\n1.45% AMC\n\n### Sun Life Rainbow MPF Sun Life HK\n\n1.47% AMC\n\n### 恆生強積金超值之選 Hang Seng Life\n\n1.50% AMC\n\n### AIA MPF AIA HK\n\n1.53% AMC\n\n### 宏利人壽 MPF Manulife HK\n\n1.68% AMC\n\n### 朋友互助國際儲蓄計劃 Friends Provident International\n\nHK$500\n\n### 英傑華國際儲蓄計劃 Aviva International\n\nHK$500\n\n### 安盛國際人壽儲蓄計劃 AXA International Life\n\nHK$500\n\n### 加拿大永明人壽國際儲蓄計劃 Canada Life International\n\nHK$500\n\n### Generali 國際儲蓄計劃 Generali International\n\nHK$500\n\n### 宏利國際儲蓄計劃 Manulife International\n\nHK$500 [...] \n### Leading providers in Hong Kong\nAmong MPF and retirement providers, AIA HK, Manulife HK, HSBC Life HK, Sun Life HK and Hang Seng Life are the major players offering both MPF schemes and voluntary annuity and savings plans. International life offices such as Friends Provident International, Aviva International and AXA International Life serve expatriate and higher-net-worth savers, though their charging structures warrant close scrutiny. [...] \n## Pensions in Hong Kong — FAQ\n### What is the best pension or retirement savings account in Hong Kong?\nGiraffy tracks 5 pension and retirement savings products across HSBC Life HK,Sun Life HK,Hang Seng Life,AIA HK,Manulife HK providers in Hong Kong. Compare by Annual Management Charge (AMC) and investment fund range to find the best fit for your retirement timeline.",
+        "raw_content": null,
+        "id": "ff6f16-01"
+      },
+      {
+        "url": "https://annuities.hk/private-annuity-break-even-comparison-aia-vs-prudential-vs-manulife-in-hong-kon",
+        "title": "Private Annuity Break-Even Comparison: AIA vs Prudential vs Manulife in Hong Kong · Annuity Review HK",
+        "score": 0.42518753,
+        "content": "# Private Annuity Break-Even Comparison: AIA vs Prudential vs Manulife in Hong Kong\n## Break-Even Period Analysis: The Core Metric\n### Manulife: 11.0-Year Break-Even on Enhanced Option\nFor a HKD 1,000,000 single premium at age 65, the standard guaranteed monthly income is HKD 7,580 (HKD 90,960 annually), producing a nominal break-even of 10.99 years. Manulife’s “Enhanced Guarantee” option pushes the monthly payout to HKD 8,100 (HKD 97,200 annually), shortening the break-even to 10.29 years. [...] \n## Internal Rate of Return (IRR) Comparison: The True Yield\n### AIA: 2.45% IRR Over 20 Years\nHowever, the annuity’s guaranteed nature and tax-advantaged status under the Inland Revenue Ordinance (Cap. 112) Section 26A—which exempts annuity income from salaries tax—narrows the effective yield gap for high-marginal-rate taxpayers.\n\n### Prudential: 2.12% IRR Over 20 Years\n\nPrudential’s standard option (HKD 72,480 annually) yields an IRR of 2.12% over 20 years. The High Income option (HKD 78,000 annually) improves this to 2.32%. [...] This introduces a risk-reward trade-off: Prudential’s product offers higher potential upside but with a longer guaranteed break-even period.\n\n### Manulife: 2.78% IRR Over 20 Years\n\nManulife’s standard option (HKD 90,960 annually) yields an IRR of 2.78% over 20 years. The Enhanced Guarantee option (HKD 97,200 annually) pushes this to 3.01%, the highest guaranteed IRR among the three products.",
+        "raw_content": null,
+        "id": "74781c-02"
+      },
+      {
+        "url": "https://www.broking.hsbc.com.hk/insurance/lifestage",
+        "title": "https://www.broking.hsbc.com.hk/insurance/lifestage/",
+        "score": 0.3774259,
+        "content": "# Plan for your life’s journey\n## Savings\n### HSBC Swift Save Insurance Plan\nUnderwritten by HSBC Life (International) Limited. T&Cs apply.\n\n### HSBC Income Goal Deferred Annuity Plan\n\nAn annuity plan that provides a monthly income stream after you retire with tax saving benefit. Life insured from age 26 to 65 can apply. [...] Underwritten by HSBC Life (International) Limited. T&Cs apply.\n\nThis plan is certified by the Insurance Authority as a qualifying deferred annuity policy\n\nLimited time offers:\n* Get up to 10% off your first-year premium. T&Cs apply.\n* Earn up to an extra $6,000 RewardCash. T&Cs apply.\nHSBC Flourish Income Annuity Plan\n\nAn annuity plan that provides a monthly income stream after you retire, applicable to life insured who is aged 19 to 75. [...] \n### HSBC EarlyIncome Deferred Annuity Plan\nAn annuity plan that provides a monthly income stream after you retire, with a bonus tax saving. Life insured from 46 to 70 can apply.\n* Pay 5 years and receive a monthly annuity payment after accumulation period for 20 years or to age 99; or accrue them with interest\n* Potentially save on personal tax up to HKD10,20022 View footnote 2 per person each year while paying premium\n* Unpaid annuity can be succeeded by beneficiaries",
+        "raw_content": null,
+        "id": "d2fb4a-03"
+      },
+      {
+        "url": "https://www.coursehero.com/file/255259628/Extension-2docx",
+        "title": "Comparing Annuities: HKMC vs AIA vs Manulife Features & Returns | Course Hero",
+        "score": 0.3765085,
+        "content": "Course Hero Logo\n\nExpert Help\n\n# Extension 2.docx - Annuity Offerings Comparison This...\n\nPages 2\n\nTotal views 83\n* HKU\n* FINANCE\n* FINANCE FINA1310\n* UltraApe804\n* 5/15/2026\n* Extension 2.docx [...] \nAnnuity Offerings ComparisonThis compares the guaranteed returns, fees, and features of Hong Kong's prominent public and private annuities: HKMC Annuity Plan, AIA Deferred Annuity Plan 2, and Manulife ManuLeisure Deferred Annuity.RatesHKMC: Leads in predictable returns with a 100% guaranteed payout rate of at least 5.6% annually (estimated 4% IRR).AIA & Manulife: Both rely partly on non-guaranteed dividends. AIA offers a 1.39%–1.62% guaranteed IRR and 3.67%–3.86% projected total IRR. [...] Manulife provides a 1.63%–1.74% guaranteed IRR with a 4.19%–4.29% projected total IRR.FeesAll three annuities penalize early exits.HKMC: Highly fee-friendly, absorbing the Insurance Authority levy and charging no surrender fees on medical withdrawals, though early full surrender yields a decreasing Guaranteed Cash Value.illnesses. It maintains reduced benefits during the income period but terminates during accumulation, effectively acting as partial critical illness insurance.Recommendation",
+        "raw_content": null,
+        "id": "37c49a-04"
+      },
+      {
+        "url": "https://www.lowrisktradesmart.org/en/tools/manuwealth-vs-hkmc-annuity",
+        "title": "Manulife ManuWealth vs HKMC Annuity Compared | TradeSmart",
+        "score": 0.37536293,
+        "content": "# Manulife ManuWealth vs HKMC Annuity: Compare a Real Quote Side by Side\n- ManuWealth is a Manulife Singapore savings name. Manulife Hong Kong sells GoldenStart, a single premium whole life immediate annuity announced in April 2026.\n- HKMC publishes a guaranteed monthly amount for every entry age from 60 to 85. A 65 year old male putting in HK$2,000,000 receives HK$11,600 a month for life. [...] \n## What each side actually guarantees\n| Dimension | HKMC Annuity Plan | Manulife GoldenStart | Best for |\n|---|---|---|---|\n| Published payout table | Yes, guaranteed monthly amount for ages 60 to 85, both sexes | Not published. Figures come from an adviser illustration | Comparing before you meet anyone: HKMC |\n| Non guaranteed upside | None. The monthly amount is fixed | A non guaranteed terminal bonus sits on top of the guaranteed income | Accepting variability for upside: the private plan | [...] \n## Frequently asked questions\n### Which Manulife plan is the closest match to the HKMC Annuity Plan?\nGoldenStart Whole Life Immediate Annuity Insurance Plan, which Manulife Hong Kong announced on 20 April 2026. Like the HKMC plan it takes a single premium and pays a guaranteed monthly income for life, starting from the first monthiversary. Unlike the HKMC plan it is a participating product, so part of the value sits in a non guaranteed terminal bonus.",
+        "raw_content": null,
+        "id": "2353f6-05"
+      },
+      {
+        "url": "https://retailbank.hsbc.com.hk/ins/en/wellpluschannel?article=202304_wealth_4_ways_to_create_your_own_long_term_income_after_retirement",
+        "title": "HSBC Life | Well+ Lifestyle Channel | HSBC HK - Wealth insights > 4 ways to create your own long-term income after retirement",
+        "score": 0.37376153,
+        "content": "# 4 ways to create your own long-term income after retirement\nIn addition to property and life insurance policies, many retirees may hold sums of cash. They may choose to purchase an annuity to ensure cash flow for a fixed period or even for life to hedge against longevity risks due to their lack of investment experience or low investment risk tolerance.\n\nRetirees can choose “immediate annuities” which are currently offered by the HKMC Annuity Limited (HKMCA) as well as by privately-operated financial institutions. [...] Underwritten by the HKMCA, this immediate annuity plan provides a lifetime, stable and guaranteed monthly annuity income after you have paid the lump sum premium. The advantage is that the annuity amount is fully guaranteed. The beneficiary would receive a lump sum death benefit or continue to receive the guaranteed monthly annuity income until it reaches 105% of the premiums paid. [...] Private insurance companies generally offer “deferred annuities” while other companies offer lifetime annuities. Death benefits of different plans vary accordingly.\n\nInsured limit:\n\n(HKMCA) HKD 5 million (minimum premium HKD 50,000)  \n(Private annuity) Requirements of different financial institutions vary\n\nWhich retirees is an annuity more suitable for?",
+        "raw_content": null,
+        "id": "d773bb-06"
+      },
+      {
+        "url": "https://www.hsbc.com.hk/insurance/products/savings-and-retirement",
+        "title": "Savings Insurance & Retirement Plans - HSBC HK",
+        "score": 0.3424616,
+        "content": "# Why HSBC savings and retirement plans\n## Enjoy steady income in retirement\nChoose your contribution options and how you'll receive your income; you can also enjoy tax savings on premiums paid for selected annuity plans (QDAPs)\n\n### A provider you can count on\n\nHSBC Life is Hong Kong's no. 1 provider of new annuity business\\[@no1annuityprovider], trusted by customers [...] \n# Plan your retirement and enjoy tax savings\n## HSBC Income Goal Deferred Annuity Plan\nA qualifying deferred annuity plan that provides a flexible accumulation and annuity period, with 5 or 10 years of tax-deductible premium payments\n\n### HSBC EarlyIncome Deferred Annuity Plan\n\nA deferred annuity plan offering regular retirement income for 20 years or more, after 5 years of tax-deductible premiums paid [...] \n\n# Steady income stream with annuity plans\n## Income Goal Insurance Plan II\nAn annuity plan that gives you a steady income stream after just 10 years\n\n### HSBC Flourish Income Insurance Annuity Plan\n\nAn annuity plan with 3 years' premium payment period and steady monthly annuity payments after 1 or 3 years for your retirement years\n\n## Suggested articles\n\nThis link will open in a new window",
+        "raw_content": null,
+        "id": "4545e3-07"
+      },
+      {
+        "url": "https://annuities.hk/retirement-annuities-and-senior-employment-in-hong-kong-phased-retirement-and-a",
+        "title": "Retirement Annuities and Senior Employment in Hong Kong: Phased Retirement and Annuity Income Mix · Annuity Review HK",
+        "score": 0.3351332,
+        "content": "# Cross-Market Product Comparison: Hong Kong, Singapore, and Taiwan\n## Hong Kong: The HKMC Annuity Plan and Private Market Alternatives\nThe implied internal rate of return (IRR) on this product, assuming a 20-year life expectancy, is 3.8% per annum, based on the Annuity Review HK’s internal calculation using the HKMC’s published payout schedule.\n\nPrivate market alternatives from insurers such as AIA, Prudential, and Manulife offer higher potential returns but with lower guarantees. [...] The product’s guarantee component is only HKD 3,800 per month, meaning the retiree faces a 37.7% reduction in income if investment returns fall short. The HKMC plan, by contrast, offers a fully guaranteed payout, making it the preferred option for risk-averse retirees.\n\n### Singapore: CPF LIFE as a Mandatory Annuity Benchmark\n\nSingapore’s Central Provident Fund (CPF) LIFE scheme provides a useful comparator. [...] \n## Taiwan: The National Pension Insurance Annuity and Private Market Products\nThe key difference between Taiwan and Hong Kong is regulatory: Taiwan’s FSC mandates that all annuity products must include a minimum guaranteed payout, capped at 2.0% per annum on the premium, per the FSC’s 2023 Regulation on Insurance Product Design (Article 12). This creates a floor but limits upside. Hong Kong’s IA does not impose such a cap, allowing private insurers to offer higher potential payouts but with lower guarantees.",
+        "raw_content": null,
+        "id": "37b10f-08"
+      },
+      {
+        "url": "https://www.about.hsbc.com.hk/-/media/hong-kong/en/news-and-media/200223-hsbc-life-phone-applicaton-service-and-incom-goal-ii-eng-final.pdf",
+        "title": "https://www.about.hsbc.com.hk/-/media/hong-kong/en/news-and-media/200223-hsbc-life-phone-applicaton-service-and-incom-goal-ii-eng-final.pdf",
+        "score": 0.32928386,
+        "content": "On top of steady annuity payments with a higher potential return of up to 3.4%1, the plan also offers customers an option to get their Monthly Annuity Payment for 10, 15 or 20 years to match their personal aspirations. Purchase made before 31 March will allow the annuitant to enjoy a maximum individual tax deductible limit of up to HKD60,000 starting from the current assessment year for a minimum of five years. [...] paid HKD300,080 Projected monthly annuity HKD4,391 Projected total annuity at maturity HKD790,416 Together with the HSBC EarlyIncome Deferred Annuity Plan launched last year, HSBC Life now offers two QDAPs to meet customers’ different retirement needs as follows: HSBC Income Goal Deferred Annuity Plan (enhanced) HSBC EarlyIncome Deferred Annuity Plan Eligibility (age at next birthday basis) Age 26 to 65 applicable to those reaching the age of 25 Age 46 to 70 applicable to those reaching the age [...] \n- Pay 5 years and start to receive a monthly annuity payment for 20 years or up to the age of 99 Flexibility – Receive your monthly annuity payment after the accumulation period or continue to accumulate with non-guaranteed interest Continuity - Unpaid annuity payment can be passed to beneficiaries 4 Target customer: Designed for younger Hong Kong residents who want to save early for retirement Designed for Hong Kong residents who are close to retirement Terms and conditions apply For more",
+        "raw_content": null,
+        "id": "94926a-09"
+      },
+      {
+        "url": "https://www.happyhongkonger.com?p=6298",
+        "title": "5 Hong Kong Providers You Can Trust for Your Annuity Plan [2026]",
+        "score": 0.32648614,
+        "content": "# 4 Best Annuity Plan Providers in Hong Kong for Your Foolproof Retirement\n## 1. 香港年金公司 HKMC Annuity Limited\n* Backed by the Hong Kong Exchange Fund\n* Lifelong guaranteed monthly income\n* Starts payout as early as the next time\n* Simple payment structure\n* 6.1% annuity payout rate\n* Whole-life benefit term\n* Special medical withdrawal up to $1,000,000\n* Lump sum or monthly death benefit\n* Guaranteed “breakeven” total payout\n* No ongoing fees\nCons\n* Limited options for premium payment\n* Lacks flexibility for partial withdrawals\n* No inflation protection [...] \n## 4. Manulife (International) Limited (Incorporated in Bermuda with Limited Liability)\n|  |  |\n| --- | --- |\n| Payout Options | 3.5/5 |\n| Provider Reputation | 5/5 |\n| Tax and Death Benefits | 5/5 |\n| Fees and Charges | 4/5 |\n| Customer Support | 4/5 | [...] \nManulife’s ManuLeisure Deferred Annuity Plan is a solid choice for those looking for stability, flexibility, and added health pr",
+        "raw_content": null,
+        "id": "5801da-10"
+      },
+      {
+        "url": "https://retailbank.hsbc.com.hk/ins/en/lifetalk/blog2/posts/2020/march/publicprivateannuity",
+        "title": "HSBC Life | Public and private annuities – know the difference! | HSBC HK",
+        "score": 0.3197583,
+        "content": "A deft combination of payment and annuity options that empower you to enjoy your senior years on your terms\n\n# Public and private annuities – know the difference!\n\nBuying an annuity early for retirement has been a hot topic recently. But there are public and private annuities, and some are even tax-deductible. Please figure out which plan is right for you before you buy!\n\nSpecial offers [...] \n\nApply for HSBC Income Goal Deferred Annuity Plan to enjoy up to a total of 17.5% off the annualised premium over the first 5 years.  \nNote: Discount of premiums is not tax deductible.\n\nBook now\n\nOffer ends 31 December 2026. T&Cs apply.\n\nDisclaimer",
+        "raw_content": null,
+        "id": "35f09b-11"
+      },
+      {
+        "url": "https://retailbank.hsbc.com.hk/ins/en/lifetalk/blog2/posts/2021/february/qdap_vhis_tax",
+        "title": "HSBC Life | Twin solutions for saving tax and retiring well | HSBC HK",
+        "score": 0.3181673,
+        "content": "# Twin solutions for saving tax and retiring well\nSimon chooses both HSBC Income Goal Deferred Annuity Plan2 and HSBC VHIS Flexi Plan3 to complement his overall retirement plan. Here is the setting of Simon’s Income Goal Deferred Annuity Plan:\n\nQualifying Deferred Annuity Plan (“QDAP”)\n\nIssue age: 35 (Age next birthday)\n\nAnnual premium:\n\nHKD121,625\n\nAccumulation period:\n\n25 years\n\nPremium payment period:\n\n5 years\n\nAnnuity period:\n\n15 years\n\nTotal premium: (HKD121,625 x 5 years) =\n\nHKD608,125 [...] \n\nWhen Simon reaches 60 (age next birthday), he will start receiving his monthly annuity payment in cash. The total amount of his projected monthly annuity payment during the annuity period could be in excess of HKD1.7 million4:\n\nProjected monthly annuity payment5:\n\nHKD9,933\n\n=\n\nGuaranteed monthly annuity payment5:\n\nHKD5,000\n\n\\+\n\nNon-guaranteed monthly annuity payment5:\n\nHKD4,933\n\nTotal projected monthly annuity payment during annuity period:\n\nHKD1,787,895 [...] Notes:\na combined total maximum tax deductible limit per year of HKD120,000.\nSpecial offers\n\nApply for HSBC Income Goal Deferred Annuity Plan to enjoy up to a total of 17.5% off the annualised premium over the first 5 years.\n\nNote: Discount of premiums is not tax deductible.\n\nOffer ends 31 December 2026. T&Cs apply.\n\nDisclaimer",
+        "raw_content": null,
+        "id": "6ed270-12"
+      },
+      {
+        "url": "https://hongkongbusiness.hk/financial-services/more-news/hsbc-life-floats-new-qdap-mobile-app",
+        "title": "HSBC Life floats new QDAP mobile app | Hong Kong Business",
+        "score": 0.31373507,
+        "content": "# HSBC Life floats new QDAP mobile app\nIt also introduced its Deferred Income Goal, an enhanced QDAP with widened eligibility age to cover 26 to 65 year olds, helping them save for retirement whilst enjoying tax benefits. Aside from steady annuity payments with a higher potential return of up to 3.4%, the plan also offers customers an option to get their monthly annuity payments for 10, 15 or 20 years to match their personal aspirations.",
+        "raw_content": null,
+        "id": "ceb1ee-13"
+      },
+      {
+        "url": "https://annuities.hk/annuities-and-retirement-psychology-the-impact-of-financial-security-on-life-sa",
+        "title": "Annuities and Retirement Psychology: The Impact of Financial Security on Life Satisfaction · Annuity Review HK",
+        "score": 0.31278968,
+        "content": "# Annuities and Retirement Psychology: The Impact of Financial Security on Life Satisfaction\n## The Income Certainty Premium: Why Guaranteed Cash Flows Reduce Retirement Anxiety\nThis “income certainty premium” is observable in Hong Kong’s annuity market, where the average monthly payout from a HKD 1 million single-premium deferred annuity purchased at age 65 is approximately HKD 5,800 to HKD 6,500, depending on the insurer and the gender of the annuitant (Hong Kong Federation of Insurers, 2024 Product Comparison Report). [...] \n## Empirical Evidence from the Hong Kong Annuity Market\nThe effect was strongest among retirees with total retirement assets below HKD 3 million, where the annuity functioned as a “floor” of guaranteed income that prevented catastrophic depletion.\n\n## Cross-Market Comparison: Singapore’s CPF LIFE and Taiwan’s National Annuity\n\nHong Kong’s voluntary annuity market operates in the shadow of two mandatory or quasi-mandatory systems in the region. [...] \n## Lessons for Hong Kong’s Policy and Product Design\nThe SFC’s revised Code of Conduct (effective January 2026) will require intermediaries to present a “retirement income comparison” for any client aged 60 or above, showing the projected monthly income from an annuity versus a systematic withdrawal plan, based on the client’s actual asset allocation and assumed market returns.\n\n## The Regulatory Framework: HKMA and SFC Oversight of Annuity Sales\n\nThe sale of annuity products in Hong Kong is governed by a dual regulatory framework.",
+        "raw_content": null,
+        "id": "d3fa72-14"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/demo-business-review/test/manulife-hong-kong-launches-tax-deductible-manuWise-deferred-annuity.html",
+        "title": "Manulife Hong Kong launches tax-deductible ManuWise Deferred Annuity",
+        "score": 0.31048527,
+        "content": "Tax benefits as you save for your retirement: By taking up ManuWise, customers can be entitled to a tax deduction for their qualifying deferred annuity premiums up to a maximum limit of HK$60,0002 per assessment year per taxpayer. \n\nSteady stream of income for retirement: Customers can choose a premium payment term of 5 or 10 years. Once all premiums are paid up, they will start receiving a monthly annuity income for 10 years or 20 years3. [...] This income is comprised of a guaranteed portion, which is stable throughout the annuity income period, and a non-guaranteed portion which is determined by annual dividends built up in the policy. Alternatively, customers can leave their guaranteed and non-guaranteed annuity incomes with Manulife to earn interest4 . [...] 3 For a premium payment term of 5 years, the annuity income period will be 20 years. For a premium payment term of 10 years, customers can choose to receive the annuity income for 10 or 20 years.\n\n4 Annual dividends and the accumulation interest rates of dividends and guaranteed annuity income are not guaranteed and we may change them from time to time.\n\nAbout Manulife Hong Kong",
+        "raw_content": null,
+        "id": "a53742-15"
+      },
+      {
+        "url": "https://www.hsbc.com.hk/insurance/products/savings-and-retirement/income-goal-deferred-annuity",
+        "title": "Income Goal Deferred Annuity Plan | Saving & Retirement - HSBC HK",
+        "score": 0.3060083,
+        "content": "# Retire worry-free with monthly income\nEnjoy financial peace of mind in your retirement with a combination of payment and annuity options, and tax savings\\[@taxdeduction] on premiums paid during premium payment period.\n\nHSBC Income Goal Deferred Annuity Plan is underwritten by HSBC Life, Hong Kong's no.1 provider of new annuity business\\[@no1annuityprovider], and certified by the Insurance Authority as a qualifying deferred annuity policy (QDAP). [...] What's best for your insurance needs? Get tailored guidance from us today.\n\n## Key benefits\n\n### Steady retirement income\n\nFor 10, 15, or 20 years, enjoy monthly annuity payments\\[@monthlyannuitypayment] that include a non-guaranteed special bonus\\[@specialbonus], allowing you to accumulate interest.\n\n### Tailor your plan to your needs\n\nChoose from a stream of monthly payments or a retirement lump sum; freely switch any time during the annuity period [...] \n# You may also be interested in\n## HSBC EarlyIncome Deferred Annuity Plan\nA deferred annuity policy offering regular retirement income for 20 years or more, after 5 years of tax-deductible premiums paid\n\n### HSBC Flourish Income Insurance Annuity Plan\n\nAn annuity plan with 3 years' premium payment period and steady monthly annuity payments after 1 or 3 years for your retirement years",
+        "raw_content": null,
+        "id": "9dd404-16"
+      },
+      {
+        "url": "https://www.zoominfo.com/competitors/manulife-hong-kong/472874666",
+        "title": "Manulife Hong Kong Competitors & Alternatives (2026)",
+        "score": 0.29920757,
+        "content": "# Manulife Hong Kong competitors & alternatives\nWhether you are evaluating retirement planning tools, life insurance protection, or wealth accumulation strategies, understanding how Manulife stacks up against other major insurers in the region is essential. This analysis provides a clear comparison of top alternatives, helping you identify which provider best aligns with your specific financial goals, risk appetite, and service expectations in the competitive Hong Kong insurance landscape. [...] \n## Top Manulife Hong Kong competitors\n### HSBC\nAXA Hong Kong\n\n### AXA Hong Kong\n\nAdd to compare\n\nGeneral and Life InsuranceMid Market\n\nAXA competes with Manulife across both life and general insurance categories. Unlike Manulife’s specialized focus on retirement and MPF, AXA provides a more extensive suite of general insurance products, including property and casualty coverage, offering a one-stop-shop advantage for corporate clients requiring comprehensive risk management solutions beyond standard life insurance.\n\nView company information [...] BOC Group Life Assurance\n\n### BOC Group Life Assurance\n\nAdd to compare\n\nLife Insurance and AnnuitiesMid Market\n\nBOC Life competes with Manulife in the retirement and annuity space, particularly for local residents. While Manulife offers a broader range of global investment options, BOC Life differentiates itself through competitive pricing on savings-focused insurance products and strong ties to the mainland Chinese market, attracting clients seeking cross-border financial stability.",
+        "raw_content": null,
+        "id": "bdae26-17"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/products/save/savings/manuleisure-deferred-annuity.html",
+        "title": "ManuLeisure Deferred Annuity | Savings | Manulife HK",
+        "score": 0.2910816,
+        "content": "A stable annuity income stream for retirement.\n\nAs a Qualifying Deferred Annuity Policy (‘QDAP’) certified by the Insurance Authority, ManuLeisure Deferred Annuity is designed to give you a stable stream of retirement annuity income in the future as well as tax benefits now while you’re saving up for your retirement. So you can enjoy your retirement to your heart’s content. [...] The content of this website does not contain the full terms of the policy(ies), and the full terms can be found in the corresponding policy document(s).\n\nBe prepared with Critical Illness Advance Benefit\n\nGet advances of future guaranteed annuity income as immediate cash if the life insured is diagnosed with cancer, stroke or a heart attack during the annuity income period.\n\nA stable annuity income stream for retirement [...] Receive a monthly annuity income from the Annuity Start Age of your choice at age 55, 60, 65 or 70. Non-guaranteed terminal bonus is also available to support your financial journey.\n\nFlexible financial planning\n\nOption to take a premium holiday for up to two years after the second policy anniversary.\n\nNo medical examination\n\nApplying couldn’t be easier. There’s no need for a medical examination or health questions.\n\nSave on tax while you save for retirement",
+        "raw_content": null,
+        "id": "56e265-18"
+      },
+      {
+        "url": "https://en.prnasia.com/releases/apac/manulife-hong-kong-launches-manudelight-annuity-plan-simple-flexible-retirement-plan-offers-extra-income-protection-214551.shtml",
+        "title": "Manulife Hong Kong launches ManuDelight Annuity Plan Simple, flexible retirement plan offers extra income protection - PR Newswire APAC",
+        "score": 0.28022227,
+        "content": "# Manulife Hong Kong launches ManuDelight Annuity Plan Simple, flexible retirement plan offers extra income protection\nManuDelight's first-in-market feature gives customers both guaranteed income and flexible options, including the ability to enjoy retirement earlier or later than planned. Customers make contributions to the plan during their working lives and then receive regular income upon retirement.\n\nBased on their individual retirement goals, people can choose: [...] \n* How long to pay premiums\n* How much retirement income to receive each month\n* When to start receiving retirement income and until when\n* Whether to receive income for a set period or until their death [...] \nAsked about their preferences for annuity products, 75% of respondents aged 50 to 54 want to start receiving income at age 65, while 60% of those aged 30 to 49 want to start at age 55.\n\n\"As a customer-centric insurer, we created ManuDelight to cater to people's needs for annuity incomes and address what matters most to them,\" Kee said. \"At Manulife, we believe in the three pillars of retirement planning -- build wealth, protect wealth and enjoy wealth.",
+        "raw_content": null,
+        "id": "342b41-19"
+      }
+    ],
+    "response_time": 1.27,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "d3deaeea-0c6d-472c-9828-f191e8965468"
+  }
+}

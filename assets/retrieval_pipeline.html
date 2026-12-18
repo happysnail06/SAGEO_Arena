@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GMAI GEO Simulation — Retrieval and Generation Flow</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #17243b;
+      background: #f3f6fb;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 10% 0%, #e5edff 0, transparent 34rem),
+        #f3f6fb;
+    }
+
+    main {
+      width: min(1740px, 100%);
+      margin: auto;
+      padding: 38px 28px 30px;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #315fd0;
+      font-size: 11px;
+      font-weight: 850;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(30px, 3.8vw, 48px);
+      letter-spacing: -.045em;
+      line-height: 1.08;
+    }
+
+    .lede {
+      max-width: 860px;
+      margin: 13px 0 22px;
+      color: #607087;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin: 0 0 12px;
+      color: #526179;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .legend span { display: inline-flex; align-items: center; gap: 7px; }
+    .swatch { width: 9px; height: 9px; border-radius: 3px; }
+
+    .diagram-wrap {
+      overflow-x: auto;
+      border: 1px solid #dfe6f0;
+      border-radius: 18px;
+      background: #fff;
+      box-shadow: 0 12px 36px rgba(32, 54, 86, .07);
+    }
+
+    svg {
+      display: block;
+      width: 100%;
+      min-width: 1180px;
+      height: auto;
+    }
+
+    .lane {
+      fill: #f8faff;
+      stroke: #e8edf5;
+      stroke-width: 1;
+    }
+
+    .lane-title {
+      fill: #738198;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+    }
+
+    .node {
+      fill: #fff;
+      stroke: #dce4ef;
+      stroke-width: 1.5;
+      filter: url(#shadow);
+    }
+
+    .node-blue { stroke: #9ab6ff; }
+    .node-teal { stroke: #89d3c6; }
+    .node-amber { stroke: #e7c779; }
+    .node-violet { stroke: #c2a8f3; }
+    .node-green { stroke: #9bd5a9; }
+
+    .node-title {
+      fill: #1d2b42;
+      font-size: 15px;
+      font-weight: 800;
+    }
+
+    .node-copy {
+      fill: #617189;
+      font-size: 11px;
+    }
+
+    .node-small {
+      fill: #75839a;
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .35px;
+    }
+
+    .pill-text {
+      fill: #31415a;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .arrow {
+      fill: none;
+      stroke: #8b9ab0;
+      stroke-width: 2;
+      marker-end: url(#arrow);
+    }
+
+    .arrow-index {
+      fill: none;
+      stroke: #0f9b88;
+      stroke-width: 2;
+      stroke-dasharray: 6 5;
+      marker-end: url(#arrowTeal);
+    }
+
+    .arrow-label {
+      fill: #607087;
+      font-size: 9px;
+      font-weight: 700;
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 13px;
+      margin-top: 15px;
+    }
+
+    .detail {
+      padding: 16px 18px;
+      border: 1px solid #dfe6f0;
+      border-radius: 13px;
+      background: rgba(255,255,255,.9);
+    }
+
+    .detail h2 {
+      margin: 0 0 6px;
+      font-size: 13px;
+      letter-spacing: -.01em;
+    }
+
+    .detail p {
+      margin: 0;
+      color: #617189;
+      font-size: 11px;
+      line-height: 1.65;
+    }
+
+    .code {
+      color: #40516a;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 10px;
+    }
+
+    @media (max-width: 700px) {
+      main { padding: 28px 14px; }
+      .detail-grid { grid-template-columns: 1fr; }
+      svg { min-width: 1180px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">GMAI GEO Simulation · implementation map</p>
+    <h1>From page HTML to generated answer context</h1>
+    <p class="lede">
+      Follow the two paths: corpus construction creates separate BM25 indexes; query-time retrieval
+      fuses field and chunk rankings, rejoins document structure, then passes selected chunks through
+      reranking and generation.
+    </p>
+
+    <div class="legend" aria-label="Diagram legend">
+      <span><i class="swatch" style="background:#4778ef"></i>Page extraction</span>
+      <span><i class="swatch" style="background:#159a87"></i>Index construction</span>
+      <span><i class="swatch" style="background:#d19513"></i>Retrieval and fusion</span>
+      <span><i class="swatch" style="background:#8151d0"></i>Reranking</span>
+      <span><i class="swatch" style="background:#32934d"></i>Generation</span>
+    </div>
+    <p class="code">On narrow screens, scroll the diagram horizontally to follow the full pipeline.</p>
+
+    <div class="diagram-wrap">
+      <svg viewBox="0 0 1680 850" role="img" aria-labelledby="diagram-title diagram-desc">
+        <title id="diagram-title">GMAI GEO Simulation passage retrieval and generation pipeline</title>
+        <desc id="diagram-desc">
+          Crawled page fields are indexed independently, body text is chunked, and query-time BM25
+          rankings are fused before document metadata is attached to passages for reranking and generation.
+        </desc>
+        <defs>
+          <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+            <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#243b5a" flood-opacity=".08"/>
+          </filter>
+          <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+            <path d="M0,0 L8,4 L0,8 Z" fill="#8b9ab0"/>
+          </marker>
+          <marker id="arrowTeal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+            <path d="M0,0 L8,4 L0,8 Z" fill="#0f9b88"/>
+          </marker>
+        </defs>
+
+        <!-- Corpus and index construction -->
+        <rect class="lane" x="20" y="22" width="1640" height="340" rx="15"/>
+        <text class="lane-title" x="42" y="49">1 · CORPUS BUILD — ONCE PER INDEX / EXPERIMENT</text>
+
+        <path class="arrow" d="M190 173 H225"/>
+        <path class="arrow" d="M435 173 H470"/>
+        <path class="arrow" d="M680 173 H715"/>
+        <path class="arrow-index" d="M925 173 H965 V128 H1000"/>
+        <path class="arrow-index" d="M965 173 V267 H1000"/>
+
+        <rect class="node node-blue" x="45" y="103" width="145" height="140" rx="13"/>
+        <text class="node-small" x="63" y="128">SOURCE</text>
+        <text class="node-title" x="63" y="157">Web page</text>
+        <text class="node-copy" x="63" y="180">HTML / rendered HTML</text>
+        <text class="node-copy" x="63" y="199">URL + fallback title</text>
+
+        <rect class="node node-blue" x="225" y="103" width="210" height="140" rx="13"/>
+        <text class="node-small" x="245" y="128">crawler.py</text>
+        <text class="node-title" x="245" y="157">Extract fields</text>
+        <text class="node-copy" x="245" y="180">title · description</text>
+        <text class="node-copy" x="245" y="199">headings · JSON-LD</text>
+        <text class="node-copy" x="245" y="218">body text</text>
+
+        <rect class="node node-blue" x="470" y="103" width="210" height="140" rx="13"/>
+        <text class="node-small" x="490" y="128">DOCUMENT RECORD</text>
+        <text class="node-title" x="490" y="157">Keep structure</text>
+        <text class="node-copy" x="490" y="180">fields saved together</text>
+        <text class="node-copy" x="490" y="199">metatags may be kept,</text>
+        <text class="node-copy" x="490" y="218">but are not BM25 fields</text>
+
+        <rect class="node node-teal" x="715" y="103" width="210" height="140" rx="13"/>
+        <text class="node-small" x="735" y="128">preprocess_document()</text>
+        <text class="node-title" x="735" y="157">Prepare fields</text>
+        <text class="node-copy" x="735" y="180">clean heading tags</text>
+        <text class="node-copy" x="735" y="199">JSON-LD → key/value text</text>
+        <text class="node-copy" x="735" y="218">body → token chunks</text>
+
+        <rect class="node node-teal" x="1000" y="66" width="610" height="124" rx="13"/>
+        <text class="node-small" x="1020" y="89">FOUR DOCUMENT-LEVEL INDEXES · ONE ENTRY PER DOCUMENT / FIELD</text>
+        <rect x="1020" y="103" width="128" height="31" rx="7" fill="#e8f5f2"/>
+        <text class="pill-text" x="1032" y="123">title</text>
+        <rect x="1158" y="103" width="166" height="31" rx="7" fill="#e8f5f2"/>
+        <text class="pill-text" x="1170" y="123">meta_description</text>
+        <rect x="1334" y="103" width="118" height="31" rx="7" fill="#e8f5f2"/>
+        <text class="pill-text" x="1346" y="123">headings</text>
+        <rect x="1462" y="103" width="128" height="31" rx="7" fill="#e8f5f2"/>
+        <text class="pill-text" x="1474" y="123">jsonld_text</text>
+        <text class="node-copy" x="1020" y="160">No explicit per-field text-size cap in BM25 preprocessing.</text>
+
+        <rect class="node node-teal" x="1000" y="211" width="610" height="124" rx="13"/>
+        <text class="node-small" x="1020" y="235">BODY INDEX · CHUNK IDs MAP BACK TO PARENT DOCUMENT</text>
+        <text class="node-title" x="1020" y="265">body_text → overlapping chunks</text>
+        <rect x="1020" y="281" width="137" height="31" rx="7" fill="#e8f5f2"/>
+        <text class="pill-text" x="1033" y="301">256 tokens</text>
+        <rect x="1167" y="281" width="145" height="31" rx="7" fill="#e8f5f2"/>
+        <text class="pill-text" x="1180" y="301">64-token overlap</text>
+        <text class="node-copy" x="1330" y="301">chunk_to_doc map</text>
+
+        <!-- Query-time retrieval and reranking -->
+        <rect class="lane" x="20" y="385" width="1640" height="255" rx="15"/>
+        <text class="lane-title" x="42" y="412">2 · QUERY TIME — RETRIEVE, FUSE, REATTACH METADATA, RERANK</text>
+
+        <path class="arrow" d="M175 529 H210"/>
+        <path class="arrow-index" d="M1305 335 V433 H325 V460"/>
+        <path class="arrow" d="M420 529 H455"/>
+        <path class="arrow" d="M700 529 H735"/>
+        <path class="arrow" d="M915 529 H950"/>
+        <path class="arrow" d="M1180 529 H1215"/>
+
+        <rect class="node node-amber" x="35" y="475" width="140" height="108" rx="13"/>
+        <text class="node-small" x="54" y="499">INPUT</text>
+        <text class="node-title" x="54" y="529">Query</text>
+        <text class="node-copy" x="54" y="551">search string</text>
+
+        <rect class="node node-amber" x="210" y="460" width="210" height="138" rx="13"/>
+        <text class="node-small" x="230" y="484">search()</text>
+        <text class="node-title" x="230" y="514">Search 5 indexes</text>
+        <text class="node-copy" x="230" y="537">up to 200 hits / field</text>
+        <text class="node-copy" x="230" y="558">metadata hits: doc IDs</text>
+        <text class="node-copy" x="230" y="579">body hits: chunk IDs</text>
+
+        <rect class="node node-amber" x="455" y="460" width="245" height="138" rx="13"/>
+        <text class="node-small" x="475" y="484">weighted_rrf_fusion()</text>
+        <text class="node-title" x="475" y="514">Fuse rankings</text>
+        <text class="node-copy" x="475" y="537">metadata scores accrue to doc</text>
+        <text class="node-copy" x="475" y="558">body score belongs to chunk</text>
+        <text class="node-copy" x="475" y="579">doc score flows to its chunks</text>
+
+        <rect class="node node-amber" x="735" y="475" width="180" height="108" rx="13"/>
+        <text class="node-small" x="755" y="499">main.py</text>
+        <text class="node-title" x="755" y="529">Top 100</text>
+        <text class="node-copy" x="755" y="551">ranked chunk IDs</text>
+
+        <rect class="node node-violet" x="950" y="460" width="230" height="138" rx="13"/>
+        <text class="node-small" x="970" y="484">build_passage_texts()</text>
+        <text class="node-title" x="970" y="514">Reattach document</text>
+        <text class="node-copy" x="970" y="537">chunk_id → doc_id</text>
+        <text class="node-copy" x="970" y="558">recover chunk text + fields</text>
+        <text class="node-copy" x="970" y="579">original or optimized doc</text>
+
+        <rect class="node node-violet" x="1215" y="460" width="405" height="138" rx="13"/>
+        <text class="node-small" x="1235" y="484">QwenReranker.format_passage()</text>
+        <text class="node-title" x="1235" y="514">One query–passage input</text>
+        <text class="node-copy" x="1235" y="537">Title + description + headings + schema + body chunk</text>
+        <text class="node-copy" x="1235" y="558">40,000-char formatting target · headings ≤ 500 chars each</text>
+        <text class="node-copy" x="1235" y="579">Qwen max sequence: 10,000 tokens incl. prompt; excess is truncated</text>
+
+        <!-- Generation -->
+        <rect class="lane" x="20" y="662" width="1640" height="165" rx="15"/>
+        <text class="lane-title" x="42" y="689">3 · GENERATION — USE TOP-RANKED CHUNKS AS STRUCTURED CONTEXT</text>
+        <path class="arrow" d="M1417 598 V700 H470 V712"/>
+        <path class="arrow" d="M580 756 H610"/>
+        <path class="arrow" d="M910 756 H950"/>
+
+        <rect class="node node-green" x="360" y="712" width="220" height="88" rx="13"/>
+        <text class="node-small" x="380" y="735">RERANK OUTPUT</text>
+        <text class="node-title" x="380" y="764">Top 10 chunks</text>
+        <text class="node-copy" x="380" y="784">generation context</text>
+
+        <rect class="node node-green" x="610" y="712" width="300" height="88" rx="13"/>
+        <text class="node-small" x="630" y="735">generator.py · format_passage()</text>
+        <text class="node-title" x="630" y="764">HTML-like passages</text>
+        <text class="node-copy" x="630" y="784">JSON-LD filtered · headings bounded</text>
+
+        <rect class="node node-green" x="950" y="712" width="340" height="88" rx="13"/>
+        <text class="node-small" x="970" y="735">build_prompt_from_chunks()</text>
+        <text class="node-title" x="970" y="764">Answer model prompt</text>
+        <text class="node-copy" x="970" y="784">query + structured passages</text>
+      </svg>
+    </div>
+
+    <section class="detail-grid">
+      <article class="detail">
+        <h2>Important distinction</h2>
+        <p>
+          Metadata is indexed and contributes to which document's chunks rank highly. The final reranker
+          passage is still a specific body chunk, with its document metadata attached. Search-result
+          <span class="code">metatags</span> are not one of the five BM25 indexes.
+        </p>
+      </article>
+      <article class="detail">
+        <h2>Source functions</h2>
+        <p class="code">
+          crawler.py: extract_page_data / build_document · retriever_bm25.py: preprocess_document /
+          search / weighted_rrf_fusion · reranker.py: format_passage / _process_inputs ·
+          generator.py: format_passage / build_prompt_from_chunks
+        </p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

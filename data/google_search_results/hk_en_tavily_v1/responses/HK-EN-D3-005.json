@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-005",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "What do customers in Hong Kong say about the clarity of Manulife's policy terms and exclusions?"
+  },
+  "request": {
+    "query": "What do customers in Hong Kong say about the clarity of Manulife's policy terms and exclusions?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:58.567027+00:00",
+  "response": {
+    "query": "What do customers in Hong Kong say about the clarity of Manulife's policy terms and exclusions?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.zhihu.com/en/answer/3450702940",
+        "title": "What are the differences between Hong Kong insurance and mainland insurance? How is Hong Kong Manulife?-zhihu",
+        "score": 0.3002324,
+        "content": "# 8. Disputed Provisions\n## 7. Strict investigation and rigorous claims settlement.\n\n### Insurance policies focus more on protecting the customer's rights, and the claims process is simple, quick, and reliable.\n\nIn the mainland, the provision of the new Insurance Law regarding the \"non-forfeiture clause\" is too vague, which may deviate from the legislative intent of the clause and affect its practical application. [...] Hong Kong: From the date of policy effectiveness, if the insured person survives and the policy has been continuously effective for more than two years after the policy's effectiveness, the Hong Kong insurance company will not dispute the validity of the life insurance coverage unless the policy is fraudulent. [...] \n# 12. More professional services\nHong Kong is home to numerous insurance companies, with fierce competition. By providing more professional and high-quality services, they attract customers.\n\n## 13. More stringent regulation\n\nHong Kong is a world financial center, with its insurance regulatory system renowned for its high efficiency, high transparency, and strictness. A sound legal system also maximizes the protection of customers' interests.",
+        "raw_content": null,
+        "id": "4a996b-00"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/terms-of-use.html",
+        "title": "Terms of Use | Manulife HK",
+        "score": 0.30012983,
+        "content": "The Site does not, and it is not intended to, provide any financial, insurance, legal, accounting, or tax advice, and shall not be relied upon by you in that regard.\n\nNot all Manulife Financial products and services are available in all geographic regions. [...] Manulife Financial's products and services are available only in jurisdictions where they may be lawfully offered for sale. All Manulife Financial products and services shall be subject to the terms and conditions of any applicable agreements.\n\nYou agree that your use of the Site shall be on an \"as is\" basis entirely at your risk without warranty of any kind either express or implied. [...] Since our company in Hong Kong provides various products and services this policy may not reflect all terms of use requirements. For further information please click the link below:",
+        "raw_content": null,
+        "id": "fc0500-01"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/health/manulife-shelter-vhis-standard-plan-leaflet.pdf",
+        "title": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/health/manulife-shelter-vhis-standard-plan-leaflet.pdf",
+        "score": 0.29512835,
+        "content": "It does not form part of the policy and does not contain full terms of the policy. You should read the policy provisions for the exact terms and conditions that apply to this product. To view the policy provisions, please visit our website www.manulife.com.hk. You can ask us for a copy. [...] Please refer to the following table for the health discount you will receive: No claim period 2 to 4 consecutive policy years 5 or more consecutive policy years Health discount percentage (applicable to the premium due and payable in the following policy year after the no claim period) 8% 16% Extra savings from tax deduction (see notes 4 and 5) Hong Kong residents can apply for tax deduction on the premium paid for Manulife Shelter. [...] • For the avoidance of doubt, the use of these services does not imply any expenses, treatments, or diagnoses associated with these services are covered in any of your insurance policy(ies).\n• Manulife reserves the right to amend or terminate these services at any time without prior notice.\n7 Manulife Shelter VHIS Standard Plan ManulifeMOVE members will also receive regularly updated tips on how to maintain an active and healthy lifestyle. For details, please refer to www.manulife.com.hk/MOVE.",
+        "raw_content": null,
+        "id": "444cab-02"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/healthcompanion/book-doctor.html",
+        "title": "Book doctor – Book Medical Appointments Online | Manulife HK",
+        "score": 0.28239405,
+        "content": "1. Use of the “Book doctor” feature is subject to the applicable terms and conditions. Customers can review the full “Book doctor” related Terms and Conditions in the Manulife HK & Macau Mobile App before accepting and using the feature.  \n   Please review the following applicable documents before using the feature:  \n   ●     “Book doctor” Terms and Conditions  \n   ●     Manulife’s Privacy Policy  \n   ●     Bupa Group Privacy Notice  \n   ●     QHMS Terms of Use [...] <!--THE END-->\n   3.3. Use of the “Book doctor” feature does not mean that the relevant medical service/expenses are covered under, eligible for reimbursement under, pre-authorized under, or medically necessary for the purposes of any insurance policy issued by Manulife and/or other insurance companies. Customers should check their policy benefits, exclusions, limits, claim procedures, pre-authorization requirements and network requirements before receiving any medical service. [...] In case of any discrepancy between the English version and the Chinese version of these terms and conditions, the English version shall prevail. In case of dispute, the decision of Manulife shall be final and conclusive.\n\ncontacting Manulife!\n\nDear\n\nForm submitted on each business day will be handled and responded to within the next two business days.\n\nSorry, please refresh the page and try again",
+        "raw_content": null,
+        "id": "aebfe5-03"
+      },
+      {
+        "url": "https://www.dbs.com.hk/iwov-resources/pdf/insurance/ManuTerm-202203-en.pdf?source=external",
+        "title": "https://www.dbs.com.hk/iwov-resources/pdf/insurance/ManuTerm-202203-en.pdf?source=external",
+        "score": 0.24635197,
+        "content": "2. Cooling-off period If you are not happy with your policy, you have a right to cancel it within the cooling-off period and get a refund of any premiums and any levy paid. To do this, you must give us, within the cooling-off period, your written notice signed by you at Individual Financial Products, Manulife (International) Limited, 22/F, Tower A, Manulife Financial Centre, 223-231 Wai Yip Street, Kwun Tong, Kowloon, Hong Kong. In other words, your written notice to cancel your policy must [...] \n10. Claims procedure Please visit www.manulife.com.hk/claims-procedure-en for details of claims procedure.\n11. Exclusions and limitations What we have said is an outline of the product features and risks. You should see the Policy Provisions for the exact terms and conditions and pay particular attention to those terms where we will not pay the benefits. [...] \nIn this product leaflet, ‘you’ and ‘your’ refer to the policyowner. ‘Manulife’, ‘we’, ‘us’ and ‘our’ refer to Manulife (International) Limited.\nYou should not buy this product unless you fully understand the product features and risks. For more information, please contact the licensed staff of the Bank or call our customer service hotline on (852) 2510 3383. If you have any doubts, please get professional advice from independent advisers.",
+        "raw_content": null,
+        "id": "89bfaa-04"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/promotions/sodagreenluckydraw2024-customeroffer/hk-tnc.html",
+        "title": "Manulife Customer Exclusive “Manulife Proudly Presents: Sodagreen 20th Anniversary World Tour Hong Kong” Tickets Lucky Draw Terms and Conditions (“Terms and Conditions\")",
+        "score": 0.23353152,
+        "content": "We have also observed similar fraudulent attempts through SMS. Please be cautious of suspicious SMS messages. Manulife will only send SMS to Hong Kong mobile numbers using a Registered SMS Sender ID that begins with \"#Manulife.\" If you receive any SMS or links that appear suspicious or claim to be from Manulife, please do not reply, click, or open any links within the message. [...] Manulife would like to clarify that we will never request customers to provide credit card details or any sensitive personal information via email, SMS or embedded links, nor will we arrange any time-limited payment or collection requests through such means.If you have any questions, please contact us at (852) 2108 1188 (Hong Kong) or (853) 8398 0383 (Macau), or email service\\_hk@manulife.com (for Hong Kong and Macau) for assistance.\n\nSecurity Alert: [...] Also, if you notice any suspicious transaction activities in your account with Manulife, or any account that is under your name but not set up by you, please inform us immediately. If you are in doubt, please contact us at (852) 2108 1188 (HK) / (853) 8398 0383 (Macau) or by email at service\\_hk@manulife.com (HK & Macau) for assistance.",
+        "raw_content": null,
+        "id": "895bf0-05"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/asia-care-survey-hk-20210210.html",
+        "title": "Survey Reports Customer Financial Concerns | Manulife HK",
+        "score": 0.23161423,
+        "content": "“We see Hong Kongers are not just thinking longer term about their physical and financial health, but acting on it as well,” said Damien Green, Chief Executive Officer of Manulife Hong Kong and Macau. [...] “With its health expertise, Manulife can support Hong Kong people with our comprehensive range of tailored products, from the popular Voluntary Health Insurance Scheme plans to critical illness products and the ManulifeMOVE programme, which encourages healthy habits by rewarding customers with premium discounts for being active.”\n\nGreater appetite for insurance in Hong Kong, while consulting agents remains popular [...] More than a third (37%) of Hong Kong respondents say they prefer to manage their policies through digital means such as mobile apps, including for claims and payment. The survey also shows that 77% of those interested in purchasing insurance in the next six months have already consulted an insurance agent.\n\n“Insurance customers in Hong Kong are tech-savvy, in general, and appreciate the digital experience that’s safe, simple and convenient,” added Mr. Green.",
+        "raw_content": null,
+        "id": "81e1ae-06"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/NpEDzdbYcbFs",
+        "title": "Manulife",
+        "content": "# Manulife\nwww.manulife.com\nLegal name: Manulife Financial Corporation\nAlso known as: the manufacturers life insurance company\nIndustry: Insurance\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/manulife-financial · 421,645 followers\n\nDescription: Manulife is a leading international financial services group that helps people make their decisions easier and lives better. [...] With our global headquarters in Toronto, we operate as Manulife across our offices in Canada, Asia, and Europe, and primarily as John Hancock in the United States. We have more than 40,000 employees, over 116,000 agents serving ~34 million customers worldwide, and over $1.3 trillion in assets under management and administration. Visit www.Manulife.com to find out more. For Manulife terms of use, please visit www.manulife.com/ca/en/about-us/social-media-policy [...] \n## Locations\n- Offices:\n  - 500 King St N, Waterloo, ON N2L, CA\n  - 223-231 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 25 Water St S, Kitchener, ON N2G 4Z4, CA\n  - 200 Bloor St E, Toronto, Ontario M4W, CA\n  - 250 Bloor St E, Toronto, ON M4W 1E6, CA\n  - 223 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 51 Bras Basah Rd, Singapore, Singapore 189554, SG\n  - Quezon Ave 1050, Quezon City, National Capital Region, PH\n  - Jalan Jenderal Sudirman, Lombok Barat, West Nusa Tenggara 83311, ID",
+        "score": 0.23060004800000003,
+        "raw_content": null,
+        "id": "0e9354-07"
+      },
+      {
+        "url": "https://zxbhk.com/en/products/whole-in-one-prime-3-essence",
+        "title": "Whole-in-One Prime 3 - Essence by Manulife | Hong Kong Insurance",
+        "score": 0.22592856,
+        "content": "# Whole-in-One Prime 3 - Essence\nSale status reflects the dated source record. Confirm current availability and policy terms with the insurer.\n\n## Eligibility and payment terms\n\nThese terms have not been individually verified. Please refer to the insurer’s official documents for eligibility, benefits, and exclusions.\n\n## Benefits\n\nThese terms have not been individually verified. Please refer to the insurer’s official documents for eligibility, benefits, and exclusions. [...] \n\n## Risks and exclusions\nThese terms have not been individually verified. Please refer to the insurer’s official documents for eligibility, benefits, and exclusions.\n\n## Official documents\n\nPremium Schedule· en",
+        "raw_content": null,
+        "id": "1d0b66-08"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/promotions/future-ready-experience-leaflet.pdf",
+        "title": "Friends of Future-Ready",
+        "score": 0.22575782,
+        "content": "# Experience\n## 未來啟航體驗之友\n### Register to become “Friends of Future-Ready Experience”\n1.1. “Friends of Future-Ready Experience” programme is operated by us, Manulife (International) Limited (“Manulife”), for Eligible Customers (please refer to clause 2 below for its definition) in Hong Kong and Macau.\n1.2. These Terms and Conditions apply to the “Friends of Future-Ready Experience” programme and all privileges offered under it.\n1.3. The most up-to-date version of these Terms and Conditions is available on the “Friends of Future-Ready Experience” website. [...] We recommend that you regularly review these Terms and Conditions, the membership and privilege information on the website, and the Manulife Privacy Policy and Manulife’s “Personal Information Collection Statement” applicable to Hong Kong or Macau (as the case may be). The date of the latest version of these Terms and Conditions can be found at the bottom of this page under the heading ‘Last Updated’. [...] 2.1. Subject to these Terms and Conditions, an Eligible Customer refers to Manulife Hong Kong or Macau policy applicant who has an Eligible Policy Application is eligible to become a member of and participate in the “Friends of Future-Ready Experience” programme (“Eligible Customer”).",
+        "raw_content": null,
+        "id": "e9544d-09"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/group-life-and-health/manuplan.pdf",
+        "title": "ManuPlan",
+        "score": 0.21850258,
+        "content": "# ManuPlan\n<u>part of the policy and does not contain full</u> allows insured employees to retain <u>terms of the policy.</u> You should read the policy basic insurance coverage on an provisions for the exact terms and conditions that apply to this product. You can ask us for a copy of individual basis when employment the policy provisions before making a purchase. ends without evidence of insurability [...] ^ The underwriting requirement shall be based on the number of insured employees at the policy effective date or at the latest policy anniversary, whichever is later. Only applicable to Hong Kong customers\n\nManuPlan is a tailor-made group life / medical product. Please contact our Manulife servicing agent for the applicable benefit limits and premium information of a tailor-made plan. ManuPlan [...] Items covered\n- Hospital & surgical benefits for accidents in overseas countries¹¹: A 50% increase in benefit limit for insured employee’s overseas hospitalization due to injury while travelling outside their country of residence¹².\n- Hospital cash¹³: Payable to an insured member who confined in a general public ward of a government hospital in Hong Kong.",
+        "raw_content": null,
+        "id": "be2785-10"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/newsroom/manulife-launches-cancer-drug-support-service.html",
+        "title": "Launche of ‘Cancer Drug Support Service’ | Manulife HK",
+        "score": 0.21783626,
+        "content": "The content of this press release does not contain the full terms of the policy(ies), and the full terms can be found in the corresponding policy document(s). For complete product information of VHIS plans, please visit our website at www.manulife.com.hk. Before making a purchase, customers are encouraged to read the policy provisions for the exact terms and conditions that apply to these products. [...] The use of the cancer medications is subject to the terms and conditions imposed by Prosper Health and/or the Hospital, which are not agents of Manulife and do not act on behalf of Manulife. Manulife shall make no representation, warranty or understanding as to any of the cancer medications.\n\n5 To be eligible for Cancer Drug Support Service, the Insured must be confirmed with cancer and the respective diagnosis(es) must be supported by a registered medical practitioner. [...] The use of the limousine service is subject to the terms and conditions imposed by Prosper Health and third-party limousine service providers, which are not agents of Manulife and do not act on behalf of Manulife. Manulife shall make no representation, warranty or undertaking as to any of the limousine service.\n\n11 Eligibility applies to customers of Manu",
+        "raw_content": null,
+        "id": "0b446d-11"
+      },
+      {
+        "url": "https://www.green-ap.manulife.com.hk/en/corporations/about/newsroom/manulife-hk-partners-with-ant-health-to-launch-cross-boundary-direct-billing-via-alipayhk-app.html",
+        "title": "Manulife HK Partners with Ant Health to Launch Cross-Boundary Direct Billing via AlipayHK App | Manulife HK",
+        "score": 0.21027938,
+        "content": "Terms and conditions apply. The service is available to eligible customers only and is subject to the applicable terms and conditions. This service is an additional value-added service and a special administrative arrangement. It does not form part of the contractual benefits of any eligible Manulife policy. Manulife reserves the right to amend, suspend or terminate this service from time to time. [...] Manulife makes no representation, warranty or undertaking as to the availability or performance of these functions and services. Any eligibility verification, pre-approval assessment, claim assessment and coverage decision are conducted solely by Manulife. Manulife and its intermediaries do not provide medical advice. Customers should consult their medical advisors for professional medical advice.\n\nPhoto: [...] 9 Outpatient consultation fees must be paid directly by the customer to the designated hospital. Booking an outpatient consultation does not mean that direct billing is available or that any subsequent treatment or medical expenses will be covered. Direct billing is subject to Manulife Hong Kong's pre-approval and confirmation, and coverage is subject to the relevant policy terms and conditions.\n\nAbout Manulife Hong Kong and Macau",
+        "raw_content": null,
+        "id": "deebd5-12"
+      },
+      {
+        "url": "https://www.manulifeim.com/institutional/kr/en/viewpoints/fixed-income/finding-clarity-in-complexity-three-global-fixed-income-ideas-for-navigating-macro-uncertainty",
+        "title": "Finding clarity in complexity: three global fixed income ideas for navigating macro uncertainty | Manulife Investment Management",
+        "score": 0.21011727,
+        "content": "# Disclaimer (South Korea)\n## IMPORTANT INFORMATION\nSouth Korea: This website is owned and provided by Manulife Investment Management (Hong Kong) Limited (“Manulife IM (Hong Kong)”) to Qualified Professional Investors in South Korea based on its registration with the Financial Service Commission as a cross-border discretionary investment management company. [...] Manulife IM (Hong Kong) is licensed by the SFC to conduct various regulated activities in Hong Kong, whose registered office is located at 10/F, Lee Garden One, 33 Hysan Avenue, Causeway Bay, Hong Kong. The website is not directed to any person in any jurisdiction where the publication or availability of the website is prohibited, by reason of that person’s nationality, residence or otherwise. Persons under these restrictions must not access the website. [...] Manulife IM (Hong Kong) reserves the right to grant or revoke the authority of any person to use this website at its absolute discretion. These Global Terms will be governed by and construed under the laws of Hong Kong. By accessing this website, you hereby submit to the non-exclusive jurisdiction of the Hong Kong courts.",
+        "raw_content": null,
+        "id": "2f1a69-13"
+      },
+      {
+        "url": "https://www.facebook.com/manulifehongkong/posts/%E6%88%91%E5%80%91%E6%B7%B1%E5%88%87%E9%97%9C%E6%B3%A8%E5%A4%A7%E5%9F%94%E5%AE%8F%E7%A6%8F%E8%8B%91%E7%81%AB%E7%81%BD%E4%BA%8B%E4%BB%B6%E4%B8%A6%E5%B0%8D%E5%8F%97%E5%BD%B1%E9%9F%BF%E7%9A%84%E5%B1%85%E6%B0%91%E5%8F%8A%E5%AE%A2%E6%88%B6%E8%87%B4%E4%BB%A5%E8%AA%A0%E6%91%AF%E6%85%B0%E5%95%8F%E5%AE%8F%E5%88%A9%E5%B7%B2%E7%89%B9%E8%A8%AD%E7%B7%8A%E6%80%A5%E6%94%AF%E6%8F%B4%E7%86%B1%E7%B7%9A2108-1333%E5%B0%88%E9%96%80%E7%82%BA%E6%9C%89%E9%9C%80%E8%A6%81%E7%9A%84%E5%AE%A2%E6%88%B6%E6%8F%90%E4%BE%9B%E5%8D%94%E5%8A%A9%E5%AE%A2%E6%88%B6%E5%8F%AF%E9%80%9A%E9%81%8E%E6%AD%A4%E7%86%B1%E7%B7%9A%E7%8D%B2%E5%BE%97%E4%BB%A5%E4%B8%8B%E6%94%AF%E6%8F%B4%E6%9C%8D/878462304749550",
+        "title": "我們深切關注大埔宏福苑火災事件，並對受影響的居民及客戶致... - Manulife Hong Kong and Macau",
+        "score": 0.20513691,
+        "content": "# Manulife Hong Kong and Macau's Post\n## Manulife Hong Kong and Macau\nNovember 26 at 7:06 PM  ·\n\n我們深切關注大埔宏福苑火災事件，並對受影響的居民及客戶致以誠摯慰問。宏利已特設緊急支援熱線：2108 1333，專門為有需要的客戶提供協助。客戶可通過此熱線，獲得以下支援服務：\n\n• 安排專人緊急跟進個案\n\n• 提供醫療或其他所需支援\n\n• 回應有關保障及索償事宜的查詢 [...] \n\nWe are deeply saddened by the fire incident at Wang Fuk Court in Tai Po and would like to extend our heartfelt sympathies to all affected residents and customers. Manulife has set up a dedicated emergency support hotline at 2108 1333 to provide assistance to those in need.\n\nFor customers affected, please contact this hotline for the following support services:\n\n• Dedicated case follow-up and urgent assistance\n\n• Access to medical and other necessary support [...] • Enquiries regarding your coverage and claims matters\n\nAll reactions:\n\n773\n\n11 comments\n\n479 shares\n\nLike\n\nComment\n\nMost relevant\n\n﻿\n\nAntonia Fung\n* 2w\n2\n\nBen Ma\n\n感謝Manulife宏利保險既援助與諒解安排\n* 2w\n林文\n\n願逝者安息！ God Bless受傷幸存 及 心靈受創者！\n* 2w\nKen Wong\n\n我仲以為你地會捐錢\n* 2w\nView 1 reply\n\nTovy Yeung\n* 2w\nApril Wong\n* 2w\nCleci Lai\n\nManulife Hong Kong and Macau 最緊要理賠唔好下下除外責任不保事項就得啦\n* 2w\nMost relevant is selected, so some comments may have been filtered out.",
+        "raw_content": null,
+        "id": "a9e291-14"
+      },
+      {
+        "url": "https://manulife.com.hk/en/individual/about/newsroom/manulife-launches-new-annuity-and-accident-protection-solutions.html",
+        "title": "Manulife Launches New Annuity and Accident Protection Solutions | Manulife HK",
+        "score": 0.19759925,
+        "content": "The content of this press release does not contain the full terms of the policy(ies), and the full terms can be found in the corresponding policy document(s). Before making a purchase, customers are encouraged to read the policy provisions for the exact terms and conditions that apply to these products.\n\nPhoto: [...] 1 The terminal bonus is not guaranteed. Manulife will review and adjust the terminal bonus at least once a month, but may do so more often. Please see the section titled ‘The main risks affecting the non-guaranteed terminal bonus, the accumulation interest rate of the guaranteed monthly income, the realized terminal bonus and the annual payment of the By Your Side Benefit’ under ‘Other product disclosures’ in the product brochure. [...] The Cash Benefit will be reduced proportionally if benefits such as the Loss of Use or Dismemberment Benefit and/or Total Disablement have been paid, or if the policy has been partially surrendered.\n\nAbout Manulife Hong Kong and Macau",
+        "raw_content": null,
+        "id": "9eafb7-15"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-partners-with-guardant-health-to-exclusively-offer-access-to-multi-cancer-detection-test-for-customers-in-hk.html",
+        "title": "Manulife Partners with Guardant Health to Exclusively Offer Access to Multi Cancer Detection Test for Customers in Hong Kong | Manulife HK",
+        "score": 0.19590157,
+        "content": "Access to the MCD test will be available to eligible Manulife customers who purchase selected insurance plans1, subject to applicable eligibility criteria, terms and conditions.\n\nTo support customers throughout their health journey, Manulife Hong Kong provides follow-up support through its dedicated Case Management Team after the MCD test—reinforcing Manulife’s role as a trusted, long term health partner. [...] For more information about the MCD Test and the related customer offer, please visit the webpage.\n\nThe content above does not contain the full terms of the policy(ies), and the full terms can be found in the corresponding policy document(s). Before making a purchase, customers should read the policy provisions for the exact terms and conditions that apply to this product. For product details and key product risks, please refer to the product leaflet. [...] Customers are required to fully and truthfully disclose any MCD test results and/or any related medical information during the new business underwriting, policy change applications and claims application processes where such information is requested, in accordance with applicable disclosure obligations. For the important note in relation to the MCD Test, please visit \\[Important Note].\n\nPhoto:",
+        "raw_content": null,
+        "id": "986464-16"
+      },
+      {
+        "url": "https://cv1.convoy.com.hk/doc-rest/public/download?hash=MNYZH6E2PYMLJ2Y6MV4BKU4DRTGOZ5MXJQV2OSMWJMZJUHHGLPNTFWXBEOHCM5VSQO5IXYBXMSFG5NSU66BK7LP3RKI4V7HIME4YATBW3SOEPXP7DFVMW4VMEDR36HTYRLSDFP74PGMY7H6OOBLHOX52A6NH6XX7LZ6JNODLYKZ5YTLMGMHNP2F2HGH3QZ7VDVLO22VPFZBAUQFUZBYXFJ2GUU5RGWUXO2PZFYZXAPNFHBUPWHUGV4IIAQTISD6R66BYDMPBNM4WPHPJNU5UYEQQWE7UVISXBCB4UK6KHHVQLHFM2OHZODBX3GU3UCNZFNLXRPRUPKFH5BDVWXTWN2WR3NQWYVQATCGDZFT2HZPN4CKCYKXGROKWTMY5S7PP4BJEE3VISKQBMK2FECBFDFY2MA%3D%3D%3D%3D%3D%3D",
+        "title": "Strictly for internal reference only",
+        "score": 0.1887722,
+        "content": "# Individual Financial Products <u>Residency Underwriting Guideline</u>\n<u>(I) Mainland Chinese Visitors (MCV)</u> It is important to comply that all activities related to the solicitation of any Manulife products to Mainland Chinese Visitors must take place in Hong Kong. No advisor is permitted on behalf of Manulife to solicit any resident of the Mainland, either in person, by phone, SMS, correspondence or any other means, in Mainland China. This includes any existing customer of Manulife. [...] \n# 宏利人壽保險國際有限公司於百慕達註冊成立之有限責任公司\n||CGB/CSB, CAB, CCB, MDB, PLCIB, MTC, MCC, ESCIB, MMC, MEC, MPC, MBC, MLC-Country A (except Taiwan), Mainland Chinese Visitors (MCV) – Up to HKD 8,000,000 per life-Country C – Up to HKD1,500,000 per life|- Taiwan and Country B (except Mainland Chinese Visitors (MCV)) – Up to HKD 4,000,000 per life|||\n|---|---|---|---|---|\ncoverage (including coverage within and outside Manulife) | [...] \ncoverage within and outside Manulife) |",
+        "raw_content": null,
+        "id": "2e10d8-17"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/newsroom/manulife-hk-launches-spectrum-universal-uife-insurance-plan.html",
+        "title": "Manulife HK Launches Spectrum Universal Life Insurance Plan | Corporations | Manulife HK",
+        "score": 0.18802562,
+        "content": "The content of this press release does not contain the full terms of the policy(ies), and the full terms can be found in the corresponding policy document(s). Before making a purchase, customers are encouraged to read the policy provisions for the exact terms and conditions that apply to this product.\n\nPhoto: [...] For details, please refer to the ‘Change of Life Insured Provision’ in the policy provisions.\n\n7 Starting from the 10th policy anniversary, policyowners may apply to convert their policy to a designated plan without providing further evidence of insurability of the life insured, subject to the Company’s approval and applicable terms and conditions. [...] 8 These are administrative arrangements and are not part of the product features. Applications for these services are subject to our prevailing administrative rules which shall be determined and modified by Manulife Hong Kong from time to time without prior notice. The acceptance of the application is at the Company’s sole and absolute discretion. Please refer to the relevant policy service leaflet for details on your rights and the restrictions applicable to these services.",
+        "raw_content": null,
+        "id": "1c685f-18"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/promotions/blind-box-lucky-draw/tnc.html",
+        "title": "Watch Out for Bears! Blind Box Lucky Draw - Terms and Conditions | Manulife Hong Kong",
+        "score": 0.18728128,
+        "content": "16. Manulife has the sole and absolute discretion in, according to relevant clauses of the Terms and Conditions, determining a person’s eligibility to receive the Prize. If Manulife discovers at any time, whether after or during the Campaign Period, that any person has failed to comply with the Terms and Conditions, Manulife is entitled to disqualify the person from participating in the Lucky Draw and receiving the Prize. [...] \n17. Manulife reserves the right to interpret the Terms and Conditions. In case of any disputes, Manulife’s decision shall be final and conclusive.\n18. Privacy Statement  \nParticipating in the Lucky Draw will serve as the participant's consent to accept the Terms and Conditions and Manulife’s Personal Information Collection Statement, and agree to receive communications relating to the Lucky Draw, including Winners notifications. [...] \n20. These Terms and Conditions shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region and the Hong Kong Courts have exclusive jurisdiction if any dispute arises.\n21. Trade Promotion Competition Licence No.: 61353-4",
+        "raw_content": null,
+        "id": "a1274a-19"
+      }
+    ],
+    "response_time": 0.7,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "f6c17751-3470-422a-8487-d36552d2d184"
+  }
+}

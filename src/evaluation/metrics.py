@@ -1,5 +1,5 @@
 """
-Core evaluation metrics for SAGEO experiments.
+Core evaluation metrics for GMAI GEO Simulation experiments.
 
 Metrics:
 - Ranking: Hit@K, MRR, Delta Rank

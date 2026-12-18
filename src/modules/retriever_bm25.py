@@ -6,17 +6,23 @@ Purpose:
 Usage:
     from src.modules.retriever_bm25 import build_field_jsonl, build_indices, load_searchers, search
 """
+from __future__ import annotations
+
 import json
 import re
 import subprocess
+import sys
 from collections import defaultdict
 from urllib.parse import urlparse
+from typing import TYPE_CHECKING
 
 import tiktoken
-from pyserini.search.lucene import LuceneSearcher
 
 from src.modules import CORPUS_DIR, DATA_DIR
 from src.modules.utils.jsonld_extractor import extract_jsonld_text
+
+if TYPE_CHECKING:
+    from pyserini.search.lucene import LuceneSearcher
 
 # Directory paths
 INDEX_DIR = DATA_DIR / "bm25_index"
@@ -266,7 +272,7 @@ def build_indices(jsonl_dir, index_dir):
         print(f"Building index for {field}...")
         
         cmd = [
-            "python", "-m", "pyserini.index.lucene",
+            sys.executable, "-m", "pyserini.index.lucene",
             "--collection", "JsonCollection",
             "--input", str(field_jsonl_dir),
             "--index", str(field_index_dir),
@@ -288,6 +294,8 @@ def load_searchers(index_dir) -> dict[str, LuceneSearcher]:
     Returns:
         Dictionary mapping field names to LuceneSearcher instances.
     """
+    from pyserini.search.lucene import LuceneSearcher
+
     searchers = {}
     
     for field in FIELDS:

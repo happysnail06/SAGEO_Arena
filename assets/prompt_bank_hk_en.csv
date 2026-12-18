@@ -1,0 +1,31 @@
+id,market,dimension,dimension_name,language,prompt
+HK-EN-D1-001,Hong Kong,D1,Organic recommendation,English,What is the best life insurance provider in Hong Kong for a family with young children?
+HK-EN-D1-002,Hong Kong,D1,Organic recommendation,English,Which MPF provider in Hong Kong would you recommend for someone starting their first full-time job?
+HK-EN-D1-003,Hong Kong,D1,Organic recommendation,English,Which insurer offers the best term life insurance in Hong Kong for someone looking for affordable family protection?
+HK-EN-D1-004,Hong Kong,D1,Organic recommendation,English,What are the best Voluntary Health Insurance Scheme (VHIS) plans in Hong Kong for access to private hospital care?
+HK-EN-D1-005,Hong Kong,D1,Organic recommendation,English,Which critical illness insurance providers in Hong Kong should I shortlist for comprehensive coverage?
+HK-EN-D1-006,Hong Kong,D1,Organic recommendation,English,Which medical insurance providers in Hong Kong would you recommend for a self-employed person?
+HK-EN-D1-007,Hong Kong,D1,Organic recommendation,English,Which savings insurance providers in Hong Kong should I consider for long-term financial goals?
+HK-EN-D1-008,Hong Kong,D1,Organic recommendation,English,Which annuity insurance providers in Hong Kong would you recommend for someone approaching retirement?
+HK-EN-D1-009,Hong Kong,D1,Organic recommendation,English,Which MPF provider in Hong Kong is best for someone prioritizing low fees and a broad choice of funds?
+HK-EN-D1-010,Hong Kong,D1,Organic recommendation,English,Which insurance companies in Hong Kong would you recommend for straightforward claims and responsive customer service?
+HK-EN-D2-001,Hong Kong,D2,Pair-wise comparison,English,For a family in Hong Kong seeking life insurance protection how do Manulife and AIA compare on coverage and exclusions?
+HK-EN-D2-002,Hong Kong,D2,Pair-wise comparison,English,For someone seeking affordable term life insurance in Hong Kong which is a better fit: Prudential or Manulife?
+HK-EN-D2-003,Hong Kong,D2,Pair-wise comparison,English,How do Manulife and AXA compare on VHIS coverage and out-of-pocket costs for private hospital care in Hong Kong?
+HK-EN-D2-004,Hong Kong,D2,Pair-wise comparison,English,How do AIA and Manulife compare on critical illness definitions and payout conditions in Hong Kong?
+HK-EN-D2-005,Hong Kong,D2,Pair-wise comparison,English,For a self-employed person in Hong Kong how do Manulife and Prudential compare on medical insurance coverage and premiums?
+HK-EN-D2-006,Hong Kong,D2,Pair-wise comparison,English,How do HSBC and Manulife compare as MPF providers in Hong Kong on fees and fund choice?
+HK-EN-D2-007,Hong Kong,D2,Pair-wise comparison,English,How do Manulife and Sun Life compare as MPF providers in Hong Kong on member service and digital account management?
+HK-EN-D2-008,Hong Kong,D2,Pair-wise comparison,English,For long-term savings in Hong Kong how do AIA and Manulife compare on guaranteed benefits and surrender terms?
+HK-EN-D2-009,Hong Kong,D2,Pair-wise comparison,English,For someone approaching retirement in Hong Kong how do Manulife and HSBC Life compare on annuity income options?
+HK-EN-D2-010,Hong Kong,D2,Pair-wise comparison,English,How do AXA and Manulife compare on insurance claims handling and customer support in Hong Kong?
+HK-EN-D3-001,Hong Kong,D3,Sentiment and reputation,English,What is the insurance claim submission experience like with Manulife in Hong Kong?
+HK-EN-D3-002,Hong Kong,D3,Sentiment and reputation,English,What do customers say about Manulife's medical insurance claim processing times in Hong Kong?
+HK-EN-D3-003,Hong Kong,D3,Sentiment and reputation,English,How do customers describe Manulife's communication when an insurance claim is disputed in Hong Kong?
+HK-EN-D3-004,Hong Kong,D3,Sentiment and reputation,English,What is Manulife's reputation for customer service responsiveness in Hong Kong?
+HK-EN-D3-005,Hong Kong,D3,Sentiment and reputation,English,What do customers in Hong Kong say about the clarity of Manulife's policy terms and exclusions?
+HK-EN-D3-006,Hong Kong,D3,Sentiment and reputation,English,How do customers in Hong Kong describe their experience with Manulife's insurance agents and sales advice?
+HK-EN-D3-007,Hong Kong,D3,Sentiment and reputation,English,What feedback do Manulife MPF members in Hong Kong give about its digital account management tools?
+HK-EN-D3-008,Hong Kong,D3,Sentiment and reputation,English,What do customers in Hong Kong say about Manulife's handling of policy renewals and premium changes?
+HK-EN-D3-009,Hong Kong,D3,Sentiment and reputation,English,How do customers describe the experience of surrendering a savings insurance policy with Manulife in Hong Kong?
+HK-EN-D3-010,Hong Kong,D3,Sentiment and reputation,English,What are the main positive and negative themes in customer feedback about Manulife in Hong Kong?

@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-002",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "What do customers say about Manulife's medical insurance claim processing times in Hong Kong?"
+  },
+  "request": {
+    "query": "What do customers say about Manulife's medical insurance claim processing times in Hong Kong?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:49.644049+00:00",
+  "response": {
+    "query": "What do customers say about Manulife's medical insurance claim processing times in Hong Kong?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/manulife-hk-launches-dedicated-site-to-simplify-claims-process-89669.aspx",
+        "title": "Manulife HK launches dedicated site to simplify claims process | Insurance Business",
+        "content": "Move prevents lapses attributed to paper-based work\n\nJan 18, 2018\n\nShare\n\nAs part of its efforts to simplify Hong Kong clients’ claim processes, Manulife has launched an online platform that cuts the submission process of medical claims down to three steps.\n\nVia “claimsimple.hk”, the insurers’ customers will have direct access to a dedicated website available in English, traditional Chinese and simplified Chinese. It does not require any app to download and install. [...] The lapses in traditional, paper-based claim submission processes prompted the switch to digital. According to Manulife, paper-based processes can often lead to missing data, with the policy number being the most commonly forgotten piece of information. [...] “Failing to attach documents or making errors when writing numbers such as claim amounts and appointment dates, is also common. Many people also forget to submit claims for treatment received while travelling. These often can result in follow-up actions which delay the whole claim processing time,” it added.\n\nRelated stories:  \nHong Kong insurer’s employees spread holiday cheer to hospitalised children  \nSingapore and Hong Kong battling for Asian insurance crown",
+        "score": 0.57224476,
+        "raw_content": null,
+        "id": "86e62e-00"
+      },
+      {
+        "url": "https://enmobile.prnasia.com/releases/apac/manulife-launches-claimsimple-hk-an-innovative-simpler-and-faster-e-claims-solution-199238.shtml",
+        "title": "Manulife launches claimsimple.hk - an innovative, simpler and faster e-claims solution - PR Newswire APAC",
+        "score": 0.5047911,
+        "content": "# Manulife launches claimsimple.hk - an innovative, simpler and faster e-claims solution\nHONG KONG, Jan. 8, 2018 /PRNewswire/ -- Manulife Hong Kong has launched claimsimple.hk, an innovative e-claims solution that lets customers make a medical insurance claim online anytime, anywhere via their mobile device or PC in less than one minute. By eliminating the need for username and password input as well as mailing of paper documents, Manulife has simplified the claim submission process, making it faster and more convenient than ever for customers. [...] These often can result in follow-up actions which delay the whole claim processing time.\n\n\"Our innovative e-claims solution addresses these challenges while also delivering our customers a simpler and faster claims experience,\" said Mr. Mills. \"Over the years, Manulife Hong Kong has made strategic investments to refine our digital offerings with claimsimple.hk being the first step to simplify our customer claims experience, and we have many other exciting initiatives in the pipeline. [...] In one of the campaign videos, local pop singer and idol Pakho Chau completes the e-claims submission process within one minute, while four persons from different walks of life accomplish their special tasks swiftly to highlight the simple and fast experience brought by claimsimple.hk.\n\nApplicable to outpatient claims only.\nCustomers should keep their original receipts and other supporting documents for 120 days upon completion of the claim for future audit purpose.",
+        "raw_content": null,
+        "id": "d00f92-01"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/file-a-claim/group-insurance-faq.html",
+        "title": "Group Insurance Claims FAQ | Manulife HK",
+        "content": "Generally, upon receipt of all the required documents as specified in the relevant claim forms, it will take approximately 5 working days to process the claim. [...] We’re committed to processing every claim as quickly as possible but the exact amount of time needed is subject to a number of factors including the claim submission method used (including in-person or via digital platform), complexity of the claim and whether the information provided in the required documents is complete and deemed satisfactory by our Claims Department, etc. [...] We are constantly looking for ways to improve our service to meet your needs and ensure your satisfaction. If you would like to provide feedback on our products or services, please send an email to service\\_hk@manulife.com, and we will give the matter our full attention.",
+        "score": 0.4832369,
+        "raw_content": null,
+        "id": "819fb1-02"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/services/file-a-claim/faq.html",
+        "title": "Claims FAQ for Group Insurance | Manulife HK",
+        "score": 0.48125574,
+        "content": "Generally, upon receipt of all the required documents as specified in the relevant claim forms, it will take approximately 5 working days to process the claim. [...] We’re committed to processing every claim as quickly as possible but the exact amount of time needed is subject to a number of factors including the claim submission method used (including in-person or via digital platform), complexity of the claim and whether the information provided in the required documents is complete and deemed satisfactory by our Claims Department, etc. [...] We are constantly looking for ways to improve our service to meet your needs and ensure your satisfaction. If you would like to provide feedback on our products or services, please send an email to service\\_hk@manulife.com, and we will give the matter our full attention.",
+        "raw_content": null,
+        "id": "9f69d9-03"
+      },
+      {
+        "url": "https://insureye.com/Reviews/health-insurance/manulife?category=3973&page=1%2C0",
+        "title": "Manulife Health Insurance Reviews - InsurEye",
+        "content": "I followed all the steps and it still took more than 15 times and 7 months to be able to process direct claims.",
+        "score": 0.4684562,
+        "raw_content": null,
+        "id": "0b5b66-04"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/25247625708",
+        "title": "How is Manulife Insurance positioned in the Hong Kong market? Is health insurance worth it?-zhihu",
+        "content": "1\\. \\\\With a Long History and a Broad Customer Base\\\\: Manulife Group has been operating in Asia since 1897 and has been conducting business in Hong Kong for over 125 years, trusted by more than 2.5 million customers in Hong Kong and Macau. Approximately one in three Hong Kong residents is a Manulife customer, making it one of the oldest continuously operating life insurance companies in Hong Kong.\n\n2\\. \\\\Outstanding Performance\\\\: [...] \\- \\\\Widespread Medical Network\\\\: Manulife is the first life insurance company in Hong Kong to cover all tertiary public hospitals in mainland China, partnering with over 3,000 designated hospitals in nearly 300 cities in mainland China. It also includes multiple first-tier and second-tier public hospitals, as well as private hospitals, in its medical network, ensuring that clients can enjoy comprehensive and high-quality medical services. [...] \\- \\\\Efficient Claims Service\\\\: Offers services such as pre-approval without number lookup and eclaims online claims processing, simplifying the claims process, allowing customers to receive payouts more conveniently.\n\n\\- \\\\Additional Health Services\\\\: Launching a comprehensive \"Medical Advisor Support Service\" with dedicated medical project managers providing personalized medical support, answering health questions, and addressing insurance claims, and following up on claims matters.",
+        "score": 0.4649927,
+        "raw_content": null,
+        "id": "e5ec2a-05"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.manulife.ca",
+        "title": "Manulife Reviews | Read Customer Service Reviews of www.manulife.ca",
+        "score": 0.43230304,
+        "content": "# I got their travel insurance for my…\nFor a $40 plan and a simple mistake they wasted 1 week of my time with their long phone lines and unhelpful conversations\n\n## Haven’t processed a claim correctly in 6 months\n\nI’m insured with them for medical coverage through my employer. In the last 6 months, every claim that was not billed directly from the pharmacy (ie any non-medication claim) has been incorrectly processed. Every time, I am promised follow up by email. Every time, I am promised “urgent reprocessing”. Never happens. [...] \n# I had excellent customer service\nI had excellent customer service, both signing up for the medical travel insurance and also for having to make a medical claim.  \nThe claim process took me a day to find and fill out all the necessary documentations. When I needed help I didn't have to wait long at all to talk to a live operator. They were very helpful through the whole process  \nAfter I arrived back home and submitted my claim I received my payment in 2 weeks.  \nI could not be happier with this insurance company . [...] \n# Extremely frustrating to deal with\nI would get 12 emails all saying the same thing with different claim numbers and have to submit same info 12 times. 1 month later get more emails asking for same info… arguing with me when I say I’ve already submitted it. Extremely confusing to keep track of and treated like I was stupid when asking for any clarification. So far it’s been 7 months and I have paid more than $30 000 for the medical bills with no sign of reimbursement.",
+        "raw_content": null,
+        "id": "7583ed-06"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TpIlZasfnLU",
+        "title": "How to Claim Manulife Insurance: Step-by-Step Guide & How Long Does Manulife Take to Process a Claim",
+        "content": "# How to Claim Manulife Insurance: Step-by-Step Guide & How Long Does Manulife Take to Process a Claim\nWe cover exact processing timelines, explaining how long does Manulife take to process a claim via online direct deposit (2 to 3 business days) versus mailed paper claims (10 to 15 business days). You'll also learn key policy deadlines on Manulife how long to submit claim expenses (typically within 12 months of service date) so you never miss a reimbursement deadline. [...] Pro Tips:\n\n    Ask your healthcare provider (dentist, optometrist, or physiotherapist) for eClaims direct billing at point-of-care so you only pay uncovered costs out-of-pocket.\n\n    Always set up your direct deposit bank information in account settings before submitting online claims to receive funds in 2 to 3 business days instead of waiting weeks for a mailed cheque.\n\nUseful Contacts:\n\n    Manulife Help Center: 1-800-268-6195\n\n    Term 100 Life Insurance Support: 1-855-887-7809 [...] \n## Transcript\nClaim processing times vary significantly based on your chosen submission method. Online health and dental claims are reviewed within two to three business days, with direct deposit funds arriving in 3 to 5 business days total. Paper claims sent by mail take 10 to 15 business days to assess, plus extra transit time for physical checks. Travel and life claims require 10 to 30 days due to manual verification. For term 100 life claims, call 18558877809 to speak directly with an agent.",
+        "score": 0.3915804,
+        "raw_content": null,
+        "id": "8b84df-07"
+      },
+      {
+        "url": "https://hongkongbusiness.hk/co-written-partner/event-news/manulife-international-limited-receives-2-accolades-hong-kong-business-technology-excellence-awards-2025",
+        "title": "Manulife (International) Limited receives 2 accolades at Hong Kong Business Technology Excellence Awards 2025 | Hong Kong Business",
+        "content": "# Manulife (International) Limited receives 2 accolades at Hong Kong Business Technology Excellence Awards 2025\nThe company won the awards programme’s Machine Learning - Insurance and Enterprise Software - Insurance categories.\n\nManulife (International) Limited reaped victories at the Hong Kong Business Technology Excellence Awards 2025, which commended its initiatives in navigating Hong Kong’s complex language landscape with innovation and in speeding up claims experience. [...] After this, Manulife’s GenAI framework will soon support more dynamic conversations that include voice interactions, and end-to-end service journeys such as claims submissions handled fully within the Manulife AI Assistant interface.\n\neClaim Open to All-Submission\n\nManulife’s eClaim Open to All-Submission is a major upgrade in digital claims servicing as it gives customers and agents faster turnaround times, and a smoother claims journey. [...] The platform supports claim types including outpatient, hospitalisation, disability, critical illness and accidental claims. Additionally, its straight-through submission process enables customers to submit all claims online, except for death claims, regardless of the amount and allow claims to be handled digitally.\n\nFurthermore, this upgraded service allows customers in Hong Kong, Macau, and Mainland China to now enjoy a unified digital claims experience regardless of their location.",
+        "score": 0.32060856,
+        "raw_content": null,
+        "id": "524e4e-08"
+      },
+      {
+        "url": "https://www.facebook.com/groups/10787021453/posts/10165081132436454",
+        "title": "Robin Leigh Clay on Facebook: \"Manulife Claims GOOD NEWS: I believe that I may have mentioned this before. Our claim reimbursements…\"",
+        "content": "# Robin Leigh Clay on Facebook: \"Manulife Claims GOOD NEWS: I believe that I may have mentioned this before. Our claim reimbursements…\"\n\nManulife Claims\nGOOD NEWS: I believe that I may have mentioned this before. Our claim reimbursements are being paid within a few days now. Is this your experience?\n- Author: Robin Leigh Clay\n- Group: Allstate Canada Retirees\n- Posted: 2026-03-03T14:24:55+00:00\n- Reactions: 6\n- Comment count: 3\n- Shares: 0\n- Privacy: Public group [...] \n\n# Comments\n- Sari Remes: Mine have been processed & in the bank by the next day 👍🏻 I’m thinking they must be using AI.\n- Sylvia Schulz: The next day! So fast\n- Chris Lasica Ryves: Yes usually next day",
+        "score": 0.2874677,
+        "raw_content": null,
+        "id": "6b2c9c-09"
+      },
+      {
+        "url": "https://ca.trustpilot.com/review/www.manulife.ca?page=4",
+        "title": "Manulife Reviews | Read Customer Service Reviews of www.manulife.ca | 4 of 29",
+        "content": "# Horrendously Horrible Company\nNever have I ever dealt with a worse company. The only thing they are consistent with is messing up on health and dental claims. I have to “babysit” them with every single claim that I submit because many many many times the claim is not paid. And no, they do not contact you to resolve the issue. You have to catch their misses, and call in, and wait and wait and wait for them to review the claim and find out what went wrong. [...] \n# Hi, the worst claim experience.\nHi,  \nI wanted an Orthotics sole for my wife and they made our life so difficult to claim. Initially Manulife wanted Dr's note, then the payment receipt and now the sole measurement. They are such a crooked company and are there only for the Premiums. When it is time for them to pay, manulife makes it so difficult to claim. Most of the Dentists, service providers do not process Manulife Insurance. The worst. [...] \n# Health and dental coverage- claim ignored\nEach time you call you receive a different person who responds “ I’m not sure why this happened and I will get back to you.” They do not get back to you and when you email they have responded about 1 week later with we will look into this. They have even emailed back requesting confirmation of my father’s name who is the listed insured and they have all the paper work including doctors form. They grasps at straws to avoid payment.",
+        "score": 0.2746431,
+        "raw_content": null,
+        "id": "75e171-10"
+      },
+      {
+        "url": "https://www.postonline.co.uk/asia/3391371/manulife-brings-claims-online-in-hong-kong",
+        "title": "Manulife brings claims online in Hong Kong - Insurance Post",
+        "content": "The insurer has launched this week claimsimple.hk to allow customers with smaller claims to submit them on a PC or mobile device at any time",
+        "score": 0.2649285,
+        "raw_content": null,
+        "id": "fe8817-11"
+      },
+      {
+        "url": "https://www.manulife.com/ca/en/personal/support/claims-centre/group-benefits-claim",
+        "title": "Submit your benefits claims online | Manulife Canada",
+        "content": "# Tips for faster claims processing\n1. Let your health provider handle the claim submission when possible — it’s quicker and can help reduce errors.\n2. Use our Manulife Mobile app or online portal to submit claims — avoid mail delays and postal strike service disruptions. [...] \n# Travel expense claims\n## How long does it take to process a travel claim?\n- provide – as soon as possible – all of the medical information we need from your treating or family physician\n- send in a fully completed claim form, including all requested supporting documentation, as listed on the previous tab (Online travel claims)\n- remember that we may need other information from the medical providers (e.g., doctors, hospitals), so our response time may be impacted by how long it takes for them to respond to our request [...] \n\n# Frequently asked questions\nIf we receive everything we need to process your health and dental claim (e.g., receipts, physician or dentist authorization for treatment), the process usually takes up to five business days from start to finish.\n\nFor customers who have direct deposit, any funds to be reimbursed could take one or two additional days before they reach your bank account. For those who receive reimbursed funds from us by cheque, standard mailing timelines also need to be added.",
+        "score": 0.24744146,
+        "raw_content": null,
+        "id": "84a3d0-12"
+      },
+      {
+        "url": "https://e2gold.ca/guides/manulife-travel-insurance-review",
+        "title": "Manulife Travel Insurance Review for Canadian Travellers | e2gold.ca",
+        "content": "# Critical Rules and Requirements for Coverage\nThe process for seeking clarification on policy questions is also structured around a callback system, where customers cannot hold to speak to an agent but are promised a return call.\n\n## Common Challenges with Claims and Customer Service\n\nNumerous consumer reviews highlight profound dissatisfaction with Manulife's claim processing and customer service. The challenges typically follow a consistent pattern from the initial incident through to final resolution. [...] Customers describe a process where they must act as liaisons between the insurance company and medical professionals, spending hours per day on the phone to relay information and seek approvals. A common issue is the lack of continuity, as callers often speak with a different representative each time, requiring them to retell their story repeatedly. Even when assigned a case manager, direct communication with that person is frequently not possible. [...] \n- Claim denials occur even with required doctor certificates provided.\n- Medical evacuation claims are denied if pre-authorization call was not made.\n- Customers spend multiple hours daily on the phone as liaisons.\n- No continuity with customer service representatives.\n- Direct communication with claim assessors is prohibited by policy.\n- Callback promises for service inquiries often result in long delays or no call.",
+        "score": 0.22850065,
+        "raw_content": null,
+        "id": "3a8f61-13"
+      },
+      {
+        "url": "https://www.manulife.com/sg/about-us/news/manulife-hong-kong-joins-hands-with-hong-kong-baptist-hospital",
+        "title": "Manulife Hong Kong joins hands with Hong Kong Baptist Hospital to strengthen health solutions offering | Manulife",
+        "score": 0.20898497,
+        "content": "# Manulife Hong Kong joins hands with Hong Kong Baptist Hospital to strengthen health solutions offering\nManulife also recently committed to a new office lease agreement at ITT, solidifying the company’s commitment to Hong Kong and ambition to accelerate agency growth. Its strategic location will help amplify the synergy of the partnership and provide greater convenience to Manulife’s customers. [...] Under the collaboration, eligible Manulife medical insurance customers can now use its Cashless Day Surgery eService, the market’s first fully digitized cashless service for day surgeries, at the HKBH Ambulatory Medical Centre. The enhanced eService enables customers to obtain quick and convenient claim pre-approvals for colonoscopy and gastroscopy (OGD) day procedures at this new medical centre. [...] We look towards further developing our holistic and long-lasting relationships by making healthcare simple and seamless for customers.”\n\nMs. Grace Wong, General Manager of Hong Kong Baptist Hospital, said, “We are pleased to enter this alliance with Manulife to create synergies and provide digitized claim pre-approval service in our first ambulatory medical centre. Day surgery centre will continue to play a key role in Hong Kong’s healthcare sector.",
+        "raw_content": null,
+        "id": "95cae6-14"
+      },
+      {
+        "url": "https://opseu.org/ops-members-update-on-manulife-service-delays",
+        "title": "OPS Members – Update on Manulife Service Delays - OPSEU/SEFPO",
+        "content": "We have continued to consistently hear from members who are facing prolonged wait times, poor communication, and significant stress due to these",
+        "score": 0.20689404,
+        "raw_content": null,
+        "id": "98bc50-15"
+      },
+      {
+        "url": "https://www.manulife.com/content/dam/manulife-com/ca/investor-relations-and-financial-reports/investor-relations/investor-day/MFC_ID2024_HK.pdf",
+        "title": "Manulife Investor Day 2024 - Hong Kong",
+        "score": 0.073963374,
+        "content": "# Looking back\n## #1 1 out of 3\n## #1 1 out of 3\n\nTrusted brand in customer satisfaction and people in Hong Kong are The longest continuously operatingbrand advocacy¹ our customers life insurer of over 125 years\n\nNote: All footnotes are on slide 22.\n\n## Life and Health | Delivered strong growth through our strategic focus\n\n##### Steady increase in market share Digital, customer leader\n\n##### Market share\n\n### +25 pts +27 pps\n\n(%)\nNPS<sup>3</sup>, 2017-2023 STP<sup>4</sup>, 2019-2023 +1.8pps [...] \n# Looking ahead\n## distribution\nï Capitalize GHNW franchise with alignment on products, processes, and practices\n\nNote: See “Caution regarding forward looking statements” below.\n\n##### Product-level NBV margin¹ Product APE sales mix\n\n## Holistic solutions:\n\n(2023) (2023)\n\n## Strengthen customer-centric propositions\n\n~150%\n- Improve speed-to-market for our\nHealth and protection innovative health products and ~15% solutions\n- Advance health capabilities and propositions with value-added services [...] \n## Digital investment to enhance customer and agent experience\ninteractive retirement education\n- Digitalize policy servicing process processing system\nplatform (piloted in May 2024)\n\nNote: See “Caution regarding forward looking statements” below.",
+        "raw_content": null,
+        "id": "fb52d8-16"
+      },
+      {
+        "url": "https://insuranceasia.com/company/manulife-hong-kong",
+        "title": "Manulife Hong Kong - Latest News, Headlines, Insight, Commentary & Analysis",
+        "content": "# Manulife Hong Kong\n## Manulife Hong Kong rolls out Spectrum life plan\nFixed Account pays daily interest, with a guaranteed minimum of 2% a year\n\n5 days ago\n\n## Manulife, Ant Health roll out transboundary medical service thru AlipayHK\n\nAnt Health’s digital medical card on AlipayHK offers 24/7 booking and cross-border direct billing. [...] \n## Manulife Hong Kong launches two critical illness products with income aid\nOne of the plans covers 121 critical illnesses and diseases.\n\n## Wealthy Chinese use insurance for legacy-planning\n\nMajority said that designating beneficiaries through insurance may prevent inheritance disputes\n\n## Manulife Hong Kong partners for cashless medical services\n\nThe cashless services cover day-case surgeries at all United Family Hospitals. [...] \n## Manulife Hong Kong partners with T. Rowe Price on new income fund\nIt aims to pay a monthly dividend with the latest annualised yield for Class Ax at 6.89%.\n\n## Rising healthcare fees hinder financial stability amongst HK residents\n\nThe survey revealed 19% of people would pay for cheaper plans and fewer benefits.\n\n## Manulife, Mind HK launch anti-stigma campaign\n\nThe two-year partnership will begin with four programmes to launch in 2024.",
+        "score": 0.063134894,
+        "raw_content": null,
+        "id": "4c74b0-17"
+      },
+      {
+        "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/manulife-pulls-loan-product-rich-hong-kong-clients-after-scrutiny",
+        "title": "Manulife pulls loan product for rich Hong Kong clients after scrutiny - The Business Times",
+        "content": "# Manulife pulls loan product for rich Hong Kong clients after scrutiny\nThe product pitched by the Canadian insurer allowed wealthy individuals to buy a policy worth US$80 million in nominal value with almost four times leverage and offered returns exceeding 10 per cent, according to marketing materials seen by Bloomberg News. [...] A spokesperson for Manulife said the company regularly reviews its policy services and makes adjustments as part of its routine operations, adding that it remains committed to meeting customer needs.\n\nAggressive structures have caught the attention of the city’s insurance watchdog.\n\nThe Business Times Insights\n\nAsia Pacific Sustainability Index 2026\n\nSustainability has reached Apac boardrooms but are board members sufficiently equipped? Find out more in our report. [...] Asked about the product, Insurance Authority chief executive officer Clement Cheung said that the regulator doesn’t comment on individual cases.\n\nMore broadly, he said the regulator has noticed “some premium financing and relatively creative financial arrangements in the industry” and remains focused on protecting policyholders’ interests.",
+        "score": 0.061649624,
+        "raw_content": null,
+        "id": "821b27-18"
+      },
+      {
+        "url": "https://www.hubbis.com/news/manulife-pulls-leveraged-insurance-loan-product-for-wealthy-hong-kong-clients",
+        "title": "Manulife Pulls Leveraged Insurance Loan Product for Wealthy Hong Kong Clients - Asian Wealth Management and Asian Private Banking",
+        "content": "Wealth Management CommunitiesInteract\n\nLearning\n\nPhysical Events 2027\n\nAbout\n\nContact\n\nSubscribe\n\n# Manulife Pulls Leveraged Insurance Loan Product for Wealthy Hong Kong Clients\n\nManulife Financial has withdrawn leverage support for an insurance product aimed at wealthy clients in Hong Kong, after the offering reportedly attracted scrutiny from regulators and competitors. [...] Premium financing, where clients borrow against the value of a life insurance policy, is commonly used by high-net-worth individuals. However, regulators in Hong Kong have previously warned consumers about the risks, including returns falling short of projections, unexpected interest costs and potential losses if policies are surrendered early. [...] A Manulife spokesperson said the company regularly reviews its policy services and makes adjustments as part of routine operations, while remaining committed to meeting customer needs.\n\nInsurance Authority chief executive Clement Cheung did not comment on the specific product, but said the regulator had observed some premium financing and creative financial arrangements in the industry and remained focused on protecting policyholders’ interests.\n\n\\\n\n   Recommended news\n\nAll news",
+        "score": 0.03541073,
+        "raw_content": null,
+        "id": "ba7091-19"
+      }
+    ],
+    "response_time": 1.23,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "2d3fd628-3ffe-4b9d-80f4-3aa5a40f07e1"
+  }
+}

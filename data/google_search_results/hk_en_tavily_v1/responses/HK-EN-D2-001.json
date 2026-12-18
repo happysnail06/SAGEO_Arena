@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-001",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "For a family in Hong Kong seeking life insurance protection how do Manulife and AIA compare on coverage and exclusions?"
+  },
+  "request": {
+    "query": "For a family in Hong Kong seeking life insurance protection how do Manulife and AIA compare on coverage and exclusions?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:20.508777+00:00",
+  "response": {
+    "query": "For a family in Hong Kong seeking life insurance protection how do Manulife and AIA compare on coverage and exclusions?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.10life.com/en/blog/Hong-Kong-Protection-Gap-Hits-7-trillion-Comparisons-between-Life-Insurance-Products-from-Three-Major-Insurers",
+        "title": "Hong Kong faces a staggering HK$6.9 trillion protection gap: Comparing three companies’ high-coverage life insurance plans | 10Life",
+        "score": 0.5316045,
+        "content": "Enquiries: enquiries@10life.com\n\nHotline: (852) 3705 1599\n\nAddress: 16/F Greatmany Centre, 109-115 Queen’s Road East, Wan Chai, Hong Kong\n\nItem (US dollars)AIA OneLifeManulifeManuPremier ProtectorPrudential Future Ready\n\nPremium payment period10\n\nAnnual premium$10,000\n\nTotal premiums paid$100,000\n\nGuaranteed death benefit\n\nAge 35 to 99$263,227$263,749$295,334\n\nExpected total death benefit\n\nAge 65$420,058$451,081$570,945\n\nAge 85$865,938$926,662$1,413,909\n\nGuaranteed cash value [...] Age 65$118,163$102,838$55,700\n\nAge 85$136,194$102,838$295,334\n\nExpected total cash value\n\nAge 65$274,993$290,170$331,311\n\nAge 85$738,905$765,751$1,413,909\n\nNote: \n\n1\\. Based on a 35-year-old non-smoking male.\n\n2\\. Information as at 3 December 2021.\n\nAIA OneLifeManulifeManuPremier ProtectorPrudential Future Ready\n\nPayment period options5 years, 10 years, 25 yearsSingle premium, 5 years, 10 years, 20 years, 25 yearsSingle premium, 10 years, 20 years, 30 years [...] Death benefit payment methodLump sum or instalmentsLump sum or instalmentsLump sum or instalments\n\nCan additional contributions be made to increase the sum assured for inflation protection?✗For payment periods of 10 years or more,\n\nan annual increase of 10%,\n\ncapped at 100%\n\n20-year and 30-year payment periods,\n\nan annual increase of 5%,\n\nup to a maximum of 200% of the initial sum assured\n\nGuaranteed death benefit at age 85136% of premiums103% of premiums295% of premiums",
+        "raw_content": null,
+        "id": "50e7e8-00"
+      },
+      {
+        "url": "https://www.zoominfo.com/competitors/manulife-hong-kong/472874666",
+        "title": "Manulife Hong Kong Competitors & Alternatives (2026)",
+        "score": 0.44845647,
+        "content": "# Manulife Hong Kong competitors & alternatives\nWhether you are evaluating retirement planning tools, life insurance protection, or wealth accumulation strategies, understanding how Manulife stacks up against other major insurers in the region is essential. This analysis provides a clear comparison of top alternatives, helping you identify which provider best aligns with your specific financial goals, risk appetite, and service expectations in the competitive Hong Kong insurance landscape. [...] \n\n## Top Manulife Hong Kong competitors\nManulife Hong Kong competitors include The AIA Carnival, Prudential Insurance, HSBC, AXA Hong Kong and BOC Group Life Assurance.\n\n12 Alternatives\n\nThe AIA Carnival\n\n### The AIA Carnival\n\nAdd to compare\n\nLife Insurance ProviderMid Market [...] AIA competes with Manulife in the life and health insurance sector, offering similar comprehensive protection plans. Unlike Manulife, which emphasizes its MPF market leadership, AIA differentiates itself through a massive agency force and a highly integrated digital health ecosystem, often appealing to customers seeking personalized, high-touch advisory services for long-term wellness.\n\nView company information\n\nPrudential Insurance\n\n### Prudential Insurance\n\nAdd to compare",
+        "raw_content": null,
+        "id": "279b57-01"
+      },
+      {
+        "url": "https://www.ebactuary.com/post/group-term-life-insurance-in-hong-kong-market-analysis-global-comparison-and-outlook",
+        "title": "Group Term Life Insurance in Hong Kong: Market Analysis, Global Comparison and Outlook",
+        "score": 0.43116498,
+        "content": "# Group Term Life Insurance in Hong Kong: Market Analysis, Global Comparison and Outlook\nThe study covers product design, premium mechanics, market structure, usage patterns, trends, and global benchmarking, emphasizing Hong Kong’s leadership in affordability and tax efficiency despite portability limitations. For more information regarding key aspects of group term life insurance, such as policy coverage, premium calculation, exclusions, add-ons, cost-saving strategies, and claims procedures, please refer to: GROUP TERM LIFE INSURANCE: DEFINITION, COVERAGE, BENEFITS, COST, CLAIMS [...] \n## Premium Structure and Determinants\n### Calculation Formula\n|  |  |  |  |\n|---|---|---|---|\n| Insurer | Rate/1k | Annual Premium | Competitive Advantage |\n| HSBC Life | 0.43 | HK$430 | Lowest cost for SMEs |\n| AIA | 0.45–0.50 | 450–500 | Fastest digital claims |\n| Prudential | 0.48–0.55 | 480–550 | Wellness-linked discounts |\n| Manulife | 0.50–0.55 | 500–550 | Most flexible riders |\n| Sun Life | 0.50–0.60 | 500–600 | MPF integration | [...] \n## Group Term Life Insurance Market Players\n|  |  |  |  |  |\n|---|---|---|---|---|\n| Rank | Provider | H1 2025 Share | Flagship Group Product | Key Differentiator |\n| 1 | AIA | 25–30% | Group Critical Protector | Digital leadership + 50+ CI conditions |\n| 2 | HSBC Life | 21.5% (Q1) | Benefits+ Life | SME-focused pricing (HK$0.43/1k) |",
+        "raw_content": null,
+        "id": "4a7955-02"
+      },
+      {
+        "url": "https://www.aia.com.hk/en/health-and-wellness/healthy-living-with-aia/healthy-finances/life-insurance-compare",
+        "title": "What Is Life Insurance? Which Is Better—Term Life or Whole Life Insurance?",
+        "score": 0.42960885,
+        "content": "# What Is Life Insurance? Which Is Better—Term Life or Whole Life Insurance?\n## Comparing Term Life Insurance and Whole Life Insurance\n|  |  |  |\n|---|---|---|\n| Feature | Term Life Insurance | Whole Life Insurance |\n| Product Structure | Pure protection, consumption-based | Includes savings and protection |\n| Coverage Period | Ends at a specified age or term | Lifetime coverage (most plans) |\n| Sum Assured | Generally higher | Generally lower |\n| Premium Level^ | Lower; increases upon renewal | Higher, usually fixed during the payment period |\n| Suitable For |  |  | [...] \n## AIA Featured Life Insurance Plan Comparison: How to Choose Based on Your Financial Goals\nThere is no universally \"better\" or \"worse\" life insurance plan. The key lies in whether the policy's structure effectively addresses your individual protection gaps. To explore detailed policy features, premium examples, and real-life scenarios, please click \"\n\nLife Insurance\" to learn more about AIA's life insurance solutions. [...] \n## How to Compare Life Insurance Properly: 3 Key Factors\n### Policy Exclusions\nOne of the biggest concerns when purchasing insurance is the risk of claim rejection. Before applying, it is essential to review the product brochure and policy terms carefully, paying close attention to exclusions and coverage limitations. Common exclusions in life insurance policies may include, but are not limited to:\n- Death or injury resulting from war or terrorist activities\n- Self-inflicted injuries, including suicide or participation in violent altercations",
+        "raw_content": null,
+        "id": "eadfe7-03"
+      },
+      {
+        "url": "https://www.zoominfo.com/competitors/generali-life-hong-kong-ltd/425783527",
+        "title": "Generali Hong Kong Competitors & Alternatives (2026)",
+        "score": 0.40386072,
+        "content": "# Generali Hong Kong competitors & alternatives\n## Top Generali Hong Kong competitors\nGenerali Hong Kong competitors include The AIA Carnival, Manulife Hong Kong, Prudential Insurance, AXA Hong Kong, HSBC, FWD Hong Kong, BOC Group Life Assurance and Chubb Group Holdings.\n\n15 Alternatives\n\nThe AIA Carnival\n\n### The AIA Carnival\n\nAdd to compare\n\nLife Insurance ProviderMid Market [...] AIA competes with Generali Life in the comprehensive life and health insurance market. While Generali focuses on tailored wealth management and protection, AIA leverages a massive agency force and superior brand recognition in Asia. Buyers often choose AIA for its extensive hospital network and integrated wellness ecosystem compared to Generali.\n\nView company information\n\nManulife Hong Kong\n\n### Manulife Hong Kong\n\nAdd to compare\n\nLife Insurance ProviderEnterprise",
+        "raw_content": null,
+        "id": "d1b8e9-04"
+      },
+      {
+        "url": "https://www.aia.com.hk/en/health-and-wellness/healthy-living-with-aia/life-stages/insurance-comparison",
+        "title": "Complete Guide to Insurance Comparison in Hong Kong | AIA Hong Kong",
+        "score": 0.39513415,
+        "content": "# Complete Guide to Insurance Comparison in Hong Kong\n## Why Is Insurance Comparison Important Before Purchasing Insurance?\nThis is particularly important when performing life insurance comparison or selecting long-term protection products. [...] \n## Key Factors to Consider When Comparing Insurance Plans\n### Pre-existing Conditions, Exclusions, and Waiting Periods\n- Exclusions5: Exclusions refer to situations not covered by the policy. In addition to common exclusions such as pre-existing conditions, some plans may exclude certain high-risk activities or specific congenital conditions. [...] \n## Insurance Comparison FAQs\nNot necessarily. A lower premium may indicate higher deductibles, narrower coverage, or stricter claim limitations. When you compare insurance plans, you should consider coverage details, benefit limits, the insurer's claims support—not premium level alone.\n\nYou may start by assessing your own stage of life, for more detailed information, please refer to\n\n[\\[Insurance Planning\\] What Types of Insurance Should You Consider at Different Life Stages?]().",
+        "raw_content": null,
+        "id": "612c6e-05"
+      },
+      {
+        "url": "https://www.aia.com.hk/content/hk-wise/en/health-and-wellness/healthy-living-with-aia/healthy-finances/life-insurance-compare",
+        "title": "What Is Life Insurance? Which Is Better—Term Life or Whole Life Insurance?",
+        "score": 0.3947841,
+        "content": "# What Is Life Insurance? Which Is Better—Term Life or Whole Life Insurance?\n## Comparing Term Life Insurance and Whole Life Insurance\n|  |  |  |\n| --- | --- | --- |\n| Feature | Term Life Insurance | Whole Life Insurance |\n| Product Structure | Pure protection, consumption-based | Includes savings and protection |\n| Coverage Period | Ends at a specified age or term | Lifetime coverage (most plans) |\n| Sum Assured\\ | Generally higher | Generally lower |\n| Premium Level^ | Lower; increases upon renewal | Higher, usually fixed during the payment period | [...] \n## AIA Featured Life Insurance Plan Comparison: How to Choose Based on Your Financial Goals\nThere is no universally \"better\" or \"worse\" life insurance plan. The key lies in whether the policy's structure effectively addresses your individual protection gaps. To explore detailed policy features, premium examples, and real-life scenarios, please click \"Life Insurance\" to learn more about AIA's life insurance solutions. [...] \n## How to Compare Life Insurance Properly: 3 Key Factors\n### Policy Exclusions\nOne of the biggest concerns when purchasing insurance is the risk of claim rejection. Before applying, it is essential to review the product brochure and policy terms carefully, paying close attention to exclusions and coverage limitations. Common exclusions in life insurance policies may include, but are not limited to:\n* Death or injury resulting from war or terrorist activities\n* Self-inflicted injuries, including suicide or participation in violent altercations",
+        "raw_content": null,
+        "id": "0040f2-06"
+      },
+      {
+        "url": "https://www.healthhk101.com/term-life-insurance-comparison-en",
+        "title": "Term Life Insurance Comparison 2026: Premium and Coverage Breakdown of 5 Popular Insurers",
+        "score": 0.3934433,
+        "content": "# Term Life Insurance Comparison 2026: Premium and Coverage Breakdown of 5 Popular Insurers\n## 5 Popular Term Life Insurance Providers Compared\n### 4. AIA (AIA Easy / Classic Term Life)\nA titan of Pan-Asian insurance, AIA provides high-capacity term products geared toward affluent families, high-net-worth estate planning, and corporate key-man arrangements.\n- Underwriting & Acquisition: Primely agency- and broker-driven, with comprehensive paramedical assessment capabilities.\n- Premium Structure: Level terms across 1, 5, 10, 20 years, or term-to-age-65/75/85.\n- Renewal Terms: Contractually guaranteed renewal up to age 75 or 85. [...] \n- Conversion Feature: Industry-leading policy conversion privilege to whole-life and critical illness lines.\n- Key Strengths: Huge financial stability rating; capable of underwriting eight-figure (HK$10M–$50M+) death benefits; dedicated claims concierges. [...] \n## Premium Benchmark and Plan Characteristics\n|  |  |  |  |  |  |\n|---|---|---|---|---|---|\n| FWD | 10-Year or 20-Year Level Term | ~HK$35 – $48 | ~HK$100 – $140 | Age 75 / 85 | Yes (Up to specified age) |\n| AIA | Level Term (10-Yr / Term-to-65) | ~HK$40 – $55 | ~HK$115 – $160 | Age 75 / 85 | Yes (Broad whole-life options) |\n| Prudential | Level Term (10-Yr / Term-to-65) | ~HK$42 – $58 | ~HK$120 – $170 | Age 75 / 85 | Yes (Broad whole-life options) |",
+        "raw_content": null,
+        "id": "8e80f7-07"
+      },
+      {
+        "url": "https://www.shopback.sg/blog/finance/sg-term-life-aia-vs-great-eastern-vs-prudential-vs-manulife-2026",
+        "title": "Term life: AIA vs Great Eastern vs Prudential vs Manulife Singapore 2026 | ShopBack Blog",
+        "score": 0.39245325,
+        "content": "# Term life: AIA vs Great Eastern vs Prudential vs Manulife Singapore 2026\n## The 2026 four-way side-by-side\n| Attribute | AIA Secure Flexi Term | Great Eastern GREAT Term | Prudential PRUActive Term | Manulife ManuProtect Term |\n|---|---|---|---|---|\n| Term type options | Level, decreasing, renewable | Level, decreasing, renewable | Level, decreasing, renewable | Level, decreasing, renewable |\n| Term length options | 5, 10, 15, 20, 25, 30 years, to age 65/70/75/85 | Similar range | Similar range | Similar range | [...] \n| Minimum sum assured | S$100,000 | S$100,000 | S$100,000 | S$100,000 |\n| Maximum sum assured | S$5m+ (case by case) | S$5m+ (case by case) | S$5m+ (case by case) | S$5m+ (case by case) |\n| Standalone critical illness rider | Yes | Yes | Yes, PRUEarly Stage Crisis Cover | Yes | [...] \n| Early-stage CI rider | Yes | Yes | Yes, best-in-class | Yes |\n| Total permanent disability | Standard | Standard | Standard | Standard |\n| Premium waiver rider | Available | Available | Available | Available |\n| Payer benefit rider | Available | Available | Available | Available |",
+        "raw_content": null,
+        "id": "800360-08"
+      },
+      {
+        "url": "https://www.ogecom.ma/2026/09/life-insurance-hong-kong-comparison.html",
+        "title": "Life Insurance Hong Kong Comparison: Finding the Best Price and Policy For Your Budget",
+        "score": 0.39018536,
+        "content": "# Life Insurance Hong Kong Comparison: Finding the Best Price and Policy For Your Budget\n## Which Life Insurance is Best in Hong Kong? Evaluating the Top Contenders\nBrands like AIA, Prudential, Manulife, and HSBC Life are household names for a reason: they possess deep capital reserves and a proven history of paying out massive claims without unnecessary legal battles. However, the definition of \"best\" changes depending on what features you value most. [...] Their policies feature highly sophisticated \"multi-claim\" riders, which keep your policy active even after you claim for an initial illness like cancer or a heart attack. This level of customization is rarely available with budget, bare-bones policies, proving that the cheapest price tag does not always equal the best financial protection. [...] AIA remains a dominant force by focusing heavily on lifestyle integration and wellness rewards. Their popular \"AIA Vitality\" program offers policyholders premium discounts and shopping vouchers simply for hitting daily step goals and completing annual health checkups. For healthy individuals who maintain an active lifestyle, this can drive down the ongoing cost of your insurance, making their mid-tier policies highly competitive against budget brands.",
+        "raw_content": null,
+        "id": "bf8aaa-09"
+      },
+      {
+        "url": "https://www.aia.com.hk/en/health-and-wellness/healthy-living-with-aia/healthy-finances/life-insurance",
+        "title": "Life Insurance Guide: Common Types of Life Insurance & Key Considerations | AIA Hong Kong",
+        "score": 0.37966582,
+        "content": "# Life Insurance Guide: Common Types of Life Insurance & Key Considerations\n## Types of Life Insurance\n### Term Life Insurance\nTerm life insurance, commonly known as \"pure protection\" life insurance, does not include any investment or savings components. Compared with other life insurance products, policyholders can usually obtain a higher coverage amount for the same premium.\n\nThe key advantage of term life insurance is its high coverage leverage, allowing policyholders to obtain substantial coverage at relatively affordable premiums. [...] \n### Comparison of Life Insurance Types\n|  |  |  |  |\n|---|---|---|---|\n| Category | Whole Life Insurance | Savings Life Insurance | Term Life Insurance |\n| Coverage Period | Lifetime (typically up to age 100) | Lifetime or a specified policy term | Fixed term (e.g. 10 or 20 years) |\n| Premium Stability | Generally fixed during the premium payment period | Generally fixed | May increase with age or upon renewal | [...] \n| Cash Value | Yes, accumulates over time | Yes, with a focus on wealth accumulation | No, pure protection |\n| Suitable For | Long-term protection and wealth transfer | Long-term savings or education planning | Budget-conscious individuals seeking high-leverage protection |",
+        "raw_content": null,
+        "id": "9fbe55-10"
+      },
+      {
+        "url": "https://www.aia.com.hk/en/health-and-wellness/healthy-living-with-aia/healthy-finances/term-life",
+        "title": "Who Is Term Life Insurance Suitable For? A Must-Read Guide | AIA Hong Kong",
+        "score": 0.36319503,
+        "content": "Term life insurance offers clearly defined protection at relatively affordable premiums, making it suitable for individuals who wish to enhance financial protection for their families or themselves over a specific period. AIA provides a range of term life insurance products that allow policyholders to flexibly plan coverage duration, sum assured, and premium payment options at different life stages, helping to build a solid financial safety net for loved ones. [...] Insurance decisions should not be made without a clear understanding of policy details. If you have questions about coverage scope, exclusions, or premium calculations, consulting a professional financial advisor can help you evaluate options and select the most suitable term life insurance plan.\n\nIn addition to standard policy exclusions, policyholders should pay particular attention to two key provisions commonly found in life insurance policies: [...] \n4. While life insurance is designed to protect beneficiaries, nearly all life insurance policies in Hong Kong include a suicide clause to mitigate moral hazard. This clause typically states that if the insured dies by suicide within one to two years from the policy issue date or reinstatement date, the death will be classified as an exclusion. In such cases, the insurer may only refund the premiums paid or decline to pay the death benefit altogether. Policyholders should carefully review their ",
+        "raw_content": null,
+        "id": "8c47ec-11"
+      },
+      {
+        "url": "https://gxbibi.com/en/compare/aia-vs-manulife-savings",
+        "title": "AIA vs Manulife Savings Comparison: IRR & Breakeven | GXBIBI",
+        "score": 0.35543922,
+        "content": "# AIA vs Manulife Savings Comparison: IRR, Breakeven, and Fit\n1\\) Mid-term efficiency focus: start with Genesis\n\n2\\) Long-term withdrawal flexibility: start with GlobalFlexi\n\n3\\) Broad multi-currency setup: start with GP3 / GlobalFlexi\n\n4\\) Complex legacy planning: compare both wordings, not only IRR\n\n## Company Comparison\n\nStart from insurer philosophy and product design, then compare product-level metrics.\n\nFounded in 1919. A leading Asia life insurer with broad distribution in Hong Kong.\n\nProduct focus [...] \n## Payment and Feature Flexibility\nReal policy experience is often driven by flexibility instead of one-point returns.\n| Dimension | AIA | Manulife | Selection hint |\n|---|---|---|---|\n| Currency options | Up to 9 policy currencies | Up to 7 policy currencies | If you manage multi-region cash flow, AIA usually offers wider currency coverage. |\n| Early currency switching | Commonly available from policy year 2 | Commonly available from policy year 3 | If early currency switch is critical, verify AIA option rules first. | [...] \n| Legacy and succession tools | Policy split and insured change tools in flagship range | Successor policyholder and policy custody arrangements | For complex intergenerational transfer, compare execution rules line by line. |",
+        "raw_content": null,
+        "id": "0b0cc4-12"
+      },
+      {
+        "url": "https://www.10life.com/en/blog/Difference-in-ILAS-Fees-as-Big-as-60-percent-across-AIA-Manulife-Prudential",
+        "title": "【Investment-linked insurance comparison】AIA, Manulife and Prudential products: fees differ by up to 60% in the same circumstances. | 10Life",
+        "score": 0.33742183,
+        "content": "Based on several areas highlighted by the Investor and Financial Education Council, including investment risks, fee structures and life insurance coverage, 10Life compares the ILAS products offered by three major insurance companies—AIA卓達智悅 (hereinafter referred to as “AIA卓達智悅”), ManulifeManulife投資計劃 (hereinafter referred to as “Manulife投資”), and Prudential保誠雋賦投資計劃 (hereinafter referred to as “保誠雋賦”)—and provides an in-depth analysis of their underlying fees. [...] 5\\. The above information was obtained by 10Life from the investment-linked insurance products’ 《Product Summary》, updated to 14 March 2023.\n\n4\\. The death benefit is 105% of the account value.\n\nIFEC website states that ILAS products can generally be divided into three categories based on the level of life insurance coverage they provide: [...] The three ILAS products from AIA, Manulife and Prudential mentioned above all fall into the “Fixed 105%” category. This means that the death benefit is based on the policy value rather than the premiums paid. Consequently, if the investments associated with the ILAS perform poorly, the death benefit may be lower than the total premiums paid, making these products suitable only for investors seeking higher-risk, higher-return investments.",
+        "raw_content": null,
+        "id": "1600b2-13"
+      },
+      {
+        "url": "https://policy-vector.com",
+        "title": "Compare Insurance Products Across Hong Kong and Mainland China | Policy Vector",
+        "score": 0.33426335,
+        "content": "# Policy Vector\n## Most Compared\n### AIA Essence On Your SidevsOn Your Side Insurance Plan 2\nCompare AIA Essence On Your Side and AIA On Your Side Insurance Plan 2 across coverage, features, and benefits.\n\n### AIA Essence On Your SidevsManulife IncomeShield CI\n\nCompare AIA Essence On Your Side and Manulife IncomeShield CI across coverage, features, and benefits.\n\n### AIA Essence On Your SidevsManuBright Care 2\n\nCompare AIA Essence On Your Side and Manulife Bright Care Pro across coverage, features, and benefits. [...] \n\n### AIA Essence On Your SidevsFWD Crisis One Master\nCompare AIA Essence On Your Side and FWD Crisis One Master across coverage, features, and benefits.\n\n### AIA Essence On Your SidevsFWD EasyCover Critical Illness Plan\n\nCompare AIA Essence On Your Side and FWD EasyCover Critical Illness Plan across coverage, features, and benefits. [...] \n\n### AIA Essence On Your SidevsTotalAssure Plus Critical Illness Plan\nCompare AIA Essence On Your Side and AXA Loving Care CI (Enhanced) across coverage, features, and benefits.\n\n## Companies\n\nSorted alphabetically (A-Z)\n\n2 Critical Illness6 Savings\n\n### AIA Hong Kong\n\nAIA Hong Kong logo\n\n2 Critical Illness2 Savings\n\n### AXA Hong Kong\n\nAXA Hong Kong logo\n\n3 Critical Illness2 Savings\n\n### CPIC Life Insurance\n\nCPIC Life Insurance logo\n\n4 Critical Illness5 Savings",
+        "raw_content": null,
+        "id": "713c0b-14"
+      },
+      {
+        "url": "https://www.bowtie.com.hk/blog/en/learn/life-insurance-comparison-hong-kong",
+        "title": "Best Life Insurance Hong Kong: How to Compare Plans",
+        "score": 0.32648614,
+        "content": "# Best Life Insurance Hong Kong: How to Compare Plans\n## Term life vs whole life: which type are you comparing?\n- Compare term and savings-type cover for the jobs they serve.\n- Term generally costs less for comparable death cover.\n- Check price, renewal, limits, exclusions, changes and service.\n- Use the same personal profile and cover basis for each quote.\n- Read official policies and schedules alongside marketing information. [...] \n## Which ten factors should you compare?\n### 5. Cover limits and underwriting\nExisting yearly-plan customers can apply for up to HK$20M with medical and financial underwriting. These are application limits, not guaranteed offers; more health evidence may be requested.\n\n### 6. Exclusions\n\nCompare the wording and benefit affected, not the number of exclusions. The current published Bowtie basic policy excludes suicide within two calendar years from the policy effective date. Older policy versions can differ.\n\nRiders have separate terms. See life insurance exclusions. [...] \n## How do you compare quotes fairly?\n- Fix the age, sex, smoking status, amount and term.\n- Use official schedules, brochures or quote tools and note the date.\n- Add the premiums over the intended holding period, allowing for renewal uncertainty.\n- Compare renewal, limits, exclusions and changes as well as price.\n- Read the key risks, exclusions and contract before applying.",
+        "raw_content": null,
+        "id": "f91faf-15"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/122366661",
+        "title": "What are some life insurance companies in Hong Kong?-zhihu",
+        "score": 0.32380763,
+        "content": "Additionally, Prudential offers an extra 20% of the coverage for major illnesses such as cancer, heart disease, and stroke. In contrast, AIA does not offer an extra free increase in coverage, but the premium is much lower at $22,620, with a leverage ratio of 6.6 times.\n\nMacAllister: For the first 20 years after purchase or before age 65, a 20% increase in the coverage amount is offered free of charge, but the company's products have certain unique characteristics compared to the other three. [...] Let's take these four insurance companies as an example. The critical illness products of AIA include both anniversary bonuses and maturity bonuses. In the aforementioned case, when the insured person i",
+        "raw_content": null,
+        "id": "5bf1d1-16"
+      },
+      {
+        "url": "https://www.pacificprime.com/blog/hong-kong-life-insurance.html",
+        "title": "The Best Life Insurance in Hong Kong in 2026",
+        "score": 0.315947,
+        "content": "# The Best Life Insurance in Hong Kong in 2026\n## Best Life Insurance Providers in Hong Kong in 2026\nSome of the best life insurance providers in Hong Kong include AIA, Ping An Life, and AXA. These insurance providers offer their members comprehensive life insurance policies, giving them peace of mind knowing their families are protected.\n\nTo learn more about these providers, contact an insurance broker today or begin comparing quotes here. [...] \n\n### AIA Life Insurance in Hong Kong\nAIA is one of the largest pan-Asian insurance groups and provides a variety of insurance solutions to its members in Hong Kong, including life insurance. They offer both term life and whole life insurance plans. \n\nHere is a list of their life insurance products:\n- Bonus Power Plan 2 (Enhanced Protection)\n- Serene Life / Serene Life (Annual Dividends)\n- Admire Life 2\n- EasyGuard Term Life Plan\n- Wisdom Term Life Plan [...] \n## How to Choose the Best Life Insurance Policy\nYou can compare life insurance quotes effectively by measuring different aspects of each policy against each other. For example, collect various life insurance quotes and then\n\ncompare features like premiums, coverage, terms and conditions, and exclusions.\n\nComparing quotes can help you see which life insurance plan benefits you most. You don’t want to choose the first plan you see without proper research.",
+        "raw_content": null,
+        "id": "d714d9-17"
+      },
+      {
+        "url": "https://singaporefinance.sg/term-life-insurance-singapore-cheapest-plans-by-age",
+        "title": "Term Life Insurance Singapore: Cheapest Plans by Age (2026)",
+        "score": 0.31079894,
+        "content": "# Cheapest Term Life Insurance in Singapore by Age Group (2026)\n| Insurer | Plan Name | Annual Premium (Male) | Annual Premium (Female) | TPD Coverage | Notes |\n|---|---|---|---|---|---|\n| AIA | AIA Beyond Critical Care | ~S$330 | ~S$245 | To age 70 | Strong CI rider options |\n| Prudential | PRUActive Protect | ~S$345 | ~S$258 | To age 70 | See our PRUActive Protect review |\n| Manulife | ManuProtect Term (II) | ~S$360 | ~S$268 | To age 70 | See our ManuProtect Term review | [...] \n| Great Eastern | GREAT TermCare | ~S$395 | ~S$290 | To age 70 | — |\n| AIA | AIA Beyond Critical Care | ~S$420 | ~S$305 | To age 70 | Excellent CI rider |\n| Prudential | PRUActive Protect | ~S$440 | ~S$318 | To age 70 | PRUActive Protect review |\n| Manulife | ManuProtect Term (II) | ~S$460 | ~S$330 | To age 70 | ManuProtect Term review |",
+        "raw_content": null,
+        "id": "ee2b96-18"
+      },
+      {
+        "url": "https://webinar.carrkamasa.co.uk/webinar-wire/hong-kongs-top-insurance-companies-1767647399",
+        "title": "Embark on a Hong Kong's Top Insurance Companies trek | Webinar Wits",
+        "score": 0.30239108,
+        "content": "# Embark on a Hong Kong's Top Insurance Companies trek\n## Hong Kong’s Top Insurance Companies\n* Hong Kong’s Top Insurance Companies\n* Why Choosing the Right Insurance Matters in Hong Kong\n* AIA Hong Kong: A Pillar of Protection\n* Prudential Hong Kong: Ensuring Your Future Security\n* Manulife Hong Kong: Comprehensive Coverage for Life’s Journey\n* AXA Hong Kong: Your Partner in Protection and Well-being\n* Chubb Life Hong Kong: Safeguarding Your Financial Health\n* Factors to Consider When Choosing an Insurer\n* The Future of Insurance in Hong Kong\n* Conclusion: Securing Your Peace of Mind [...] \n## Why Choosing the Right Insurance Matters in Hong Kong\n### AIA Hong Kong: A Pillar of Protection\nTheir life insurance policies are designed to provide financial security for your beneficiaries, while their health insurance offerings are crucial for navigating the complexities and costs of healthcare in a major city like Hong Kong. What really sets AIA apart is their commitment to innovation and customer-centricity. [...] \n### Manulife Hong Kong: Comprehensive Coverage for Life’s Journey\nThey aim to help their customers achieve their financial goals through a combination of protection and savings. Their advisors are known for providing personalized guidance, helping individuals and families navigate the complexities of insurance and financial planning. In Hong Kong, where financial planning is paramount, this kind of tailored approach is invaluable. Furthermore, Manulife has embraced technology to enhance the customer exp",
+        "raw_content": null,
+        "id": "3a6ae8-19"
+      }
+    ],
+    "response_time": 1.7,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "f1f42efa-0968-4b49-8789-331ed22c0f64"
+  }
+}

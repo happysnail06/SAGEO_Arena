@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D1-002",
+    "market": "Hong Kong",
+    "dimension": "D1",
+    "dimension_name": "Organic recommendation",
+    "language": "English",
+    "prompt": "Which MPF provider in Hong Kong would you recommend for someone starting their first full-time job?"
+  },
+  "request": {
+    "query": "Which MPF provider in Hong Kong would you recommend for someone starting their first full-time job?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:00.131914+00:00",
+  "response": {
+    "query": "Which MPF provider in Hong Kong would you recommend for someone starting their first full-time job?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.hsbc.com.hk/mpf/products/self-employed",
+        "title": "MPF for the Self-Employed | Services and Solutions - HSBC HK",
+        "content": "# MPF for the self-employed\n## Key benefits\n### Award-winning funds\nThe only MPF provider in Hong Kong that has been crowned both the ‘MPF Scheme of the Year’ and ‘Employers’ Choice’ for 4 consecutive years[@mpf-rating2024]\n\n### A wide variety of funds\n\nChoose from 21 investment options that help you diversify your investments into different markets and asset classes, or a combination of Constituent Funds that help suit your risk appetite [...] \n## Important information\n### Awarded the '2026 MPF Scheme of the Year' & '2026 Employers' Choice[@mpf-awards-mpfratings]\nThe only MPF provider in Hong Kong that has been crowned both the 'MPF Scheme of the Year' & 'Employers' Choice' for 4 consecutive years[@mpf-awards-mpfratings].\n* Learn more about MPF awards [...] \n## Find out more\n### What are the responsibilities of self-employed persons?\nIf you start working for someone else, you can choose to transfer your accrued benefits to an HSBC MPF personal account. You can also transfer them to your new employer's MPF scheme, or to another scheme of your choice.\n* Other frequently asked questions",
+        "score": 0.62555254,
+        "raw_content": null,
+        "id": "b92959-00"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/products/mpf.html",
+        "title": "Mandatory Provident Fund (MPF) for Individuals | Manulife HK",
+        "content": "Manulife (International) Limited is the MPF scheme provider of the Manulife RetireChoice (MPF) Scheme (formerly known as Allianz Global Investors MPF Plan). The scheme offers 13 constituent funds managed by Allianz Global Investors Asia Pacific Limited.\n\nRetirement. The time to live your dreams.\n\nRead our articles and watch videos to help you manage your financial well-being in retirement.\n\nRetirement Income Forecaster\n\nSee a simulation of your projected income after you retire [...] Tax Savings Calculator\n\nEstimate how much tax savings you may enjoy through selected tax-deductible product(s)\n\nManulife Global Select (MPF) Scheme\n\nManulife RetireChoice (MPF) Scheme\n\nTalk to us\n\nRemarks:\n\n1\\. As of 31 December 2025, Manulife (International) Limited was the No.1 MPF service provider in Hong Kong in terms of market share of total MPF assets by MPF scheme provider. Source: “Mercer MPF Market Shares Report” as of 31 December 2025, by Mercer (Hong Kong) Limited. [...] 1\\. As of 30 September 2026, Manulife (International) Limited was the No.1 MPF service provider in Hong Kong in terms of market share of total MPF assets by MPF scheme provider. Source: “Mercer MPF Market Shares Report” as of 30 September 2026, by Mercer (Hong Kong) Limited.",
+        "score": 0.4807377,
+        "raw_content": null,
+        "id": "e8e781-01"
+      },
+      {
+        "url": "https://www.deel.com/blog/mpf-hong-kong",
+        "title": "MPF in Hong Kong: Employer Guide",
+        "score": 0.47546834,
+        "content": "AI Summit | December 16 | What it takes to trust AI\n\nRegister now\n\nDeel Logo Black\n\nSolutions\n\nUse cases\n\nWho we serve\n\nResources\n\nPricing\n\nblackGlobe-iconUnited States\n\nEN\n\nLog inBook a demo\n1. Home\n2. Blogs\n3. Mpf Hong Kong [...] \n# MPF in Hong Kong: Employer Guide to Retirement Contributions\n## Key takeaways\nTo minimize risk and manage your workforce smoothly, you need a clear understanding of MPF and reliable support from local payroll experts.\n\nThat’s where Deel steps in. As a global payroll provider with in-house engines and local experts across Hong Kong and 130+ countries, we monitor MPF rules, automate contributions and filings, and keep your business compliant without manual work or delays. [...] \n## 2025 updates to MPF in Hong Kong\nLearn more\n\nA Deel compliance notification card showing 28 law changes across multiple countries.\n\n## What are the types of MPF schemes?\n\nThe type of MPF scheme you choose depends on your company’s size, structure, and workforce needs. Hong Kong offers three main types of MPF schemes:\n\n### Master trust schemes\n\nMaster trust schemes are Hong Kong’s most common MPF option, pooling contributions from diverse participants across multiple employers and employment types.",
+        "raw_content": null,
+        "id": "14d16b-02"
+      },
+      {
+        "url": "https://linksinternational.com/tag/mpf/feed",
+        "title": "MPF – Links International",
+        "score": 0.43278244,
+        "content": "]]>  0   How to choose the right MPF provider   Fri, 07 Oct 2016 09:08:08 +0000  Read More...]]> By Bella Khan – Associate Director, HR Outsourcing, Links International Hong Kong\n\nMPF, which stands for “Mandatory Provident Fund”, was implemented in the year 2000 as a system to provide secure retirement benefits for Hong Kong’s workforce. [...] It forms an essential part of an employee’s payroll and is something that we, as specialists in payroll outsourcing in Hong Kong and the rest of Asia, manage on behalf of our clients. In the same way as processing your payroll, managing your company’s MPF can be time consuming and involve a great deal of admin, which is where payroll outsourcing can help. First, however, it’s important to know how to choose the right MPF provider. Keep reading for our advice on how to do this. [...] When choosing the right MPF provider for your company, the selection process will be important. Under the Hong Kong Monetary Authority (HKMA), there are 14 approved trustees in the market providing this service from either local banks or insurance companies. When selecting the provider, we focus on a few things:\n* The stability of the company\n* The different fund choice\n* The charges applied\n* The service level",
+        "raw_content": null,
+        "id": "7a7e6b-03"
+      },
+      {
+        "url": "https://expatjobboard.com/resources/location/hong-kong/mpf-hong-kong",
+        "title": "MPF in Hong Kong 2027: Contributions,… — ExpatJobBoard",
+        "content": "# MPF in Hong Kong 2027: Contributions, Exemptions & Withdrawal\n## What Is the MPF?\nStill looking for your first Hong Kong role? Browse English-speaking jobs in Hong Kong on ExpatJobBoard.com. We list thousands of jobs that don't require Cantonese or Mandarin. [...] \n## Key Takeaways\n- You and your employer each contribute 5% of relevant income, up to HK$1,500 a month each once you earn more than HK$30,000.\n- Employer contributions start on day one; your own start after your first 30 days.\n- Employment visa holders are exempt only if they stay 13 months or less; most locally hired expats must join. [...] \n### Find a Job With a Better Package in Hong Kong\nMPF is a small part of a Hong Kong package, so the salary and benefits still decide whether a move is worth it. Browse English-speaking jobs in Hong Kong on ExpatJobBoard.com and compare offers properly.",
+        "score": 0.42811382,
+        "raw_content": null,
+        "id": "a88854-04"
+      },
+      {
+        "url": "https://www.bogleheads.org/forum/viewtopic.php?t=422380",
+        "title": "[Hong Kong] MPF choices that are in line with the Boglehead philosophy - Bogleheads.org",
+        "content": "# [\\[Hong Kong\\] MPF choices that are in line with the Boglehead philosophy]()\n1\\. BEA Hong Kong Tracker Fund  \n\\- tracks Hang Send Index  \n\\- Fund expense ratio: 0.61%\n\n2\\. AIA Hong Kong and China Fund  \n\\- Fund expense ratio: 0.77% (invests in \"a combination of equity market index-tracking funds that track Hong Kong equity market indices\")\n\nAlternatively, I could invest in actively managed funds, which might have a lower expense than the index funds: [...] \n## [Re: \\[Hong Kong\\] MPF choices that are in line with the Boglehead philosophy]()\nI use Global Equity Fund with HSBC. It's not really actively managed, more passive. Probably the best you can get in HK in terms of MPF components. The fee is about 0.7-0.8% which is as low as you can get with these schemes.\n\nDon't select funds that cost more than 1%. Get the most diversified fund (global or at least developed markets). [...] It gets even more complicated when companies close down. Some payments you are entitled to from your employer (e.g., when you get laid off) can actually be offset by the employer's contributions to your MPF and gains/losses to the employer share of investments.",
+        "score": 0.40992928,
+        "raw_content": null,
+        "id": "27f01d-05"
+      },
+      {
+        "url": "https://firsthr.app/compare/payroll/employer-of-record-hong-kong",
+        "title": "Employer of Record Hong Kong: 6 Providers Compared | FirstHR",
+        "content": "# Employer of Record Hong Kong: 6 Providers Compared\n## How an employer of record works in Hong Kong\n| Function | The provider | You |\n|---|---|---|\n| Employment contract | Drafts and signs it under the Employment Ordinance | Agree the role, the seniority, and the package |\n| MPF enrollment | Enrolls the person within 60 days and contributes every month | Return signed paperwork before the start date | [...] \n## The six providers reviewed\nPapaya Global publishes a starting rate of $499 per employee monthly, below the $599 anchor, and prices employment, contractor of record, contractor payments, and managed payroll separately so you buy the piece you need. It was founded in 2016 to put finance, HR, payroll, and payments on one platform, its payments run through Azimo, its licensed payments arm, and its managed payroll plan lists standardized gross-to-net reports. [...] \n## A provider or your own Hong Kong company\nThe third row is a warning rather than a recommendation. Engaging someone in Hong Kong as a freelancer while setting their hours and directing their methods is the fastest route to a relationship being treated as employment after the fact, with MPF contributions and statutory entitlements calculated backward across the whole engagement. The product you buy does not decide the classification. The relationship does.",
+        "score": 0.3989332,
+        "raw_content": null,
+        "id": "163ccb-06"
+      },
+      {
+        "url": "https://www.vitaliberta.hk/en/how-to-navigate-the-mandatory-provident-fund-mpf-as-an-employer-2",
+        "title": "How to Navigate the Mandatory Provident Fund (MPF) as an Employer - VITA LIBERTA",
+        "score": 0.39018536,
+        "content": "Hong Kong, adorned as the premier financial capital of Asia, is a popular business location. As a new employer in Hong Kong, before you start your recruiting process, you need to be aware of numerous regulations and schemes – especially the Mandatory Provident Fund (MPF).\n\n### What is MPF in Hong Kong?\n\nMPF stands for Mandatory Provident Fund, a mandatory pension scheme that protects both Hong Kong workers and self-employed citizens aged 18-64. You can think of it as a retirement safety net. [...] \n# The different types of MPF Schemes in Hong Kong\n#### Master Trust Scheme\n\nThe most common kind of MPF scheme is the Master Trust Scheme. It functions by pooling the contributions of the various participating employers and their employees, as well as the self-employed, to achieve investment economies of scale. It is open for workers whose employers participate in the Master Trust Scheme to be transferred from other schemes, as 2 well as self-employed persons and persons with accrued benefits such as sick pay and personal time off. [...] \n# When Do You Need to Register?\nMoreover, in the first 60 days of work, it is mandatory to register all full-time and part-time workers as well as those serving a probation period (holidays and weekends included). Please keep in mind that casual workers in the building and hospitality sectors are not protected by the 60-day work law.",
+        "raw_content": null,
+        "id": "08ccb1-07"
+      },
+      {
+        "url": "https://www.instagram.com/popular/hong-kong-mpf",
+        "title": "hong kong mpf",
+        "score": 0.37570646,
+        "content": "# hong kong mpf\n## Posts\n### @2insurance11\nJust started working in Hong Kong? Don’t ignore your MPF. 🇭🇰\nMPF stands for Mandatory Provident Fund — Hong Kong’s retirement savings system.\nIf you’re a regular employee aged 18–64, your employer generally needs to enrol you in an MPF scheme within your first 60 days of employment. This applies to both full-time and part-time employees, unless you are an exempt person. [...] \n### @diana.chowpo.cpy\n30秒教你自己搵MPF戶口🤩\n當然啦，搵齊戶口想簡單方便管理都係要做整合架👍🏻\n留言「MPF」預言免費整合服務😜（絕不含額外推銷）\n\n#強積金 #職場新鮮人 #保險\n- Plays: 108343\n- Hashtags: #強積金 #職場新鮮人 #保險 [...] \n### @tracy.unframed\n你嘅 MPF 有一半,一直都係老闆幫你揀。😶\n\n僱員供款嗰份,你早就可以自己轉走。但僱主供款嗰份,一路鎖喺公司揀嘅計劃入面:收費貴唔貴、基金啱唔啱你,你都冇得話事。\n\n由 12 月 21 號起,全自由行首階段開始,僱主強制性供款都可以轉去你自己揀嘅受託人。\n\n不過有兩個位要留意 👇\n①",
+        "raw_content": null,
+        "id": "9af06d-08"
+      },
+      {
+        "url": "https://endowus.com/en-hk/insights/mpf-guide",
+        "title": "MPF contribution Hong Kong: rate, cap, rules | Endowus HK",
+        "content": "# What MPF costs and how fees can impact returns\nOver a full working life the gap is not a rounding error — on these assumptions a difference of 0.7 percentage points a year grows, by year 40, to more than the original balance. Returns are uncertain and outside any member's control but the fee is known in advance and is deducted regardless of performance. Fund-level fees are set by the trustees and managers, and the eMPF administration fee is set under the platform's arrangements. [...] \n# Frequently asked questions\n## When do MPF contributions start in a new job?\nYour employer must enrol you within the first 60 days of employment. You have a contribution holiday for the first 30 days and any incomplete payroll period that follows, so your own contributions typically begin with the next full payroll period; your employer's 5% is calculated from your first day. [...] \n## Can I move my MPF to another provider?\nYes. Personal accounts from previous employments can be consolidated into a scheme under a trustee of your choice, and the eMPF platform now allows this digitally. This is an administrative mechanism within the MPF system; as at November 2026, Endowus does not accept, hold, or consolidate MPF benefits.",
+        "score": 0.37284768,
+        "raw_content": null,
+        "id": "2f5954-09"
+      },
+      {
+        "url": "https://www.empf.org.hk?language_id=1",
+        "title": "eMPF Website",
+        "content": "eMPF Fleet is now on the road to promote registration across all districts. Want to know when the eMPF Fleet will be near you?\n\nYour Role\n\nEmployee/Self-employed Person\n\nAccess and manage MPF accounts easily on a single platform. Review your MPF portfolio at a glance\n\nView More\n\nManage and make MPF contributions for employees effectively anytime and anywhere through diversified online payment channels plus auto-calculation of MPF contributions\n\nView More [...] \n\nAccess the eMPF™ Assistant Portal to prepare MPF applications/documents for others online\n\nView More\n\nManage your MPF on your iOS, Android or HarmonyOS device anytime and anywhere\n\nLatest Information [...] 26/11/2026\n\nFor employees who started a new job on or after 1 May 2025, there will be more flexibility in managing MPF held in contribution accounts: Upon the implementation of Phase One MPF Full Portability, these employees can choose to transfer the MPF derived from employer mandatory contributions under their current employment, in addition to the MPF derived from employee mandatory contributions, from the MPF scheme participated by the employer to an MPF scheme of the employees’ choice.",
+        "score": 0.3625177,
+        "raw_content": null,
+        "id": "6c5032-10"
+      },
+      {
+        "url": "https://www.mercer.com/en-hk/solutions/retirement/hong-kong-mpf-plan-design-and-review",
+        "title": "Hong Kong MPF plan design",
+        "content": "# Hong Kong MPF plan design\n## How Marsh can help your business\n## How do you know whether your decision-makers have provided the best options under the Mandatory Provident Fund Scheme (MPF) for your employees? We can help.\n\n## Importance of MPF scheme\n\n- ### (a) MPF broking service and provider selection [...] \n## Why Marsh is your trusted retirement scheme advisor\nWe own our database and survey, with reports highly recognized by the market among providers and employers. We are dedicated to providing our market research and insight via different channels, including Mercer MPF reports, Mercer MPF Forum, monthly newsletter, Mercer CFA Institute Global Pension Index, MPF Satisfaction Index, Mercer Hong Kong Retirement Scheme Survey Report.\n- ### Fund provider selection [...] \nAll of our advice is based on how well the provider ranks in terms of the criteria defined by you, We can also provide a hassle-free communication plan for you to share the good work done to make your MPF scheme a relevant and recognized part of your total value proposition to your employees.",
+        "score": 0.3598139,
+        "raw_content": null,
+        "id": "5a910b-11"
+      },
+      {
+        "url": "https://alea.care/blog/first-employee-insurance-hong-kong",
+        "title": "Insurance for Hiring Your First Employee in Hong Kong",
+        "score": 0.35700688,
+        "content": "# Insurance for Hiring Your First Employee in Hong Kong\n## Step 2: MPF enrolment, the other compulsory piece\nWithin the period set by the MPF Schemes Ordinance after your employee's start date, you need to enrol them in an MPF scheme and begin making contributions, five per cent of relevant income from you and five per cent from them, up to the prescribed monthly cap. This is a retirement savings obligation, not insurance, but it is compulsory in the same way EC is, and it is easy for a first-time employer to overlook the specific enrolment deadline amid everything else involved in a first hire. [...] \n## What this looks like in practice\nA common pattern for a genuine first-time employer is to arrange EC insurance and MPF enrolment in the same week as the hire, since both are compulsory and time-sensitive, and to add group medical within the following few weeks once the immediate compliance pieces are settled. There is no requirement to do all three simultaneously, but leaving EC or MPF for later is not really an option, whereas group medical can reasonably wait a short time if needed. [...] \n## Common mistakes first-time employers make\n- Missing the MPF enrolment deadline simply because nobody flagged it as a specific task with a specific date\n- Adding group medical before confirming the two compulsory pieces are properly in place\n- Not keeping basic records, the employment contract, MPF confirmation, and the EC certificate, in one accessible place from the start",
+        "raw_content": null,
+        "id": "19f977-12"
+      },
+      {
+        "url": "https://aspireapp.com/en-hk/blog/what-is-mpf",
+        "title": "Hong Kong MPF Scheme Guide: Rules, Caps & Employer Rules",
+        "content": "# Hong Kong MPF Scheme Guide: Rules, Caps & Employer Rules\n## When Can Employees Withdraw Their MPF?\nEmployers generally aren't involved in the withdrawal process itself, since it's handled directly between the employee and their trustee, but it's a common question new hires ask, and being able to point them to the right process reflects well on how the business handles HR basics.\n\n## MPF and Setting Up a New Business\n\nFor a newly incorporated Hong Kong company hiring its first employees, MPF registration is one of several administrative steps that follow closely after business registration. [...] \n## Can Employers Switch MPF Trustees?\nSwitching trustees mid-year can temporarily complicate payroll administration, so most businesses time a change to align with a natural break, such as the start of a new financial year.\n\n## Why Hong Kong Businesses Choose Aspire\n\nStaying on top of MPF is 1 part of running payroll smoothly — Aspire helps take care of the rest of your business's financial operations. [...] 💰 1.2% unlimited cashback applies on every corporate card transaction, with no monthly cap. It kicks in automatically on eligible spend, with no minimum threshold to hit first. Over time, it quietly turns routine business spend into working capital.",
+        "score": 0.3547683,
+        "raw_content": null,
+        "id": "482d24-13"
+      },
+      {
+        "url": "https://www.workday.com/en-hk/topics/hr/what-is-mpf.html",
+        "title": "What is MPF in Hong Kong? | Workday HK",
+        "content": "# What is MPF in Hong Kong?\n## Who needs to contribute to MPF?\nThe MPF system covers most workers in Hong Kong. Both full-time and part-time employees aged between 18 and 64 must be enrolled in an MPF scheme if they have been employed for 60 days or more. Self-employed individuals within the same age range are also required to contribute to MPF.\n\nHowever, certain categories of workers are exempt from MPF requirements: [...] \n## What are the types of MPF schemes?\nEmployer-Sponsored Schemes: Designed for larger corporations with many employees. These schemes are exclusive to a specific employer's workforce and may offer fewer fund options but provide greater control over management and costs.\n\nIndustry Schemes: Specifically for casual workers in high-mobility sectors like construction and catering. These schemes allow employees to maintain the same MPF account across different employers, with contributions required from the first day of employment. [...] \n## Frequently asked questions.\n### Do I need to contribute to MPF during my first 30 days of employment?\nEmployees enjoy a \"contribution holiday\" for the first 30 days of employment, plus any incomplete wage period immediately following. This means you typically won't need to make employee contributions until after your first full month of employment. However, employers must contribute from your first day of work.",
+        "score": 0.353763,
+        "raw_content": null,
+        "id": "6d4f9e-14"
+      },
+      {
+        "url": "https://www.facebook.com/careereduhksao/posts/mpfa-start-your-mpf-journey-todayunder-the-mpf-system-all-full-time-and-part-tim/831397999002346",
+        "title": "[MPFA - Start your MPF Journey today!] Under the MPF ... - Facebook",
+        "content": "Sun Life's Rainbow MPF scheme has been Hong Kong's top performer since MPF began in December 2000 empowering Hong Kongers to generate the",
+        "score": 0.3485343,
+        "raw_content": null,
+        "id": "3bc8da-15"
+      },
+      {
+        "url": "https://www.planto.hk/en/blog/mpf-freshman-guideline-en",
+        "title": "MPF Hong Kong: Ultimate Guide to Mandatory Provident Fund Scheme",
+        "content": "However, the truth is that managing your MPF account properly and early on can lead to significant wealth accumulation through the power of compound interest. Therefore, fresh graduates should take their MPF accounts seriously from their first job onwards. [...] \n# How to Handle MPF when Starting a New Job?\nFor new graduates, job hopping may be more frequent, and it’s important not to forget to handle the old company’s MPF account. If there are no instructions after changing jobs, the accumulated benefits of the old company’s MPF plan will be transferred to the personal account and continue to be invested. [...] After changing jobs several times, you may have multiple MPF personal accounts. Employees can choose to manage multiple MPF accounts simultaneously or consolidate their MPF accounts.",
+        "score": 0.3361131,
+        "raw_content": null,
+        "id": "ff1fdf-16"
+      },
+      {
+        "url": "https://wise.com/hk/blog/mpf-hong-kong",
+        "title": "MPF in Hong Kong: Can I withdraw my MPF early? A Guide to Contributions & Withdrawal",
+        "content": "# MPF in Hong Kong: Can I withdraw my MPF early? A Guide to Contributions & Withdrawal\nMPF stands for Mandatory Provident Fund. The MPF in Hong Kong helps citizens and residents save for their retirement through a selection of individual, employer sponsored and industry schemes. If you’re working in Hong Kong, the chances are that both you and your employer will make contributions to an MPF scheme - you can also choose to make voluntary contributions to give your nest egg a boost. [...] \n## What is MPF in Hong Kong?\nMPF is the Hong Kong Mandatory Provident Fund.\n\nThe MPF is a mandatory, privately managed fully funded contribution system which is part of Hong Kong’s retirement protection structure, and was launched in 2000.¹ The most common MPF schemes are Master Trust Schemes.² These can be opened by employers, employees, self employed people and those who want to open a personal or voluntary contribution account. Master Trust Schemes can include: [...] \n# MPF Withdrawal: How to withdraw MPF when leaving Hong Kong\n## Sending money internationally from Hong Kong? Get Wise\nImage 9HKD\n| Provider | Exchange rate(1 HKD → USD) | Transfer fee | Recipient gets Sending 10,000 HKD |\n| --- | --- | --- | --- |\n| Image 10: Wise | 0.127492 Mid-market rate() | 54.76 HKD Transparent fee() | 1,267.94 USD Send money |\n| Image 11: Hang Seng Bank | 0.127060 | 65.00 HKD | 1,262.34 USD-5.60 USD |",
+        "score": 0.2822951,
+        "raw_content": null,
+        "id": "395eb4-17"
+      },
+      {
+        "url": "https://www.mpfa.org.hk/en/mpf-system/mpf-coverage",
+        "title": "MPF Coverage - MPFA",
+        "content": "# MPF System\n## Examples Illustrating Coverage of the MPF System\n2. Short-term Employees\n| Job Characteristics | Covered by MPF? (Y/N) | Remarks |\n| --- | --- | --- |\n| Employees, part-time workers and summer job workers whose employment is terminated within 60 days but are re-employed by the same employer. The employment is considered a continuous contract (as defined in the Employment Ordinance) with employment period not less than 60 days | Y | Please seek advice from the Labour Department if you are in doubt of what constitutes a continuous contract | [...] \n3. Employees from places outside Hong Kong\n| Job Characteristics | Covered by MPF? (Y/N) | Remarks |\n| --- | --- | --- |\nexempted. Employers must enrol them in an MPF scheme within 60 days from the day on which the employees ceased to be exempted. | [...] \nY | Employers must enrol the student in an MPF scheme within 60 days of their employment |",
+        "score": 0.24598956,
+        "raw_content": null,
+        "id": "c5829f-18"
+      },
+      {
+        "url": "https://slasify.com/en/blog/getting-paid-hong-kong-foreign-employee",
+        "title": "Getting Paid in Hong Kong as a Foreign Employee: Salary, MPF, and Tax",
+        "score": 0.24095316,
+        "content": "In This Guide How Salary Payment Works for Foreign Employees in Hong Kong Bank Account Basics for New Arrivals Reading Your Payslip and MPF Pay Record MPF Basics for Foreign Employees Tax and Leaving Hong Kong What a Compliant Payroll Experience Should Look Like If You're the Employer: Paying Staff Without a Hong Kong Entity How Slasify Helps You Pay Hong Kong Employees Correctly Getting Paid in Hong Kong FAQs Getting paid in Hong Kong is simpler than in many markets. [...] No income tax comes out of your monthly pay, and most employees deal with just one compulsory retirement system, the Mandatory Provident Fund (MPF). Still, a few local rules surprise new arrivals: the order of getting an HKID and a bank account, an employee MPF deduction that seems to be \"missing\" in your first month, and a final paycheck that can be held when you leave. This guide follows the full pay journey, from first payday to departure. [...] With your consent, they may be able to pay your first salary by cheque, or hold the transfer until your account is open, while still meeting the 7-day deadline. Don't let payday pass without a plan. Confirm the arrangement in writing. Illustrative scenarioPriya accepts a role in Hong Kong and starts on the 12th of the month. Before she flies in, she books her HKID appointment online and asks HR for an employment letter confirming her role and salary.",
+        "raw_content": null,
+        "id": "e3571a-19"
+      }
+    ],
+    "response_time": 1.31,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "91f6f42d-d658-4d52-ac7d-c6c97b5614dc"
+  }
+}

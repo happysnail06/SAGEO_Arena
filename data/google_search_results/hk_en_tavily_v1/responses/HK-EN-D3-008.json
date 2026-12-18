@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-008",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "What do customers in Hong Kong say about Manulife's handling of policy renewals and premium changes?"
+  },
+  "request": {
+    "query": "What do customers in Hong Kong say about Manulife's handling of policy renewals and premium changes?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:57:03.914833+00:00",
+  "response": {
+    "query": "What do customers in Hong Kong say about Manulife's handling of policy renewals and premium changes?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://manulife.pissedconsumer.com/review.html",
+        "title": "Manulife Reviews | manulife.com @ PissedConsumer",
+        "content": "Frequent customer complaints about rude agents and terrible customer service. Reports of unexpected premium increases and refused refunds.",
+        "score": 0.37817198,
+        "raw_content": null,
+        "id": "c503c6-00"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/manage-your-account/policy-management.html",
+        "title": "Manage your account | Policy management | Manulife HK",
+        "content": "Confirmation of Eligibility for Promotion Enrolment\n\nDuring policy in force\n\nNotice of benefit enhancement of layered benefit(s)\n\nDuring policy in force\n\nRegular Top-up Premium Setup / Change Confirmation LetterLast 24 months\n\nRenewal Notice\n\nDuring policy in force\n\nSupplementary Benefit Coverage Continuation Arrangement Notice\n\nDuring policy in force\n\nWithdrawal NoticeLast 24 months\n\nPolicy endorsement\n\nDuring policy in force [...] Last 24 months\n\nRegular Auto-Switching Arrangement Confirmation LetterLast 24 months\n\nRegular Top-up Premium Setup / Change Confirmation LetterLast 24 months\n\nSkyline Anniversary Statement (CIES)Last 24 months\n\nSubscription Notice\n\nLast 24 months\n\nSwitching Notice\n\nLast 24 months\n\nWithdrawal NoticeLast 24 months [...] You may log in to our Website to submit the change premium payment mode and/or method request.  \n(This function is only applicable to eligible traditional policies issued in Hong Kong or Macau.)\n\nYou may view the Online Change Premium Payment Mode / Method User Guide or below steps.\n\nYou may log in to our Website to submit the direct debit authorization request.  \n(This function is only applicable to eligible traditional policies issued in Hong Kong.)",
+        "score": 0.35420963,
+        "raw_content": null,
+        "id": "8b628c-01"
+      },
+      {
+        "url": "https://www.hubbis.com/news/manulife-pulls-leveraged-insurance-loan-product-for-wealthy-hong-kong-clients",
+        "title": "Manulife Pulls Leveraged Insurance Loan Product for Wealthy Hong Kong Clients - Asian Wealth Management and Asian Private Banking",
+        "content": "Wealth Management CommunitiesInteract\n\nLearning\n\nPhysical Events 2027\n\nAbout\n\nContact\n\nSubscribe\n\n# Manulife Pulls Leveraged Insurance Loan Product for Wealthy Hong Kong Clients\n\nManulife Financial has withdrawn leverage support for an insurance product aimed at wealthy clients in Hong Kong, after the offering reportedly attracted scrutiny from regulators and competitors. [...] Premium financing, where clients borrow against the value of a life insurance policy, is commonly used by high-net-worth individuals. However, regulators in Hong Kong have previously warned consumers about the risks, including returns falling short of projections, unexpected interest costs and potential losses if policies are surrendered early. [...] A Manulife spokesperson said the company regularly reviews its policy services and makes adjustments as part of routine operations, while remaining committed to meeting customer needs.\n\nInsurance Authority chief executive Clement Cheung did not comment on the specific product, but said the regulator had observed some premium financing and creative financial arrangements in the industry and remained focused on protecting policyholders’ interests.\n\n\\\n\n   Recommended news\n\nAll news",
+        "score": 0.31541958,
+        "raw_content": null,
+        "id": "7e99b5-02"
+      },
+      {
+        "url": "https://insuranceasia.com/insurance/news/hong-kong-insurers-see-premium-boom-without-new-policy-growth",
+        "title": "Hong Kong insurers see premium boom without new policy growth | Insurance Asia",
+        "content": "# Hong Kong insurers see premium boom without new policy growth\nAIA’s premiums from agents rose 42%, whilst Manulife recorded a 228% increase and FWD reported growth of 73%. Prudential’s premiums grew by a slower 5%, although the group has identified accelerating growth in the channel as a key focus.\n\nBancassurance, through which banks sell insurance products to customers, recorded 102% year-on-year growth in the second quarter, despite significant quarterly fluctuations. [...] HSBC led the channel with a 179% increase in premiums. Manulife’s bancassurance premiums rose 236%, whilst FWD recorded growth of 78% and Hang Seng Bank reported an 8% increase.\n\nJefferies said bancassurance growth appeared to be linked to customers’ expectations of interest rate movements, with insurance sales moving in the opposite direction to bank deposit flows. [...] Broker-distributed premiums also increased, rising 119% year on year in the second quarter. Brokers have become the largest distribution channel for both Manulife and FWD, with premiums rising 329% and 81%, respectively.\n\nDespite the strong premium growth, the number of policies showed little improvement and fell 6% year on year in the second quarter across the market.",
+        "score": 0.3068385,
+        "raw_content": null,
+        "id": "a58104-03"
+      },
+      {
+        "url": "https://insureye.com/Reviews/Life-Insurance-Reviews/39-Manulife?category=3985&user_type=1&0c252a1e_page=1%2C0c252a1e_page%3D4",
+        "title": "Manulife Life Insurance Reviews - InsurEye",
+        "content": "Everyone be aware that when your policy expires they will automatically renew it at a much much higher rate. My agent phoned me to ask if I wanted to renew",
+        "score": 0.30445513,
+        "raw_content": null,
+        "id": "76abf7-04"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/www.manulife.ca",
+        "title": "Manulife Reviews | Read Customer Service Reviews of www.manulife.ca",
+        "content": "# I got their travel insurance for my…\nI got their travel insurance for my child visiting Canada. I put her date of birth wrong and a same day I requested a fix. They played with me for more than a week and after calling 3 times they first said they can do full refund so I can get a new policy, then changed their mind and said they change the year upon receiving her passport copy, and finally they said they can do partial refund provided that we purchase a new policy. [...] They played with me for more than a week and after calling 3 times they first said they can do full refund so I can get a new policy, then changed their mind and said they change the year upon receiving her passport copy, and finally they said they can do partial refund provided that we purchase a new policy. So twisted and unhelpful and no understanding of how to treat a traveler. I don't recommend them at all. [...] \n# What a SHIT company, “date of experience “ it’s been almost 2 months of BS\nThursday afternoon I get an email from her saying THEY SHOULD HAVE AN UPDATE, UPDATE!, by Nov 2/26. 😡  \nI STILL HAVE NO BENEFITS. If someone knows how I can call Manulife and get an ENGLISH as a FIRST language speaking person, PLEASE let me know.  \nDo not go with this company, I would give 0 stars but it won’t let me.  \nBTW I had no choice, Walmart uses Manulife😡",
+        "score": 0.26038948,
+        "raw_content": null,
+        "id": "ab32a3-05"
+      },
+      {
+        "url": "https://finance.yahoo.com/economy/policy/articles/manulife-pulls-leverage-80-million-124404312.html",
+        "title": "Manulife Pulls Leverage From $80 Million Policy After Regulatory Scrutiny",
+        "content": "# Manulife Pulls Leverage From $80 Million Policy After Regulatory Scrutiny\nPremium financing is common among high-net-worth clients, but this structure appeared more aggressive because of its leverage and unusually low financing costs. Manulife said it regularly reviews policy services and makes adjustments as part of routine operations, while adding that it remains committed to customer needs. [...] Hong Kong Insurance Authority CEO Clement Cheung said the regulator does not comment on individual cases, but noted that the watchdog has seen creative financial arrangements in the industry and remains focused on policyholder protection. The regulator has also warned that projected returns can fall short, while early surrender or unexpected interest costs could create heavy losses.\n\nThe move comes as Hong Kong and mainland Chinese authorities tighten oversight of cross-border wealth channels. [...] In 2024, mainland visitors generated HK$62.8 billion, or $8.1 billion, in new premiums, making up nearly 29% of Hong Kong's insurance market. The regulator later stopped publishing sales statistics for mainland Chinese visitors while reviewing how non-local policyholder data is collected. Still, demand for large policies could remain strong.",
+        "score": 0.2516477,
+        "raw_content": null,
+        "id": "66d23f-06"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/digital-services.html",
+        "title": "Digital services | Manulife HK",
+        "score": 0.23757592,
+        "content": "###### Manage Policy Change Requests\n\nReview and submit below change application filled out by insurance advisor under your instruction  {0}\n\n(The review and submission steps)\n\n(The review and submission steps)\n\n##### Claims\n\n###### Claim enquiry\n\nClaims Submission [...] \n\n##### Health\n\n###### eCard(s)\n\n###### Search Healthcare Network\n\n###### HealthCompanion\n\nAfter advisor fill out details following your instructions, you’ll receive notification via SMS and/or email. Please login & select \"Manage Policy Change Requests” on homepage, follow the steps & submit. For more info, please contact your advisor.\n\nRemarks [...] 3\\. Only applicable to selected products and policies issued in Hong Kong, and not applicable in Macau. Advisor and the customer must meet in person in Hong Kong during the entire process.\n\n4\\. Only applicable to selected products.",
+        "raw_content": null,
+        "id": "599b0a-07"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-bright-care-pro-market-first-late-stage-cancer-treatment-benefit.html",
+        "title": "Launch of Manulife Bright Care PRO plan offers cancer treatment benefit",
+        "score": 0.23196201,
+        "content": "Get incentivized to MOVE for better health\n\nGood planning and leading a healthy life are among the best preventions for critical illnesses. Customers aged 18 or above insured by Manulife Bright Care PRO can join the award-winning ManulifeMOVE program. New MOVE members who achieve the required daily step average outlined below will be eligible for a premium discount of up to 10%4 on Manulife Bright Care PRO upon policy renewal.\n\nMOVE reward level\n\nRequired daily step average\n\nPremium discount [...] \n\n(applicable to the premium due and payable in the following policy year)\n\nLevel 1\n\n5,000\n\n5%\n\nLevel 2\n\n7,000\n\n7%\n\nLevel 3\n\n10,000\n\n10%\n\nTerms and conditions apply. For more details and risks about Manulife Bright Care PRO, please refer to the product brochure. [...] This benefit is payable if the policyowner passes away on or before reaching the Age of 75.\n\n4 The relevant premium discount is subject to terms and conditions. Manulife reserves the right to change, terminate or cancel the premium discount without prior notice. Please refer to the website www.manulife.com.hk/MOVE for the terms and conditions, and the latest updates.\n\nAbout Manulife Hong Kong",
+        "raw_content": null,
+        "id": "33e1ae-08"
+      },
+      {
+        "url": "https://www.policyadvisor.com/insurance-companies/manulife-life-insurance-review",
+        "title": "Manulife Life Insurance 2026 Review | PolicyAdvisor",
+        "content": "# Types of Manulife Family Term Life Insurance plans\n## Manulife Family Term\nPolicyholders can choose between Term 10, Term 20, Term 65, or Term Life premium options, depending on how long they need coverage. The policy also includes valuable built-in benefits such as a terminal illness cash advance and up to $1,000 for bereavement counselling. In addition, it offers guaranteed renewability and the option to convert to eligible permanent policies without providing new medical evidence within a set conversion deadline. [...] \n# What riders are available with Manulife Family Term Life Insurance?\n## Can you increase or decrease your Manulife term life insurance coverage?\nIncreasing your coverage: If your insurance needs grow, you can apply to increase your coverage. If approved, the additional coverage is issued as a separate insurance coverage with its own effective date and premium. [...] \n# Frequently Asked Questions\n## Can I increase my coverage after purchasing the policy?\nYes, you may apply to increase your coverage if your insurance needs change. Coverage increases are subject to Manulife’s underwriting requirements and administrative rules. If approved, the additional amount is issued as a new policy with its own coverage date and premium.",
+        "score": 0.2052962,
+        "raw_content": null,
+        "id": "eb5b54-09"
+      },
+      {
+        "url": "https://cv1.convoy.com.hk/doc-rest/public/download?hash=AIWKSYOUUVAUBTLHFBXNHZVYUZWUOEYVH4O4NVE4R2ZXKVGZXTTXUOEOHBXSZOMAKN42MSJIWL6MMD64KJ2C4CMJ3MTBDDDR4NB2VTOX6ECCTR2LDACEDIF5E33UFNDJKG67EZ4TPI4FSSEYACWBJKK5ZBWTI3L4VWWQWTZAZ5NPS4FI7DF77KYEUY5RX37XEBNNUMF3Z25NRPH6FE7REJCW3MPF776KWDMOS3IRWKB3ACQHVSKKGH3K4HINQU2UDWUJSMSBIHSMR476C7XQVEIGWLE6DBBDBDQZQD3M7IHRSV4PCEZC3JKMFICZVBJQHERGR3KVWNUPCJ5THUDYTSDUVOVJZVFV4RDYOYJR3JGMFNMSXKLH7RDZ76FEMFJ3NQ5EEWDMUP4EFUSF7CVAUC65HY%3D%3D%3D%3D%3D%3D",
+        "title": "Medical Plan Premium Adjustment - Frequently Asked Questions",
+        "content": "Manulife will review the costs of healthcare treatment/services and the actual claims experience annually. The premium is level and does not change with",
+        "score": 0.17695588,
+        "raw_content": null,
+        "id": "363cfc-10"
+      },
+      {
+        "url": "https://www.prnewswire.com/apac/news-releases/manulife-hong-kong-launches-genesis-centurion-insurance-plan-and-prestige-achiever-insurance-plan-302652375.html",
+        "title": "Manulife Hong Kong Launches Genesis Centurion Insurance Plan and Prestige Achiever Insurance Plan",
+        "content": "# Manulife Hong Kong Launches Genesis Centurion Insurance Plan and Prestige Achiever Insurance Plan\n## Share this article\n* Long-term wealth accumulation: Projected surrender value growth reaching 4 times the total premiums paid by the 25th policy year, 6 times by the 31st year, and 8 times by the 35th year.\n* Global financial agility: Customers can choose from seven policy currencies and benefit from a currency switch option annually, starting from the 3rd policy anniversary, enabling them to capture international opportunities. [...] \n* [New] FlexiPay Withdrawal: Starting from the 3rd policy anniversary, or upon completion of the premium payment period of the basic plan, customers can set up standing instructions for regular withdrawals, choosing the amount, frequency, and payment period to suit their needs. They can also direct funds to a designated recipient—such as a family member or a recognized [...] \nEnhanced Withdrawal and Legacy Planning Services for Genesis Centurion Insurance Plan and Prestige Achiever Insurance Plan\n* [New] InheritPlus: Starting from the 3rd policy anniversary, customers can pre-set instructions to transfer wealth to the next generation. In the event of the life insured's passing, a designated portion of the policy can be split into new policies for contingent life insureds. Each contingent life insured may choose to become the new life insured of a split policy, while ",
+        "score": 0.16357902,
+        "raw_content": null,
+        "id": "23c112-11"
+      },
+      {
+        "url": "https://hk.indeed.com/cmp/Manulife/reviews",
+        "title": "Working at Manulife: 69 Reviews | Indeed.com",
+        "content": "# Manulife Employee Reviews\n## 69 reviews\n#### Unit Manager\n  \n  Hong KongColleagues are nice but the management are awful. Under staffed, as an agency, if you need to call hotline and ask question, you have to wait at least an hour to ask which is ridiculous. Please hire more back office staff to support if you want to increase sales rate. ...Show more\n- November 30, 2023Unique experience [...] \n\n#### Head of Customer\n  \n  Hong kongIt was a unique experince. Ok in terms of people, money and work. But they have lost thier way. I would only recomend to poeple if they were desperate for work.\n- October 23, 2023Good environment and benefit but salary increased a little [...] \n#### Financial Advisor\n  \n  hong kongwhether it is fun or not actually depends on team, however the working policy are bad, for example they require you pay your own group insurance. the guidance and help from agency office sucks, many of the department dont know their operation of each of them.\n- March 13, 2023A 5-star company",
+        "score": 0.13443464,
+        "raw_content": null,
+        "id": "2bf5c9-12"
+      },
+      {
+        "url": "https://www.scmp.com/presented/business/topics/trusted-name-125-years/article/3180187/how-3-insurance-professionals-have",
+        "title": "How 3 insurance professionals have helped Hong Kong tackle challenges such as Covid-19 pandemic | South China Morning Post",
+        "score": 0.1266771,
+        "content": "# How 3 insurance professionals have helped Hong Kong tackle challenges such as Covid-19 pandemic [...] \nFrom left: Manulife Hong Kong’s wealth management manager Winvy Lung, actuary and chief product officer Danny Lee and advanced analytics specialist Alex Fung.\n\n\\[Sponsored article]\n\nWhen Hong Kong’s first cases of the coronavirus disease, Covid-19, were confirmed on January 23, 2020, messages began to buzz non-stop on the phone of actuary Danny Lee, who was leading the insurer Manulife Hong Kong’s pricing team. [...] The public’s appreciation of Manulife Hong Kong is reflected in positive responses to surveys by global public opinion and data company YouGov. They show that the company was the city’s top “Customer Satisfaction Insurance Brand” and No 1 in “Brand Advocacy for \\[the] Hong Kong Insurance Sector” for four years in a row from 2018 to 2021.",
+        "raw_content": null,
+        "id": "22cba8-13"
+      },
+      {
+        "url": "https://www.manulife.com/ca/en/about-us/news/manulife-hong-kong-reports-year-over-year-core-earnings-growth-20th-consecutive-quarter",
+        "title": "Manulife Hong Kong reports year-over-year core earnings growth for the 20th consecutive quarter | Manulife",
+        "content": "# Manulife Hong Kong reports year-over-year core earnings growth for the 20th consecutive quarter\n- New business value (NBV) margin reached a record high with product mix shifting further towards health and protection in the second quarter\n- Agent numbers recorded the highest growth rate among Hong Kong's large-scale life insurance companies with agency forces \\\n- Growth in quarterly core earnings demonstrated continued resilience despite impact of the prolonged pandemic on annualized premium equivalent (APE) sales [...] \nIn regard to product offerings, Manulife Hong Kong has extended its basic individual life insurance coverage\\ to customers diagnosed with human immunodeficiency virus (HIV). The Company also announced an expanded definition of family, enabling customers to name policy beneficiaries from an expanded list of family members and same-sex married partners to purchase life insurance policies for their loved ones where insurable interest exists. [...] To help customers prepare for retirement, children’s education or other financial goals, in Hong Kong or overseas, Manulife Hong Kong launched the ManuGlobal Saver in May 2022. Available in seven currencies, the plan has a currency switch option which allows customers to change the policy currency to meet their evolving needs at different life stages, or when the dynamic global market presents new opportunities.",
+        "score": 0.12095703,
+        "raw_content": null,
+        "id": "887684-14"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/health/manuguard-medical-benefit-mktpp98e.pdf",
+        "title": "ManuGuard Medical Benefit",
+        "score": 0.10230471,
+        "content": "# ManuGuard Medical Benefit\n## Medical Benefit\n#### Relax—it’s lifetime\n\nlifetime of the life insured upon payment of premium, regardless of\n\n#### renewal (see note 5)\n\nthe life insured’s health conditions at the time of renewal.\n\nManuGuard Medical Benefit\n\n#### For when the life insured needs more\n\n#### Access to hospitals across Chinese\n\n#### Mainland\n\nNeeds for medical care vary from one life stage to another. You can add optional benefits on top of your ManuGuard to supplement the core coverage: [...] ManuGuard Medical Benefit\n\n#### Plan at a glance\n\nProduct objective An indemnity hospital insurance & nature product for non-Hong Kong and non-Macau customers with medical insurance needs\n\n##### Product type Supplementary benefit\n\nBenefit term The coverage period is 1 year and is renewable automatically every year throughout the lifetime of the life insured upon payment of premium (see note 5) [...] Premium Premiums are payable for payment period each policy year during the life insured’s lifetime. Premiums are not guaranteed (see note 5)\n\nIssue age 15 days – age 75\n\nPolicy currency Follow the corresponding basic plan\n\nPremium Follow the corresponding basic payment mode plan\n\nPremium schedule Please contact our insurance advisor for a copy of prevailing premium schedule.\n\nManuGuard Medical Benefit",
+        "raw_content": null,
+        "id": "4c1da1-15"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/56453374",
+        "title": "How is Hong Kong Manulife Insurance?-zhihu - 知乎",
+        "content": "The lifetime product competitiveness is generally not strong, but the cash value of the insured is quite high at age 75, and the dividend situation is good.",
+        "score": 0.075858176,
+        "raw_content": null,
+        "id": "597324-16"
+      },
+      {
+        "url": "https://finance.yahoo.com/news/manulife-donates-hk-20-million-095800713.html",
+        "title": "Manulife Donates HK$20 Million to Support Communities Affected by Tai Po Fire",
+        "score": 0.074365705,
+        "content": "# Manulife Donates HK$20 Million to Support Communities Affected by Tai Po Fire\nAdditionally, Manulife colleagues and financial advisors have initiated a fundraising campaign to support affected communities.\n\nThrough these collective efforts, Manulife is committed to standing alongside the Hong Kong community and offering support to those who need it most during these difficult times.\n\nCustomer Support Initiatives  \nManulife is proactively reaching out to all its customers residing in Wang Fuk Court and providing the following support measures: [...] \n- Expedited claims and waived documentation: A dedicated team is ready to fast-track claims, and certain documentation requirements involving affected customers have been waived to simplify and accelerate the process.\n- Coverage continuity: For affected customers with overdue premiums, policies will remain active to ensure uninterrupted insurance coverage during this difficult time. [...] \nAbout Manulife Hong Kong   \nManulife Hong Kong has been a trusted name for more than 125 years. Since our operations started in Asia in 1897, we have grown to become one of the top-tier providers of financial services, offering a diverse range of protection and wealth products and services to over 2.6 million customers in Hong Kong and Macau. We are committed to helping make decisions easier and lives better for our customers.",
+        "raw_content": null,
+        "id": "88ee0a-17"
+      },
+      {
+        "url": "https://news.ambest.com/newscontent.aspx?refnum=257766&altsrc=23",
+        "title": "Manulife Spared From Hong Kong Insurance Probe, Company Says",
+        "content": "An investigation by Hong Kong insurance regulators into unlicensed sales to customers in mainland China could prove beneficial to Manulife",
+        "score": 0.06979492,
+        "raw_content": null,
+        "id": "e0cdda-18"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/save/manuleisure-deferred-annuity.pdf",
+        "title": "ManuLeisure Deferred Annuity",
+        "score": 0.06730107,
+        "content": "# ManuLeisure Deferred Annuity\nManuLeisure Deferred Annuity\n\n#### No medical examination\n\nApplying couldn’t be easier. There’s no need for a medical examination or health questions.\n\n#### Save on tax while you save for retirement\n\nThe premiums you pay for the basic plan might be eligible for tax deduction, up to HK$60,000 per year in Hong Kong (see note 1).\n\nGet an estimate of your tax savings with our Tax Savings Calculator!\n\nOther features [...] \n\n#### Flexible financial planning\n\nYou may take a premium holiday (see note 8) for up to two years at any time after the second policy anniversary, during which all premium payments and guaranteed cash value will be frozen. [...] \nAnnual Non-annual\n|Annuity|Guaranteed IRR||Total projected IRR||Guaranteed IRR||Total projected IRR|\n|---|---|---|---|---|---|---|---|\n| is taken out throughout the policy term. |  | Surrender value to total basic plan premium paid ratio at the end of the first policy year (see note 13) Annual | The guaranteed and total projected Internal Rates of Return (‘IRRs’) at policy maturity may vary depending on the issue age, smoking status, premium payment period, premium payment mode and Annuity",
+        "raw_content": null,
+        "id": "50de63-19"
+      }
+    ],
+    "response_time": 1.33,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "74140314-8dcc-4cfd-a509-af5852ce24ee"
+  }
+}

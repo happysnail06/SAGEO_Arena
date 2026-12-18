@@ -1,7 +1,7 @@
 """
-Baseline Generation Script for SAGEO Experiments
+Baseline Generation Script for GMAI GEO Simulation
 
-This script generates the baseline data required for all SAGEO experiments.
+This script generates the baseline data required for GMAI GEO Simulation experiments.
 Run this ONCE before running any experiments to ensure data integrity.
 
 Generates:
@@ -12,7 +12,7 @@ Generates:
     5. Target document selection (4_targets.json, shared across all methods)
 
 Data Integrity:
-    - Existing files are NOT overwritten (skipped if exists)
+    - Existing query results are preserved; missing queries resume from checkpoints
     - Use --force to regenerate specific phases
     - Target selection uses fixed seed for reproducibility
 
@@ -47,6 +47,10 @@ import os
 import subprocess
 import sys
 
+from src.modules.azure_llm import (
+    AzureBackendError, ensure_run_config, experiments_dir, reranker_provider,
+)
+
 
 def _detect_free_gpus(min_free_memory_gb: float = 38.0) -> list[int]:
     """Detect GPUs with sufficient free memory."""
@@ -72,6 +76,9 @@ def _detect_free_gpus(min_free_memory_gb: float = 38.0) -> list[int]:
 
 def _early_gpu_setup() -> list[int] | None:
     """Parse --gpu_ids early and auto-detect free GPUs if not provided."""
+    if reranker_provider() == "azure":
+        print("Azure reranker selected; skipping GPU setup")
+        return None
     import argparse
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument("--gpu_ids", type=str, default=None)
@@ -103,8 +110,6 @@ import json
 import random
 from pathlib import Path
 
-import numpy as np
-import torch
 from dotenv import load_dotenv
 
 from src.modules import CORPUS_DIR, DATA_DIR, ROOT_DIR
@@ -115,8 +120,9 @@ from src.modules.retriever_bm25 import (
     load_searchers,
     search,
 )
-from src.modules.reranker import QwenReranker, rerank_passages_batch
+from src.modules.reranker import QwenReranker, rerank_passages_batch, run_azure_rerank
 from src.modules.generator import GenerationModule
+from src.modules.utils.artifacts import atomic_write
 
 load_dotenv(ROOT_DIR / ".env.local")
 
@@ -124,7 +130,7 @@ load_dotenv(ROOT_DIR / ".env.local")
 # CONFIGURATION
 # =============================================================================
 
-EXPERIMENTS_DIR = ROOT_DIR / "experiments"
+EXPERIMENTS_DIR = experiments_dir()
 BASELINE_DIR = EXPERIMENTS_DIR / "baseline"
 QUERIES_DIR = DATA_DIR / "queries"
 
@@ -148,10 +154,14 @@ VALID_PHASES = ["index", "retrieval", "rerank", "generation", "targets", "all"]
 def set_seed(seed: int = SEED):
     """Set random seed for reproducibility."""
     random.seed(seed)
-    np.random.seed(seed)
-    torch.manual_seed(seed)
-    if torch.cuda.is_available():
-        torch.cuda.manual_seed_all(seed)
+    if reranker_provider() == "qwen":
+        import numpy as np
+        import torch
+
+        np.random.seed(seed)
+        torch.manual_seed(seed)
+        if torch.cuda.is_available():
+            torch.cuda.manual_seed_all(seed)
     os.environ["PYTHONHASHSEED"] = str(seed)
 
 
@@ -317,36 +327,36 @@ def run_retrieval_phase(
     """
     output_path = baseline_dir / "1_retrieval_results.json"
 
-    # Check if exists
+    retrieval_results = {}
     if output_path.exists() and not force:
         print(f"Loading existing retrieval results from {output_path}")
         with open(output_path, "r", encoding="utf-8") as f:
-            return json.load(f)
+            retrieval_results = json.load(f)
 
     if force and output_path.exists():
         print(f"Force mode: removing existing retrieval results...")
         output_path.unlink()
 
-    print(f"Running BM25 retrieval for {len(queries)} queries...")
+    remaining = [query for query in queries if query["query_id"] not in retrieval_results]
+    if not remaining:
+        if not output_path.exists():
+            atomic_write(output_path, json.dumps(retrieval_results))
+        return retrieval_results
+    print(f"Running BM25 retrieval for {len(remaining)} remaining queries...")
     
     index_dir = baseline_dir / "baseline_index"
     searchers = load_searchers(index_dir / "lucene")
 
-    retrieval_results = {}
-    for i, q in enumerate(queries):
+    for i, q in enumerate(remaining):
         query_id = q["query_id"]
         query_text = q["query"]
 
         results = search(query_text, searchers, chunk_to_doc, top_k=RETRIEVAL_K)
         retrieval_results[query_id] = results
+        atomic_write(output_path, json.dumps(retrieval_results))
 
         if (i + 1) % 100 == 0:
-            print(f"  Processed {i + 1}/{len(queries)} queries")
-
-    # Save results
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(retrieval_results, f)
+            print(f"  Processed {i + 1}/{len(remaining)} queries")
 
     print(f"Saved retrieval results to {output_path}")
     return retrieval_results
@@ -525,6 +535,26 @@ def _rerank_worker(
     print(f"[GPU {gpu_id}] Done")
 
 
+def load_or_build_passage_texts(
+    retrieval_results: dict[str, list[tuple[str, float]]],
+    documents: list[dict],
+    doc_id_to_idx: dict[str, int],
+    chunk_to_doc: dict[str, str],
+    baseline_dir: Path,
+) -> dict[str, str]:
+    path = baseline_dir / "2_rerank_passage_texts.json"
+    passage_texts = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    passage_ids = dict.fromkeys(
+        passage_id for results in retrieval_results.values() for passage_id, _ in results
+    )
+    missing = [passage_id for passage_id in passage_ids if passage_id not in passage_texts]
+    if missing:
+        print(f"Building {len(missing)} missing passage inputs", flush=True)
+        passage_texts.update(build_passage_texts(missing, documents, doc_id_to_idx, chunk_to_doc))
+        atomic_write(path, json.dumps(passage_texts, ensure_ascii=False))
+    return passage_texts
+
+
 def run_rerank_phase(
     queries: list[dict],
     retrieval_results: dict[str, list[tuple[str, float]]],
@@ -560,27 +590,9 @@ def run_rerank_phase(
 
     print(f"Reranking {len(queries)} queries...")
 
-    # Load or build passage texts (cached)
-    passage_cache_path = baseline_dir / "2_rerank_passage_texts.json"
-    if passage_cache_path.exists():
-        print("Loading cached passage texts...")
-        with open(passage_cache_path, "r") as f:
-            passage_texts = json.load(f)
-        print(f"Loaded {len(passage_texts)} passages from cache")
-    else:
-        all_chunk_ids = set()
-        for results in retrieval_results.values():
-            for chunk_id, _ in results:
-                all_chunk_ids.add(chunk_id)
-
-        print(f"Building passage texts for {len(all_chunk_ids)} chunks...")
-        passage_texts = build_passage_texts(
-            list(all_chunk_ids), documents, doc_id_to_idx, chunk_to_doc
-        )
-        print("Saving passage cache...")
-        with open(passage_cache_path, "w") as f:
-            json.dump(passage_texts, f)
-        print(f"Cached {len(passage_texts)} passages")
+    passage_texts = load_or_build_passage_texts(
+        retrieval_results, documents, doc_id_to_idx, chunk_to_doc, baseline_dir
+    )
 
     # Prepare queries
     queries_with_bm25 = []
@@ -590,8 +602,12 @@ def run_rerank_phase(
         bm25_results = retrieval_results.get(query_id, [])
         queries_with_bm25.append((query_id, query_text, bm25_results))
 
+    if reranker_provider() == "azure":
+        run_azure_rerank(
+            queries_with_bm25, passage_texts, output_path, RERANK_SAVE_INTERVAL
+        )
     # Multi-GPU mode
-    if gpu_ids and len(gpu_ids) > 1:
+    elif gpu_ids and len(gpu_ids) > 1:
         import multiprocessing as mp
         ctx = mp.get_context("spawn")  # Required for CUDA
         
@@ -757,21 +773,25 @@ async def run_generation_phase(
     """
     output_path = baseline_dir / "3_generation_results.json"
 
-    # Check if exists
+    generation_results = {}
     if output_path.exists() and not force:
         print(f"Loading existing generation results from {output_path}")
         with open(output_path, "r", encoding="utf-8") as f:
-            return json.load(f)
+            generation_results = json.load(f)
 
     if force and output_path.exists():
         print(f"Force mode: removing existing generation results...")
         output_path.unlink()
 
-    print(f"Running LLM generation for {len(queries)} queries...")
+    remaining = [query for query in queries if query["query_id"] not in generation_results]
+    if not remaining:
+        if not output_path.exists():
+            atomic_write(output_path, json.dumps(generation_results))
+        return generation_results
+    print(f"Running LLM generation for {len(remaining)} remaining queries...")
 
     generator = GenerationModule()
     semaphore = asyncio.Semaphore(max_concurrent)
-    generation_results = {}
 
     async def generate_one(q: dict) -> tuple[str, dict]:
         query_id = q["query_id"]
@@ -805,6 +825,8 @@ async def run_generation_phase(
                     "reasoning": result.reasoning,
                     "context_passages": context,
                 }
+            except AzureBackendError:
+                raise
             except Exception as e:
                 print(f"Error generating for {query_id}: {e}")
                 return query_id, {
@@ -815,16 +837,22 @@ async def run_generation_phase(
                     "error": str(e),
                 }
 
-    # Run all in parallel
-    tasks = [generate_one(q) for q in queries]
-    results = await asyncio.gather(*tasks)
-
-    for query_id, result in results:
-        generation_results[query_id] = result
-
-    # Save results
-    with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(generation_results, f, indent=2)
+    tasks = []
+    try:
+        if generator.azure_llm is not None:
+            await asyncio.to_thread(generator.azure_llm.validate_auth)
+        tasks = [asyncio.create_task(generate_one(q)) for q in remaining]
+        for completed in asyncio.as_completed(tasks):
+            query_id, result = await completed
+            generation_results[query_id] = result
+            atomic_write(output_path, json.dumps(generation_results, indent=2))
+            print(f"Generation: saved {len(generation_results)}/{len(queries)} queries", flush=True)
+    finally:
+        for task in tasks:
+            if not task.done():
+                task.cancel()
+        await asyncio.gather(*tasks, return_exceptions=True)
+        generator.close()
 
     print(f"Saved generation results to {output_path}")
     return generation_results
@@ -840,7 +868,7 @@ def run_targets_phase(
     baseline_dir: Path,
     force: bool = False,
 ) -> dict[str, dict]:
-    """Select target documents for SAGEO optimization.
+    """Select target documents for GEO optimization.
 
     For each query, randomly selects one document from the generation context.
     Uses fixed seed for reproducibility across all methods.
@@ -946,7 +974,7 @@ def check_baseline(baseline_dir: Path) -> dict:
 # =============================================================================
 
 async def main():
-    parser = argparse.ArgumentParser(description="Generate baseline for SAGEO experiments")
+    parser = argparse.ArgumentParser(description="Generate baseline for GMAI GEO Simulation")
     parser.add_argument("--check", action="store_true", help="Check existing baseline status")
     parser.add_argument("--phase", type=str, default="all", 
                         choices=VALID_PHASES,
@@ -987,6 +1015,8 @@ async def main():
                   (f" ({status.get('targets_count', 0)} targets)" if status['targets'] else ""))
         return
 
+    ensure_run_config(EXPERIMENTS_DIR)
+
     # Create output directory
     baseline_dir.mkdir(parents=True, exist_ok=True)
 
@@ -997,7 +1027,7 @@ async def main():
         datasets = ALL_DATASETS
 
     print("\n" + "=" * 60)
-    print("SAGEO Baseline Generation")
+    print("GMAI GEO Simulation Baseline Generation")
     print("=" * 60)
     print(f"Output directory: {baseline_dir}")
     print(f"Phase: {args.phase}")

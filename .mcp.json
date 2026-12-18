@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest", "--isolated"],
+      "env": {
+        "NODE_USE_SYSTEM_CA": "1"
+      },
+      "tools": ["*"]
+    }
+  }
+}

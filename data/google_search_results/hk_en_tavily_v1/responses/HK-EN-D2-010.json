@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-010",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "How do AXA and Manulife compare on insurance claims handling and customer support in Hong Kong?"
+  },
+  "request": {
+    "query": "How do AXA and Manulife compare on insurance claims handling and customer support in Hong Kong?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:44.186248+00:00",
+  "response": {
+    "query": "How do AXA and Manulife compare on insurance claims handling and customer support in Hong Kong?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://covid.fabriciano.mg.gov.br/official-origin/best-insurance-companies-in-hong-kong-top-choices-1767647401",
+        "title": "Best Insurance Companies In Hong Kong: Top Choices",
+        "score": 0.54253,
+        "content": "# Top Insurance Companies in Hong Kong: Finding the Best Choices\n## Factors to Consider When Selecting an Insurance Company\n### Customer Service and Claims Handling\nHow an insurance company treats its customers can make or break the experience. Look for companies known for their responsive and helpful customer service teams. Check online reviews and ratings to get a sense of other customers’ experiences. Efficient claims handling is equally important. A company that processes claims quickly and fairly can save you a lot of headaches during a stressful time. [...] Inquire about the claims process upfront and ask for examples of how they’ve handled claims in the past. [...] \n## Top Insurance Companies in Hong Kong\n### 3. Manulife Hong Kong\nManulife also provides health, life, and travel insurance options. Their customer service is known for being responsive and helpful, and they have a good track record for claims handling. If you’re looking for a company with a strong focus on long-term financial planning, Manulife is a solid option.",
+        "raw_content": null,
+        "id": "a41cd6-00"
+      },
+      {
+        "url": "https://www.50besthealthinsurance.com/hong-kong/manulife-hong-kong",
+        "title": "Manulife Hong Kong Review 2026 — 125+ Years of Health Coverage | 50 Best Health Insurance",
+        "score": 0.39082456,
+        "content": "# Manulife (International) Limited\n## Claims Process & Customer Support\nManulife (International) Limited processes the majority of standard claims within 10 to 30 business days, though complex cases involving pre-authorisation or out-of-network providers may take longer. [...] Customer support quality at Manulife (International) Limited is rated strong based on aggregated satisfaction data. If a claim is denied, policyholders have the right to request a detailed written explanation and file a formal appeal. Most jurisdictions require insurers to respond to appeals within 30 to 60 days. Keeping copies of all correspondence, claim numbers, and submission dates is strongly advised. [...] \n## How Manulife (International) Limited Compares to Alternatives in Hong Kong\nOn customer satisfaction, Manulife (International) Limited scores 4.0/5 against a national average of 4.1/5. Satisfaction ratings are derived from aggregated consumer reviews and independent survey data, capturing policyholders' experiences with claims processing, customer service responsiveness, and overall value for money. Below-average satisfaction may indicate room for improvement in service delivery or claims handling.",
+        "raw_content": null,
+        "id": "c84608-01"
+      },
+      {
+        "url": "https://rightlyhk.com/en/rights-guides/insurance/online-insurance-claim",
+        "title": "How to Make an Insurance Claim Online in Hong Kong | Insurer & Bank Apps Guide",
+        "score": 0.38983688,
+        "content": "# Can I make an insurance claim online and track its progress?\n## Online claim apps of major insurers (AIA, Prudential, Manulife, Blue Cross and more)\nSource: insurers’ official websites and press releases. Last checked: 2026-10-03\n| Insurer | Online platform / app | What you can do | Official info |\n| --- | --- | --- | --- |\n| Manulife | ClaimSimple.hk (no app needed) | Selected outpatient and hospital medical claims; SMS confirmation after submitting, with progress on Manulife’s customer website | About ClaimSimple | [...] \n| AXA | Emma by AXA app / website | Life, medical and general insurance claims and policy management | Emma by AXA |\n| FWD | FWD eServices HK app | Some personal accident claims can be approved instantly; payout by FPS, 7-Eleven or bank transfer | Instant claims | [...] \n## Online insurance claim FAQs\nAIA (AIA+), Prudential (myPrudential), Manulife (ClaimSimple.hk), Blue Cross (BlueCross+ HK), Sun Life (My Sun Life HK), Bupa (Bupa HK), AXA (Emma by AXA) and FWD (FWD eServices HK) all have online claim platforms or apps. The claim types each one handles differ – check the official information.\n\nWhere do I claim for insurance bought through a bank?",
+        "raw_content": null,
+        "id": "a82b08-02"
+      },
+      {
+        "url": "https://www.happyhongkonger.com/best-global-insurance-companies-hong-kong",
+        "title": "The 5 HK Global Insurance Giants with Smart Policies [2026 ]",
+        "score": 0.38902417,
+        "content": "# The 5 Best Global Insurance Companies in Hong Kong Redefining Protection\n## 3. AXA安盛銅鑼灣客戶服務中心\n|  |  |\n| --- | --- |\n| Claims Handling | 4/5 |\n| Coverage | 5/5 |\n| Value | 4.8/5 |\n| Local Support | 4.9/5 | [...] \nOne policyholder shared that AXA’s “Health Concierge” service guided them through a critical illness diagnosis, helping coordinate specialists and arrange hospital stays, which made a tough time a little easier to manage.\n\nWe found their Emma by AXA app genuinely useful. We like that people can check their policy, submit claims, and access support without waiting on hold. [...] Their wellness programmes and add-ons, like therapy connected to BetterMe, also offer greater flexibility to tailor an insurance plan to anyone’s needs.\n\nThe downside? AXA’s plans can be more expensive than others. One expat told us the initial quote was competitive, but after adding d",
+        "raw_content": null,
+        "id": "60eeb2-03"
+      },
+      {
+        "url": "https://www.happyhongkonger.com?p=7433",
+        "title": "The 5 Hong Kong Insurance Companies That Cover It All [2026 ]",
+        "score": 0.38601097,
+        "content": "# The 5 Best Insurance Companies in Hong Kong You Can Count On for Everything\n## 3. MSIG Insurance (Hong Kong) Limited\nPlus, the online reporting system is easy to use and explore. Through this, clients can easily submit and track claims conveniently.\n\nPros\n* Excellent claims handling\n* Settlements completed within a week\n* Competitive and fair pricing\n* Clear, user-friendly online reporting system\n* Responsive customer service\n* Wide range of insurance products\n* Affordable travel plans\nCons\n* Slow follow-ups at times\n* A few delays in complex claims [...] \n## 4. AXA China Region Insurance Company Limited\n|  |  |\n| --- | --- |\n| Range of Insurance Products | 5/5 |\n| Financial Strength and Stability | 5/5 |\n| Claim Process | 3/5 |\n| Customer Service and Support | 3/5 |\n| Premium Value | 4/5 | [...] \nWe like their digital platform and self-service tools. Their mobile app, Emma by AXA, offers digital claims processing, as well as payment and consultation features.\n\nThe downside is that claim-handling processes can be inconsistent.\n\nAnd since it’s a high-scale brand, you won’t usually get the boutique client experience. This makes reaching out to customer service a bit difficult.",
+        "raw_content": null,
+        "id": "622b46-04"
+      },
+      {
+        "url": "https://feather-insurance.com/en-hk/feather-vs-axa",
+        "title": "Compare AXA vs Feather in Hong Kong (2026) | Feather",
+        "score": 0.37353298,
+        "content": "# What's actually covered?\nWith AXA, what's covered depends on the plan and modules you choose. Some configurations include outpatient care; others don't. That's real flexibility, but it means you've got to get the details right, one at a time.\n\nPhoto of a woman knitting\n\n## How does support compare?\n\nOur policies are online, but our support is reassuringly human. With Feather, you can reach a real person in English before and after you sign up (no policy number required). [...] AXA's support depends on which AXA you buy from (yes, there's more than one): their global arm and their Hong Kong business run separate teams, products, and processes. If you move, you might need to use other support channels.\n\nVisual representation of the Feather claims process via the app \n\n## Which is more affordable?\n\nWith 13 plans and optional add-ons, AXA's price depends on what you build. So instead of comparing every combination, here's the lowest each of us goes in Hong Kong: [...] \n# When AXA might be the better choice\n## You don't care about costs\nAXA's highest tier, Prestige Plus, carries a higher coverage ceiling than our Plus plan. If money's no object and you want the maximum limit available, it's hard to beat.\n\n## Why choose Feather?\n\n## Don't take our word for it\n\n### I felt like I was in safe hands with Feather\n\n“Dajana was patient, detailed and answered my questions clearly and concisely.”\n\nAB",
+        "raw_content": null,
+        "id": "b6caeb-05"
+      },
+      {
+        "url": "https://www.ebactuary.com/post/a-study-on-the-application-of-generative-AI-in-addressing-claims-processing-challenges-in-medical-in",
+        "title": "A Study on the Application of Generative AI in Addressing Claims Processing Challenges in Medical Insurance",
+        "score": 0.37341872,
+        "content": "# A Study on the Application of Generative AI in Addressing Claims Processing Challenges in Medical Insurance\n## Gen AI Implementations by Insurers in Claim Process\nThe table below compares key Gen AI features across insurers.\n|  |  |  |  |  |\n|---|---|---|---|---|\n| Manulife | AI automation for claims, contact centers; Over 35 AI solutions | Asia, North America | Not specified (focus on efficiency) | Ranked #1 in AI maturity; Enhanced operations |\n| AXA | Secure GPT for text/code generation; AI for claims automation/fraud | Europe, Global | Streamlined workflows (not quantified) | Improved claims handling; Fraud detection | [...] \n## Market Comparisons\nGen AI adoption varies by region due to regulatory environments, healthcare systems, and digital maturity.\n\nIn Asia-Pacific (APAC), rapid innovation is driven by high mobile penetration and investments like AIA's $800 million cloud migration. China (Ping An) leads in speed, while Hong Kong/Korea (AIA, Manulife) emphasize customer-centric features. [...] \nThe following table compares Gen AI impacts across markets.\n|  |  |  |  |  |\n|---|---|---|---|---|\n| Market | Leading Insurers | Adoption Drivers | Challenges | Business Outcomes |\n| APAC (e.g., Hong Kong, China, Korea) | AIA, Ping An, Manulife | Digital transformation, cloud adoption, cross-border health | Economic ties to global tariffs | STP up 51% (AIA); Claims in minutes; High NPS |",
+        "raw_content": null,
+        "id": "70324e-06"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/file-a-claim/claims-procedure.html",
+        "title": "Individual insurance claims | File an Insurance Claim | Manulife HK",
+        "score": 0.315947,
+        "content": "We will notify affected individuals as our investigation continues. Those with enquiries about this incident may contact us at (852) 2108 1119 (Hong Kong) / (853) 8398 0383 (Macau) or by email at service\\_hk@manulife.com. Our hotline is available from 9:00am to 6:00pm, Monday to Friday, except public holidays. [...] If you have any doubts, please contact us immediately at (852) 2108 1188 (HK) or (853) 8398 0383 (Macau), or email us at service\\_hk@manulife.com (HK & Macau) for assistance.\n\nImportant Notice\n\nPlease note that during the December festive season, our Customer Service Hotlines and Customer Service Centre will close early at 3:30 PM on Tuesday, December 22, for Winter Solstice, and at 12:30 PM on Thursday, December 24, for Christmas Eve, and Thursday, December 31, for New Year’s Eve. [...] At Manulife, we provide a fast and simple claims process along with the proper safeguards to meet your urgent needs, so you can enjoy outstanding protection as well as peace of mind.\n\nHK: (852) 2510 3941  \nMacau: (853) 8398 0383  \nChina toll-free hotline: 4008 428 017\n\nPRODUCT\n\nSERVICES\n\nGOALS\n\n© 2002-2026 Manulife (International) Limited",
+        "raw_content": null,
+        "id": "9901ed-07"
+      },
+      {
+        "url": "https://thinkinleverage.com/what-hong-kongs-fire-insurance-data-reveals-about-policyholder-visibility",
+        "title": "What Hong Kong’s Fire Insurance Data Reveals About Policyholder Visibility",
+        "score": 0.30611205,
+        "content": "# What Hong Kong’s Fire Insurance Data Reveals About Policyholder Visibility\nHong Kong’s insurance industry just uncovered a network of 8,700 policies tied to victims of the deadly Wang Fuk Court fire. About 30 insurers, including AIA and Manulife, have identified 7,600 life and 1,100 property policies associated with residents impacted by last week’s blaze. This move exposes more than just coverage gaps—it highlights how legacy data systems shape claims responsiveness and disaster impact assessment. Visibility into policyholder data is the new insurance leverage. [...] \n## Concrete Mechanisms: Task Force and Data Matching at Scale\nWithout such alignment, insurers risk bloated operational overhead and lagged payouts, further extending victim hardship. Compared to insurers that rely on fragmented, paper-based claim filings, AIA and Manulife gain advantage by harnessing infrastructure that works quietly in the background, echoing automation insights from Why AI Actually Forces Workers To Evolve Not Replace Them. [...] \n## Frequently Asked Questions\n### What advantages do insurers like AIA and Manulife have with improved data systems?\nInsurers like AIA and Manulife benefit from infrastructure that quietly automates data matching and claims handling in the background, reducing errors and processing delays compared to fragmented, paper-based claim systems.",
+        "raw_content": null,
+        "id": "66d5cc-08"
+      },
+      {
+        "url": "https://gxbibi.com/en/compare/manulife-vs-axa",
+        "title": "Compare Manulife vs AXA Page: Evidence Guide | GXBIBI",
+        "score": 0.29645053,
+        "content": "# Insurance Compare\nQuickly compare HK insurance products' coverage, premiums, and terms\n\nSelect 2-4 products to view coverage and terms differences. Data sourced from public information for reference only.\n\nConclusion first [...] The IA register shows both insurers re-domiciled to Hong Kong in the last year (Manulife 2025-12-05; AXA 2026-01-26). Manulife disclosures report MLI capital base HK$67.4bn with a 256% ratio (2024-12-31) and group LICAT 136% (2025-12-31); AXA’s official page discloses agency ratings with dates.\n\n## Answer these 7 questions first\n\nThis step is not about slowing you down. It prevents feature density or return headlines from hiding the conditions that actually decide feasibility. [...] \n# 5 key conclusions\nImplication\n\nIf your priority is year-5 profit protection and payout orchestration, AXA is more direct; but Hong Kong buyers should evaluate 8 vs 7, not 9 vs 7.\n\nAction\n\nCheck target year, currency need, and multi-recipient payout need in the same review.\n\nSources: A2, M1, M3\n\nEvidence",
+        "raw_content": null,
+        "id": "b2223c-09"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/80067401",
+        "title": "How is Hong Kong Manulife Insurance?-zhihu",
+        "score": 0.29138398,
+        "content": "logo\n\nHow is Hong Kong Manulife Insurance?\n\nVisit original page\n\nView all 7 answers\n\n渡者\n\nNo likes yet\n\nMacquarie is the fourth-largest insurance company in Hong Kong, which is still quite good. However, in mainland China, Prudential, AIA, and AXA have done well in their products. Macquarie's All-inclusive Critical Illness Insurance is quite unique, and other companies do not have it in mainland China. [...] Savings products from Prudential and AIA currently have good returns, and their critical illness products are also recognized. AXA's high-end medical insurance and multi-level claims products are better, and AXA's term life insurance is also quite good. The investment-linked insurance is still AXA's 105 Fund, which was previously called 101.\n\nEdit 2016-01-05 14:34\n\nVisit original page\n\nOther answers under this question\n\npzh029\n\n2 people liked this answer [...] One that has remained financially stable after two world wars - that is Hong Kong's Lippo Insurance! In fact, the concept of insurance is to help oneself and others. After purchasing insurance, when someone needs it, they can file a claim with the insurance company, and the peace of mind you gain also helps others. What a wonderful thing!Choosing insurance must be done with a reputable company. One that has remained financially stable after two world",
+        "raw_content": null,
+        "id": "d7af72-10"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/customer-feedback.html",
+        "title": "Customer Feedback | Insurance Services | Manulife HK",
+        "score": 0.28836864,
+        "content": "HK\n\nPhone : +852 2108 1188  \nFax:  \n+852 2807 3362 (Individual insurance)  \n+852 2234 5371 (Group Life & Health)  \n+852 2571 1541 (ORSO)  \nEmail: service\\_hk@manulife.com  \nAddress:  \nGPO Box 201, Hong Kong (Individual insurance)  \nP.O. Box 70302, Kowloon Central Post Office, Hong Kong (Group Life & Health)  \n21/F, Tower A, Manulife Financial Centre, 223-231 Wai Yip Street, Kwun Tong, Kowloon, Hong Kong (MPF and ORSO)\n\nMacau [...] For example:  \nCompliment – \"Your contact center representative was very knowledgeable and helped answer my policy question in less than 5 minutes!\"  \nComplaint – \"I would like to know why my claim is taking so long to process? I was expecting an outcome 2 days ago.\"\n\nWe have several channels you can use to provide us with feedback.\n\nYour concerns are our concerns - it is best for you to contact us as soon as you feel something isn’t meeting your expectations. [...] Note:  \nFor MPF and ORSO-related complaints, we will acknowledge receipt of the complaint within 2 working days and aim to provide an update or reply to the complainant within approximately 14 working days upon receipt by the dedicated complaint handling team. However, the timeframe may vary depending on the complexity of the issue or other factors. While timelines may fluctuate, we remain committed to addressing complaints as promptly as possible.",
+        "raw_content": null,
+        "id": "4cfa52-11"
+      },
+      {
+        "url": "https://rightlyhk.com/en/rights-guides/insurance/claim-rejected",
+        "title": "Insurance Claim Rejected in Hong Kong? How to Appeal (2026) + Complaint Letter Template",
+        "score": 0.28358296,
+        "content": "# Insurance claim rejected? How to appeal a medical or travel claim\n## What to do after a rejection\nKeep all letters, emails, call dates and staff names. You will need them if you complain.\n\n## Insurer customer service and complaint contacts\n\nFind your insurer to ask for a review or complain directly. Contact details are usually also printed on your policy documents. [...] \nSource: insurers’ official websites. Last checked: 2026-09-27\n| Insurer | Customer service hotline | Complaint channels |\n| --- | --- | --- |\n| Manulife | 2108 1188 | Email service\\_hk@manulife.com  Fax (individual) 2807 3362  Post: GPO Box 201, Hong Kong (individual) |\n| Bupa | 2517 5333 (individual, 24 hours) | Email customercare@bupa.com.hk  Written acknowledgement usually within 5 working days; final reply within 30 working days | [...] \n| Blue Cross | 2839 6333 | Email cs@bluecross.com.hk; online form  Written acknowledgement within 2 working days; full reply within 10 working days |\n| AXA | Life: 2802 2812  Medical (Smart Health): 2519 1281  Claims: 2894 4768 | Email customer.services@axa.com.hk  With attachments: feedback@axa.com.hk  Online feedback and complaint form |",
+        "raw_content": null,
+        "id": "654223-12"
+      },
+      {
+        "url": "https://www.happyhongkonger.com/best-insurance-companies-hong-kong",
+        "title": "The 5 Hong Kong Insurance Companies That Cover It All [2026 ]",
+        "score": 0.27328336,
+        "content": "# The 5 Best Insurance Companies in Hong Kong You Can Count On for Everything\nFinancial Strength and Stability: We assessed the financial standing of each insurer, considering their credit ratings, claim reserves, and years of operation.  \n\nClaim Process: We evaluated how efficiently and transparently each company handled each claim. We looked into average claim approval times and ease of submission.  \n\nCustomer Service and Support: We reviewed customer experiences by assessing how responsive each company’s support team was in guiding clients and resolving concerns. [...] \n## 1. Cigna Worldwide General Insurance Company Limited\nComparing premiums, we can say that they offer competitive rates and high benefits. In some cases, there’s even no lifetime cap. This, of course, varies depending on your eligibility.\n\nCustomer service is another solid area. Clients get an assigned concierge support through a care manager. Through this, claims are so much easier and faster to navigate. \n\nWhile they do have an online portal, our team thinks it’s a bit weak in usability. Claim-tracking feels outdated compared to others too. [...] \n## 2. Blue Cross (Asia-Pacific) Insurance Ltd\nOur rating: B+\n|  |  |\n|---|---|\n| Range of Insurance Products | 5/5 |\n| Financial Strength and Stability | 5/5 |\n| Claim Process | 3/5 |\n| Customer Service and Support | 4/5 |\n| Premium Value | 5/5 |",
+        "raw_content": null,
+        "id": "e59ea1-13"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/NpEDzdbYcbFs",
+        "title": "Manulife",
+        "content": "# Manulife\nwww.manulife.com\nLegal name: Manulife Financial Corporation\nAlso known as: the manufacturers life insurance company\nIndustry: Insurance\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/manulife-financial · 421,645 followers\n\nDescription: Manulife is a leading international financial services group that helps people make their decisions easier and lives better. [...] \n## Workforce\n- Employees on LinkedIn: 34,925\n- Company size: 10,001+ employees\n- Employee change: +1,678 yearly (+5.0%) · +193 quarterly · +36 monthly\n- By country: Canada 7,790, Philippines 4,245, Hong Kong 1,502, Indonesia 1,049, Singapore 519, Vietnam 507, United States 458, China 293\n- By department: Finance 3,937, Technical 2,179, Consulting 1,917, Other Department 1,617, Operations 1,331, General Management 1,147, Sales 1,108, Customer Service 830, HR 775, Project Management 592 [...] \n## Locations\n- Offices:\n  - 500 King St N, Waterloo, ON N2L, CA\n  - 223-231 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 25 Water St S, Kitchener, ON N2G 4Z4, CA\n  - 200 Bloor St E, Toronto, Ontario M4W, CA\n  - 250 Bloor St E, Toronto, ON M4W 1E6, CA\n  - 223 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 51 Bras Basah Rd, Singapore, Singapore 189554, SG\n  - Quezon Ave 1050, Quezon City, National Capital Region, PH\n  - Jalan Jenderal Sudirman, Lombok Barat, West Nusa Tenggara 83311, ID",
+        "score": 0.24548924,
+        "raw_content": null,
+        "id": "722c05-14"
+      },
+      {
+        "url": "https://chipuko.com/best-insurance-companies",
+        "title": "Top 10 Best Insurance Companies 2026: Compare Top Rated Insurance Providers with Best Pricing, Coverage and Policy Benefits - CHIPUKO",
+        "score": 0.2441827,
+        "content": "In 2026, customers are no longer choosing insurers based only on low monthly premiums. People now compare claim approval speed, customer support quality, digital tools, flexible payment plans, policy customization, and long-term trustworthiness before buying coverage. [...] \n# Quick Comparison Table: Best Insurance Companies 2026\n| Insurance Company | Country Strength | Best For | Claims Rating | Pricing | Digital Experience |\n|---|---|---|---|---|---|\n| AXA | UK/Global | Travel & Health Coverage | Excellent | Moderate | Excellent |\n| Manulife | Canada | Life & Health Insurance | Excellent | Competitive | Excellent |\n| Sun Life | Canada | Family Financial Protection | Very Good | Moderate | Very Good | [...] \n# How to Choose the Best Insurance Company in 2026\n## 4. Customer Support\nA low-cost policy becomes useless if customer support disappears during emergencies.\n\nThe best insurance companies invest heavily in:\n- 24/7 live support\n- Mobile claims filing\n- Instant policy updates\n- Online chat systems",
+        "raw_content": null,
+        "id": "34c972-15"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/8wLr34eoWDP8",
+        "title": "AXA",
+        "content": "# AXA\nwww.axa.com\nLegal name: Axa S.A.\nAlso known as: axa group\nIndustry: Insurance\nHeadquarters: Paris, FR, France\nLinkedIn: www.linkedin.com/company/axa · 1,675,571 followers [...] \n## Company details\n- Industry codes: SIC 6199\n- Company type: Public Company\n- Business model: B2B, B2C\n- Phone: 33-1-40-75-48-43\n- Social profiles:     \n- Logo: \n## Products and services\n- Business areas: Insurance, Property and Casualty Insurance, Life and Health Insurance, Risk Management\n- Products: Property Insurance, Casualty Insurance, Life Insurance, Health Insurance, Climate Risk Insurance, Cyber Risk Consulting [...] \n## Workforce\n- By department: Finance 7,942, Other Department 6,443, Sales 5,651, Consulting 2,792, General Management 2,521, Operations 2,518, Technical 2,268, Customer Service 2,085, Administrative 1,945, Project Management 1,042\n- By seniority: Specialist 20,375, Other Management 8,132, Manager 6,553, Senior 1,661, Head 1,066, Director 523, Intern 502, Owner 260, C-level 174, Partner 141",
+        "score": 0.22440164240000002,
+        "raw_content": null,
+        "id": "ddc75a-16"
+      },
+      {
+        "url": "https://www.zoominfo.com/competitors/generali-life-hong-kong-ltd/425783527",
+        "title": "Generali Hong Kong Competitors & Alternatives (2026)",
+        "score": 0.2211824,
+        "content": "# Generali Hong Kong competitors & alternatives\n## Top Generali Hong Kong competitors\nGenerali Hong Kong competitors include The AIA Carnival, Manulife Hong Kong, Prudential Insurance, AXA Hong Kong, HSBC, FWD Hong Kong, BOC Group Life Assurance and Chubb Group Holdings.\n\n15 Alternatives\n\nThe AIA Carnival\n\n### The AIA Carnival\n\nAdd to compare\n\nLife Insurance ProviderMid Market [...] \n### Prudential Insurance\nPrudential competes with Generali Life by offering robust investment-linked assurance schemes and long-term savings products. Unlike Generali, which emphasizes European-style wealth management, Prudential provides a broader range of mass-market protection plans. Customers often prefer Prudential for its deep historical penetration and diverse product portfolio tailored to local Hong Kong families.\n\nView company information\n\nAXA Hong Kong\n\n### AXA Hong Kong\n\nAdd to compare [...] Life Insurance ProviderMid Market\n\nAXA competes with Generali Life in the high-net-worth insurance segment. Both firms offer sophisticated wealth protection, but AXA differentiates itself through a more aggressive digital transformation and broader general insurance integration. Users often switch to AXA for its seamless mobile app experience and faster claims processing compared to Generali.\n\nView company information\n\nHSBC\n\n### HSBC\n\nAdd to compare\n\nBancassurance ProviderEnterprise",
+        "raw_content": null,
+        "id": "d3fd3f-17"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/contact-us/give-us-feedback/claims-appeal",
+        "title": "Contact Us | AXA Hong Kong",
+        "score": 0.21321331,
+        "content": "Life Insurance\n\nAll life related products\n\nTel: (852) 2802 2812  \nOperating Hours  \nMonday - Friday: 09:00 - 17:30  \nSaturday: 09:00 - 13:00  \nWe are closed on Sunday and Public Holidays\n\nHealth Insurance\n\nFirstCare\n\nTel: (852) 2867 8678  \nOperating Hours: 24 hours\n\nPortaProtection\n\nTel: (852) 2523 3061  \nOperating Hours: 08:00-20:00  \nWe are closed on Saturday, Sunday and Public Holidays\n\nSmart Medical or Other Individual Health Insurance\n\nVHIS Products [...] MPF/ORSO\n\nPrincipal MPF/ORSO Schemes  \nClick here for MPF/ORSO related enquiry.\n\nComplaints & Feedback\n\nWe are committed to providing excellent customer experience to you. While we make every effort to deliver the best possible services, we understand we may not always meet your expectation. If you are unhappy with our products or services, we would like to hear from you. [...] We value your feedback which will help us serve you better. We assure you that we will handle every complaint fairly and promptly.\n\nEmail: feedback@axa.com.hk\n\nMail: 5/F, AXA Southside, 38 Wong Chuk Hang Road, Wong Chuk Hang, Hong Kong\n\nTel: Please call the respective product’s customer hotline\n\nIf our handling of your complaint is not to your satisfaction, you may refer your complaint to the following parties:\n\nInsurance Authority\n\nEmail: complaints@ia.org.hk\n\nThe Insurance Complaints Bureau",
+        "raw_content": null,
+        "id": "a0295c-18"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services.html",
+        "title": "Insurance Services & Claims | Manulife HK",
+        "score": 0.21288584,
+        "content": "We firmly believe building a lasting relationship with our customers starts with delivering quality services that truly meet their needs.\n\nOur service hour is from   \nMon - Fri, 9:00 am - 6:00 pm  Closed on Saturday, Sunday and Public Holiday\n\nForm submitted on each business day will be handled and responded to within the next two business days.\n\nSorry, please refresh the page and try again",
+        "raw_content": null,
+        "id": "ae209f-19"
+      }
+    ],
+    "response_time": 0.67,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "f17c967c-6a08-4123-a1c5-cbcdb94a7eee"
+  }
+}

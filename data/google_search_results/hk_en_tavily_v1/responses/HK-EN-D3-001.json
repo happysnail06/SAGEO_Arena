@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-001",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "What is the insurance claim submission experience like with Manulife in Hong Kong?"
+  },
+  "request": {
+    "query": "What is the insurance claim submission experience like with Manulife in Hong Kong?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:48.042332+00:00",
+  "response": {
+    "query": "What is the insurance claim submission experience like with Manulife in Hong Kong?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.manulife.com.hk/en/individual/demo-business-review/test/manulife-hong-kong-garners-four-major-awards-at-imoney-insurance-excellence-awards.html",
+        "title": "Manulife Hong Kong garners four major awards at iMoney Insurance Excellence Awards",
+        "score": 0.77149934,
+        "content": "Guy Mills, Chief Executive Officer of Manulife Hong Kong, said, “These awards are a testimony to our determination to do the right thing for our customers. We excel in the areas that are important to customers in Hong Kong — from MPF to critical illness protection and the claims experience. We will keep pushing limits to bring best-in-class products and services to our customers, helping make decisions easier and lives better.” [...] It also features a guaranteed and level premium, along with life protection and long-term savings, to allow for better financial planning4.\n\nInnovations that enhance the customer experience are a key pillar of Manulife’s digital strategy. Winning both the “Best Insurtech Innovation (Customers)” award and “Best Claims Service” for 2018, Manulife’s eClaims solution, hosted on claimsimple.hk, is a prime example of digitalization in action. [...] Launched in January 2018, this online claims service with easy access from any digital device and a no-fuss login radically simplifies and automates the claims process so that submissions can be completed in as little as one minute. About 40% of eligible customers are already using this web-based platform to submit claims. As measured by the Net Promoter Score (NPS), customer satisfaction for eClaims is 30 points higher than traditional paper-based claims.",
+        "raw_content": null,
+        "id": "c0b084-00"
+      },
+      {
+        "url": "https://enmobile.prnasia.com/releases/apac/manulife-launches-claimsimple-hk-an-innovative-simpler-and-faster-e-claims-solution-199238.shtml",
+        "title": "Manulife launches claimsimple.hk - an innovative, simpler and faster e-claims solution - PR Newswire APAC",
+        "score": 0.7547343,
+        "content": "# Manulife launches claimsimple.hk - an innovative, simpler and faster e-claims solution\nHONG KONG, Jan. 8, 2018 /PRNewswire/ -- Manulife Hong Kong has launched claimsimple.hk, an innovative e-claims solution that lets customers make a medical insurance claim online anytime, anywhere via their mobile device or PC in less than one minute. By eliminating the need for username and password input as well as mailing of paper documents, Manulife has simplified the claim submission process, making it faster and more convenient than ever for customers. [...] It also underpins our commitment to simplicity and placing the customer first,\" said Guy Mills, Chief Executive Officer of Manulife Hong Kong. \"Now, customers with either individual or group medical policies can use claimsimple.hk as a single solution for both hospitalization and outpatient claim submissions, which account for about 60-70% of the total outpatient and hospitalization claims we receive every year.\" [...] The convenience offered by claimsimple.hk contrasts sharply with the traditional, paper-based claim submission process, where vital data is often missing, with the policy number being the most commonly forgotten piece of information. Failing to attach documents or making errors when writing numbers such as claim amounts and appointment dates, is also common. Many people also forget to submit claims for treatment received while travelling.",
+        "raw_content": null,
+        "id": "a733fe-01"
+      },
+      {
+        "url": "http://www.manulife.com.hk/en/corporations/services/file-a-claim.html",
+        "title": "File a Claim | Insurance Claim for Corporations | Manulife HK",
+        "score": 0.7151257,
+        "content": "Make a Claim Online in 4 Simple Steps\n\nAfter successful submission, a reference number will be displayed immediately. You can download the PDF file of the claim application and receive acknowledgment via email / SMS. You can also view your application record at any time through \"My Claims.\"\n\nFor death claims, please submit the completed form and required documents in person at our Customer Service Centre or by mail. [...] Notes\n\nThe procedures for each type of claims are established to meet specific needs, so details of different claims procedures vary. Please refer to Group Insurance Claims Procedures for details. [...] If you have already received a benefit payment from another insurer before submitting a claim to Manulife, additional documents may be required:  \n— Hospitalization/Surgical or Outpatient/Dental  \nCopies of payment advices and original/certified true copies of receipts from other insurers (for claims paid by other insurers).\n\nYou can log on to our Website, then select “Claims and services &gt; View my claim” to find details of all the claims and benefit payments made within the past 1 year.",
+        "raw_content": null,
+        "id": "a0fa13-02"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/file-a-claim/faq.html",
+        "title": "Claims FAQ | Manulife HK",
+        "content": "Generally speaking, Hospitalization, Accident, Critical Illness/Female Benefit and Disability/Premium Waiver claims can be made by the policyholder or the Insured, while a Death Benefit claim can be made by the beneficiary. Your insurance advisor is available to assist you filling out claim application(s) online. You will only need to review and confirm its accuracy before submission. [...] Generally, upon receipt of all the required documents as specified in the relevant claim forms, it will take 5 to 10 working days to provide a claim result or progress update, depending on the type of claim in question. [...] We’re committed to processing every claim as quickly as possible but the exact amount of time needed is subject to a number of factors including the claim submission method used (including in-person or via digital platform), complexity of the claim and whether the information provided in the required documents is complete and deemed satisfactory by our Claims Department, etc.\n\nThat will depend on the case. You can log on to our Website to check the status of the re-assessment.",
+        "score": 0.66974485,
+        "raw_content": null,
+        "id": "d7c940-03"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/file-a-claim/group-insurance-faq.html",
+        "title": "Group Insurance Claims FAQ | Manulife HK",
+        "content": "The procedures for each type of claims are established to meet specific needs, so details of different claims procedures vary. Please refer to Group Insurance Claims Procedures for details.\n\nIf you have already received a benefit payment from another insurer before submitting a claim to Manulife, additional documents may be required: [...] Generally, upon receipt of all the required documents as specified in the relevant claim forms, it will take approximately 5 working days to process the claim. [...] We’re committed to processing every claim as quickly as possible but the exact amount of time needed is subject to a number of factors including the claim submission method used (including in-person or via digital platform), complexity of the claim and whether the information provided in the required documents is complete and deemed satisfactory by our Claims Department, etc.",
+        "score": 0.66909647,
+        "raw_content": null,
+        "id": "0eb21a-04"
+      },
+      {
+        "url": "https://hkia.hkfi.org.hk/uploads/file/2025072024%20Insurance%20Awards%20Booklet%2024%20October%202024.pdf",
+        "title": "2025072024 Insurance Awards Booklet ...",
+        "content": "This a seamless claims experience without back-and-forth communication and a considerate team to promptly address their needs, we have launched Personalized Claims Services, which includes a preview of claim service and assigns Claims Service Ambassador specifically for claimants dealing with critical illnesses before the claims submission - a first-of-its-kind offering in the insurance industry. [...] Our customer-centric approach, dedication to best practices, and commitment to continuous improvement ensure that we deliver fast, fair, transparent and exceptional claims services every day.\nL I F E I NSU RANCE A team of licensed & professional ambassadors within Hang Seng Insurance provide best claims experience ever to customers for peace of mind. Claims journey starts before the claims submission until the claims decision. [...] Manulife Hong Kong and Macau’s operations team Manulife’s corporate values and claims management framework adopted in Hong Kong and Macau THE TOP 3 Claims Services Ambassador is first-time-in-market to reinvent the claims journey by communicating a clear explanation on the claim process, follow up to customers promptly and shows empathy for long lasting trust-based relationship.",
+        "score": 0.51096165,
+        "raw_content": null,
+        "id": "d3d602-05"
+      },
+      {
+        "url": "https://www.dbs.com.hk/personal/support/insure-make-a-claim-li.html",
+        "title": "How do I make a claim - Help & Support | DBS Bank Hong Kong",
+        "score": 0.49121946,
+        "content": "* English\n* English\n* 中文\n* Help & Support>\n* Insure>\n* How do I make a claim [...] \n\n# How do I make a claim\nContact Manulife via their hotline\n\nYou may contact Manulife if you need to make a claim:\n* Call the Manulife customer service hotline at (852) 2510 3941 (Office Hours: Monday to Friday, from 9:00am to 6:00pm, except public holidays)\n* Refer to the individual insurance claims procedure on Manulife Hong Kong’s website for more details\n## Related Information\n* Where can I find product details and features\n* How to apply [...] \n## Need more help?\n* Website Conditions of Use |\n* Data Policy|\n* Vulnerability Disclosure Policy\n* ©DBS Bank (Hong Kong) Limited 星展銀行(香港)有限公司\nSocial Media",
+        "raw_content": null,
+        "id": "60dbd3-06"
+      },
+      {
+        "url": "https://www.manulife.com/mm/en/support-and-services/how-to-file-a-claim",
+        "title": "How to file a claim",
+        "content": "This section will guide you through the claims submission process for a Death Claim. [...] \n\n# FAQ\n## How to file a claim\n\n- Acknowledgement of claim - 2 working days after receiving the Claim Notification\n- Assessment of claim - 7 - 15 working days after receiving all required documents\n- Payment of Claim - 3 working days after the claim is approved [...] \n\n# Types of claims\nThis section will guide you through the claims submission process for an Accidental Death Claim.\n\nThis section will guide you through the claims submission process for a disability claim, which includes a claim for Total & Permanent Disability.\n\nThis section will guide you through the claims submission process for a disability claim, which includes claim for Accidental Total & Permanent Disability.",
+        "score": 0.36150277,
+        "raw_content": null,
+        "id": "f93f7f-07"
+      },
+      {
+        "url": "https://www.manulife.com/sg/insurance/self-serve/file-a-claim/medical-claim",
+        "title": "Medical Claim",
+        "content": "# Filing a Medical Claim\nFor best submission experience, please use the latest version of Google Chrome, Firefox, Safari or Microsoft Edge.\n\nWe are committed to supporting you throughout the claims process. [...] \n\n## What you need to know:\n1\\. Check that your mailing address, mobile number & email address has been updated with us. You may log in to our secure customer portal, MyManulife  to update your contact details instantly. If your contact details are outdated, you will not be able to receive claim updates.\n\n2\\. Ensure you have these documents ready for upload, where applicable: [...] \n## FAQs\n- While there is no specific selection for ‘Baby Bonus Benefit’ claim online, you may still submit your claim online by selecting ‘Hospitalisation’ as ‘Claim event’ and ‘Illness’ as ‘Cause of the claim event’. As the compulsory questions are not specific to ‘Baby Bonus Benefit’ claim, you can mention ‘Baby Bonus Benefit’ and the baby's date of birth for those questions. As for the ‘Supporting Information’, please upload a copy of the baby's birth ",
+        "score": 0.34709436,
+        "raw_content": null,
+        "id": "3d2594-08"
+      },
+      {
+        "url": "https://www.facebook.com/100094471223223/posts/delivered-huge-commitments-more-power-and-more-lives-to-be-insured-manulifeguine/790020400823660",
+        "title": "Delivered huge commitments, more power and more lives to be insured, ...",
+        "content": "Manulife insurance claim was processed smoothly and quickly — providing the financial support his family. The post highlights how the Manulife",
+        "score": 0.3124749,
+        "raw_content": null,
+        "id": "a9481d-09"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1086888/000119312519075829/d675305dex991.htm",
+        "title": "EX-99.1",
+        "content": "∎ | Introducing facial recognition that allows real-time verification for our agents and policyholders in mainland China;\n\n∎ | Launching eClaims in Hong Kong, Japan and Vietnam to simplify the submission and claim processes for our customers and improving efficiency;\n\n∎ | Enhancing our award-winning2 electronic point-of-sale systems in Japan with more product offerings and customer-focused functionality; [...] ∎ | Launching our ManulifeMOVE behavioural insurance program in Singapore. In addition, in Hong Kong and mainland China, we increased the number of ManulifeMOVE eligible products and the number of retail partners. As a result, ManulifeMOVE enrolment doubled in 2018; [...] \n| As at December 31, 2018 (100% owned unless otherwise noted in brackets beside company name) | Address | Description |\n|---|---|---|\n| Manufacturers P&C Limited | St. Michael, Barbados | Provides property and casualty reinsurance |\n| Manulife Financial Asia Limited | Hong Kong, China | Holding company |\n| Manulife (Cambodia) PLC | Phnom Penh, Cambodia | Life insurance company |",
+        "score": 0.29118237,
+        "raw_content": null,
+        "id": "c18728-10"
+      },
+      {
+        "url": "https://pdf.dfcfw.com/pdf/H2_AN202103191473953540_1.pdf",
+        "title": "Manulife Financial Corporation",
+        "content": "Core earnings increased by 10% in Hong Kong and 8% in Asia Other and declined by 18% in Japan. Hong Kong and Asia Other core earnings benefited from in-force business growth, favourable new business product mix, and improved policyholder experience, partially offset by lower new business volumes in Hong Kong. Japan core earnings were impacted by lower new business volumes partially offset by in-force business growth and favourable policyholder experience. [...] range of online medical services to our insurance clients to better support their health and wellness; • Continued to advance a number of new group insurance digital platforms to simplify the enrolment experience, claims submission and processing as well as communication with group insurance members; • Introduced a new mortgage creditor tool becoming the first mortgage insurance provider to offer an online mortgage insurance application; and • Received a Gold dotcom international award for the [...] The new business gain in 2020 declined compared to 2019, driven by lower new business volumes in North America, as well as in Hong Kong and Japan. This was partially offset by favourable new business product mix in Hong Kong and Asia Other.\nExperience gains or losses arise from items such as claims, policy persistency, fee income, and expenses, where the actual experience in the current period differs from the expected results assumed in the insurance and investment contract liabilities.",
+        "score": 0.27747297,
+        "raw_content": null,
+        "id": "cd4037-11"
+      },
+      {
+        "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/manulife-hong-kong-names-coo-314619.aspx",
+        "title": "Manulife Hong Kong names COO | Insurance Business",
+        "score": 0.2656899,
+        "content": "# Manulife Hong Kong names COO\nIn this role, Au Yeung is in charge of Manulife Hong Kong’s operations, especially in the core functions of underwriting, claims, policy administration, office and agency support, high-net-worth operations and customer service, Manulife said. She also leads the strengthening of the company’s service culture and improving operational efficiency through increased digital adoption. [...] Au Yeung joined Manulife from Prudential Hong Kong, where she was most recently senior director of customer service, claims, medical network and policy administration. Prior to Prudential, she worked for several international insurers in the region, such as Zurich, MetLife, Bupa and AIA, in a career that has spanned over 20 years. [...] “This appointment reflects Manulife’s strategic focus on transforming its customer experience by developing more customer-centric services and processes and deploying new digital tools, as well as optimizing support for its growth-focused agency force,” Manulife Hong Kong said. “Ms. Au Yeung will play a pivotal role in driving the company's operations transformation and customer experience agenda.”\n\nRelated Stories",
+        "raw_content": null,
+        "id": "6d89a5-12"
+      },
+      {
+        "url": "https://www.groupmedical.hk/blog/2026-05-04-hong-kong-business-medical-insurance-guide.html",
+        "title": "Group Medical Insurance Hong Kong 2026: Cost & Top Insurers",
+        "content": "2026 quick reference — Hong Kong group medical insurance:\n- Monthly cost per employee: HK$300–600 (basic SME) · HK$700–1,500 (standard) · HK$2,200+ (executive)\n- Minimum group size: 2–3 employees with most HK insurers\n- Top 8 insurers: AIA, Prudential, AXA, Manulife, Bupa, Chubb, Cigna, FWD\n- Tax treatment: Premiums generally deductible as a business expense for profits tax\n- Time to bind cover: 5–7 working days from census submission [...] \n# Top group medical insurers in Hong Kong\n| Insurer | Notable strengths | Common considerations |\n|---|---|---|\n| AXA | Flexible plan design, good international reach for travelling staff | Network smaller in some districts |\n| Manulife | Strong corporate market, integrated MPF and group-life options | Premium often above market median |\n| Bupa | Specialist health insurer with a deep clinic network and known service quality | Premium typically positioned higher; outstanding for higher tiers | [...] \n# Application process: from quotation to coverage\nFor most Hong Kong SMEs, setting up a new group medical plan takes one to three weeks end to end:\n5. Sign and pay. Sign the proposal form, pay the first premium (annual or quarterly) and receive the policy schedule.\n6. Onboard employees. Distribute medical cards, claim instructions and the network directory. Most insurers can set up a self-service mobile app or HR portal for ongoing administration.",
+        "score": 0.12624557,
+        "raw_content": null,
+        "id": "c6c068-13"
+      },
+      {
+        "url": "https://www.manulifebank.ca/documents/general/2022-esg-report.pdf",
+        "title": "2022-esg-report.pdf",
+        "content": "# Financial Inclusion\n## in Vietnam\nManulife Shop is the first in-market solution helping \n\nclose the health protection gap, further changing \n\nthe relationship and perception that customers \n\nhave with their insurers. Manulife Shop allows \n\nVietnamese to purchase insurance products online \n\nat their own convenience. \n\n## Addressing Critical Illness \n\n## in Hong Kong \n\nManulife Hong Kong offers an affordable critical \n\nillness insurance product, ManuVital Care, that \n\nprovides essential coverage against up to 112 [...] \n## with Diabetes\neither type 1 or type 2 diabetes, and half either \n\ndon’t have life insurance or do not have enough \n\nlife insurance. \n\n## Insuring Customers with HIV \n\n## in Hong Kong and Macau \n\nManulife Hong Kong and Macau announced the \n\noffering of individual life insurance coverage \n\nto customers who are diagnosed with Human \n\nImmunodeficiency Virus (HIV), ensuring financial \n\nsecurity for their loved ones and families as part of \n\nour mission to modernize traditional underwriting [...] \n# Customer Experience and Well-being\n## Behavioural Insurance\nThe  program included localized webinars for \n\ncustomers in Hong Kong, Singapore, and Vietnam. \n\nDigital Transformation \n\nManulife continues to make significant progress on \n\nour Digital Journey, investing over $1 billion since \n\n2018 to boost our digital capabilities. \n\nOur customer and digital strategy provide a \n\nlaser-focused, disciplined framework to guide how \n\nwe prioritize our business decisions to provide \n\nmaximum benefit through: \n\n• Using the Voice of the Customer to ensure we",
+        "score": 0.11716747,
+        "raw_content": null,
+        "id": "66d771-14"
+      },
+      {
+        "url": "https://www.manulife.com.mo/en/individual/products.html",
+        "title": "Insurance Policies - Life, Health & Savings | Manulife Macau",
+        "score": 0.11008789,
+        "content": "Important Notice\n\nFor Macau customers, we have set up a web redirection function to Manulife Hong Kong website on some of our website pages to provide detailed information.\n\nView more [...] We have also observed similar fraudulent attempts through SMS. Please be cautious of suspicious SMS messages. Manulife will only send SMS to Hong Kong mobile numbers using a Registered SMS Sender ID that begins with \"#Manulife.\" If you receive any SMS or links that appear suspicious or claim to be from Manulife, please do not reply, click, or open any links within the message. [...] Manulife would like to clarify that we will never request customers to provide credit card details or any sensitive personal information via email, SMS or embedded links, nor will we arrange any time-limited payment or collection requests through such means.\n\nIf you have any questions, please contact us at (852) 2108 1188 (Hong Kong) or (853) 8398 0383 (Macau), or email service\\_hk@manulife.com (for Hong Kong and Macau) for assistance.\n\nView more",
+        "raw_content": null,
+        "id": "aebec1-15"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/QYZz2idE00Q5",
+        "title": "Manulife Hong Kong and Macau",
+        "content": "# Manulife Hong Kong and Macau\nwww.manulife.com.hk\nLegal name: Manulife (International) Limited\nAlso known as: manulife, manulife hong kong\nIndustry: Financial Services\nHeadquarters: Hong Kong\nLinkedIn: www.linkedin.com/company/manulife-hong-kong-and-macau · 35,982 followers [...] Description: Manulife Hong Kong has been a trusted name for more than 125 years, while we have served the Macau market for three decades. Since our operations began in Asia in 1897, we have grown into one of the top-tier providers of financial services, offering a diverse range of protection and wealth products and services to over 2.6 million customers in Hong Kong and Macau. We are committed to helping make decisions easier and lives better for our customers. [...] \n\n## Company details\n- Industry codes: SIC 631, NAICS 524\n- Company type: Public Company\n- Business model: B2C\n- Email: service_hk@manulife.com\n- Phone: +852 2108 1188, 2108 1188, 85383980383\n- Social profiles:   \n- Logo: ",
+        "score": 0.10070161,
+        "raw_content": null,
+        "id": "5c8314-16"
+      },
+      {
+        "url": "https://www.manulife.com/tw/en/about-us/news/manulife-japan-upgrades-ai-ocr-to-make-online-benefit-claims-easier",
+        "title": "Manulife Japan Upgrades Kyufukin Rakuraku Seikyu to Make Online ...",
+        "content": "The firm is evolving this innovative tool with the introduction of refreshed UI and an enhanced 24/7, PC- and mobile-based, fully online claims",
+        "score": 0.08064661,
+        "raw_content": null,
+        "id": "a7d852-17"
+      },
+      {
+        "url": "https://www.manulife.com/mm/en/services/file-a-claim/accidental-death-claim.html",
+        "title": "Filing an Accidental Death Claim",
+        "content": "What is the estimated processing time? Acknowledgement of claim - 2 working days after receiving the Claim Notification; Assessment of claim - 7 - 15 working",
+        "score": 0.07263671,
+        "raw_content": null,
+        "id": "c869f2-18"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/NpEDzdbYcbFs",
+        "title": "Manulife",
+        "content": "# Manulife\nwww.manulife.com\nLegal name: Manulife Financial Corporation\nAlso known as: the manufacturers life insurance company\nIndustry: Insurance\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/manulife-financial · 421,645 followers\n\nDescription: Manulife is a leading international financial services group that helps people make their decisions easier and lives better. [...] \n## Workforce\n- Employees on LinkedIn: 34,925\n- Company size: 10,001+ employees\n- Employee change: +1,678 yearly (+5.0%) · +193 quarterly · +36 monthly\n- By country: Canada 7,790, Philippines 4,245, Hong Kong 1,502, Indonesia 1,049, Singapore 519, Vietnam 507, United States 458, China 293\n- By department: Finance 3,937, Technical 2,179, Consulting 1,917, Other Department 1,617, Operations 1,331, General Management 1,147, Sales 1,108, Customer Service 830, HR 775, Project Management 592 [...] \n## Locations\n- Offices:\n  - 500 King St N, Waterloo, ON N2L, CA\n  - 223-231 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 25 Water St S, Kitchener, ON N2G 4Z4, CA\n  - 200 Bloor St E, Toronto, Ontario M4W, CA\n  - 250 Bloor St E, Toronto, ON M4W 1E6, CA\n  - 223 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 51 Bras Basah Rd, Singapore, Singapore 189554, SG\n  - Quezon Ave 1050, Quezon City, National Capital Region, PH\n  - Jalan Jenderal Sudirman, Lombok Barat, West Nusa Tenggara 83311, ID",
+        "score": 0.067546695,
+        "raw_content": null,
+        "id": "a9964d-19"
+      }
+    ],
+    "response_time": 3.47,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "38d9a278-67f6-498a-b87f-3b2fa8c779e0"
+  }
+}

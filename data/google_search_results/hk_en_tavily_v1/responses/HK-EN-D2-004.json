@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-004",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "How do AIA and Manulife compare on critical illness definitions and payout conditions in Hong Kong?"
+  },
+  "request": {
+    "query": "How do AIA and Manulife compare on critical illness definitions and payout conditions in Hong Kong?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:30.493226+00:00",
+  "response": {
+    "query": "How do AIA and Manulife compare on critical illness definitions and payout conditions in Hong Kong?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.10life.com/en/blog/hkfi-critical-illness-definition-standardisation",
+        "title": "【Critical Illness Definition Standardisation】The Hong Kong Federation of Insurers’ new definitions take effect — are the new standards stricter than those in the market? | 10Life",
+        "content": "1\\. The seven currently available critical illness insurance products include: AIA On Your Side Insurance Plan 2, FWD Crisis OneMaster Pro, AXA TotalAssure Critical Illness Plan, Generali LionGuardian Beyond, ManulifeIncomeGuard Critical Illness Protector, Sun Life SunWell Supreme Care and CTF LifeFamCare 198.  \n2\\. This table compares only the conditions listed and does not represent the overall coverage provided by the products. [...] The insurer’s claim requirements must meet all three criteria: typical ischaemic chest pain, electrocardiogram changes and blood markers. Of the seven products, four are more lenient in one or more areas: AXA does not require typical chest pain; FWD and Generali allow cardiac ultrasound to be used as alternative evidence when myocardial enzyme evidence cannot be obtained in specified circumstances; and the blood marker thresholds for AXA and Manulife are lower than those of the insurer. [...] Different products offered by the same insurer may have different definitions; the information listed in this article applies only to the products specifically named in the table.\n\n2\\. Full names of the products compared: AIA On Your Side Insurance Plan 2、FWDCrisis OneMaster Pro、AXA TotalAssure Critical Illness Plan、Generali LionGuardian Beyond、ManulifeIncomeGuard Critical Illness Protector、Sun Life SunWell Supreme Care、CTF LifeFamCare 198。",
+        "score": 0.58823884,
+        "raw_content": null,
+        "id": "d0492b-00"
+      },
+      {
+        "url": "https://www.shopback.sg/blog/finance/sg-early-critical-illness-plan-aia-vs-manulife-vs-ntuc-income-sg-2026-early-stage-cancer-heart-verdict",
+        "title": "Early Critical Illness Plans SG 2026: AIA vs Manulife vs NTUC Income Verdict | ShopBack Blog",
+        "content": "# Early Critical Illness Plans SG 2026: AIA vs Manulife vs NTUC Income Verdict\nVerdict. AIA Absolute Critical Cover has the widest condition list and suits family policies with juvenile and gender-specific rider needs, so compare it with the others, then buy through ShopBack before you pay, where ShopBack Cashback works like a discount, only easier than a promo code. Manulife's multi-pay early CI plan wins on multi-pay flexibility plus premium waiver on ECI diagnosis, so the policy funds itself after your first claim. [...] \n## Annual claim limits and payout caps\n- AIA Absolute Critical Cover: total across all claims capped at 200 to 300 percent of base sum assured, subject to plan version.\n- Manulife's multi-pay early CI plan: total capped at 200 to 300 percent of base sum assured, with premium waiver after first ECI claim.\n- Income's early CI plan: single-pay at ECI tier terminates on first claim; bundled CI rider extends to advanced-stage payout separately. [...] \n## Frequently asked questions\nDoes early critical illness cover early-stage breast cancer, early heart attack and angioplasty? Yes, all three plans in this comparison cover these conditions under the early-stage tier. Ductal carcinoma in situ (DCIS) of the breast is a defined early-stage condition and triggers a partial payout under AIA, Manulife and NTUC Income ECI structures.",
+        "score": 0.4696115,
+        "raw_content": null,
+        "id": "976801-01"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-launches-critical-illness-plans-incomeguard-and-incomeshield.html",
+        "title": "Manulife Launches Two New Critical Illness Plans: IncomeGuard and IncomeShield | Individuals| Manulife HK",
+        "score": 0.4508429,
+        "content": "4 If the life insured is diagnosed with a major critical illness, the IncomeGuard Critical Illness Protector will pay an additional payout equal to 100% of the major critical illness benefit (excluding any terminal bonus) and any protection restore benefit paid. [...] If the life insured is diagnosed with an early-stage critical illness and/or juvenile disease, the IncomeGuard Critical Illness Protector will pay an additional payout equal to 100% of the amount of the benefit paid for that illness and/or disease. [...] 5 Benefit payouts of up to 1,000% of the notional amount include: (1) major critical illness benefit, (2) cancer diagnosis benefit, (3) cancer continuous treatment benefit, (4) heart attack /stroke continuous care benefit, and (5) heart attack /stroke continuous treatment benefit.",
+        "raw_content": null,
+        "id": "e31824-02"
+      },
+      {
+        "url": "https://en.prnasia.com/releases/apac/manulife-hong-kong-launches-new-manuprimo-care-critical-illness-plans-offering-multiple-protection-and-market-first-cancer-flexible-payout-option-370286.shtml",
+        "title": "Manulife Hong Kong launches new ManuPrimo Care critical illness plans offering multiple protection and market-first cancer flexible payout option - PR Newswire APAC",
+        "score": 0.4115838,
+        "content": "\"The pandemic has raised awareness of health problems among Hong Kong residents, as well as the need to act early when it comes to choosing the right treatment for critical illnesses. This was highlighted in a recent Manulife survey that shows respondents look for plans that offer continuous financial support (46%) to stay protected and enjoy greater flexibility to choose between different payout choices,\" said Mr. Danny Lee, Chief Product Officer, Manulife Hong Kong and Macau. [...] \n* Total protection up to 1,000% of notional amount: Protection does not end after the insured has made a claim on major critical illness. Manulife will continue to offer coverage for ongoing treatments, relapses or new diagnoses of designated critical illnesses, and even for disability. [...] \nKey features of ManuPrimo Care / ManuPrimo Care (BestStart):\n* [Market-first] Extra protection if daily living is severely affected: Counting from at least 180 days after the diagnosis of the first major critical illness claim or after the discharge date of the stay in ICU for which a tier 2 ICU benefit has been paid, if the insured is unable to perform 2 out of the 6 \"Activities of Daily Living\" (ADL) and requires physical assistance of another person throughout the entire activity for 180 ",
+        "raw_content": null,
+        "id": "ebd99a-03"
+      },
+      {
+        "url": "https://www.aia.com.hk/en/health-and-wellness/healthy-living-with-aia/life-stages/critical-illness-comparison",
+        "title": "Critical Illness Insurance Comparison 2026: How to Choose the Right Plan | AIA Hong Kong",
+        "score": 0.41057903,
+        "content": "# Critical Illness Insurance Comparison 2026: How to Choose the Right Plan\n## 2026 Critical Illness Insurance Comparison: Why Single Coverage May Not Be Enough?\nThe purpose of multiple payout critical illness insurance is to ensure that policyholders continue to receive financial support during their long journey of fighting illness. Even if the disease recurs or a new illness is diagnosed, policyholders can still obtain additional financial assistance instead of relying only on the remaining payout from the first claim. [...] \n# How to Choose the Most Suitable Plan? Four Key Factors When Conducting a Critical Illness Insurance Plan Comparison\n## 3. Coverage for Early Diagnosis and Preventive Treatment\nTherefore, it is advisable to check whether the policy covers early-stage critical illnesses, such as angioplasty procedures or carcinoma in situ. Ideally, a comprehensive policy should include advance payout benefits, allowing policyholders to receive financial support before the condition worsens. Policyholders should also check whether early-stage payouts will reduce the basic sum insured, as this may affect the remaining protection of the policy in the long term. [...] \n## Critical Illness Insurance Comparison FAQs\nThe main function of the Voluntary Health Insurance Scheme (VHIS) is to reimburse medical and surgical expenses based on actual costs. Critical illness insurance, on the other hand, provides a lump-sum payout upon diagnosis of a specified illness. This payout can be used to cover daily living expenses and compensate for income loss caused by long-term treatment. Therefore, the two types of protection complement each other.",
+        "raw_content": null,
+        "id": "9f6843-04"
+      },
+      {
+        "url": "https://dollarbureau.com?p=9721",
+        "title": "Manulife CI FlexiCare [2026] Review: Covered Till 99!",
+        "score": 0.3879222,
+        "content": "# Manulife CI FlexiCare Review: Coverage Till 99 Years Old!\n## My Review on Manulife CI FlexiCare (Deluxe)\n### Manulife CI FlexiCare (Deluxe) vs. AIA Absolute Critical Cover\nAIA Absolute Critical Cover is known for its flexibility and comprehensive coverage.\n\nWhile the exact number of conditions covered may vary, AIA plans typically offer robust protection against a wide array of critical illnesses – 187 conditions to be exact. [...] This plan often includes features like early-stage illness coverage and the possibility of multiple claims for different illnesses, similar to the multipay structure of Singlife.\n\nAIA’s plan is designed to cater to various health issues at different stages, including mental health, making it a versatile option for many.\n\nHowever, AIA’s Absolute Critical Cover only lets you make claims 5 times instead of Manulife’s 800% and Singlife’s 900%, and it is also more expensive than these plans. [...] But the kick to AIA’s Absolute Critical Cover is that you can get some of your premiums back when your policy matures, adjusted for any claims you’ve made.\n\nIn summary, each of these plans offers unique advantages. Manulife CI FlexiCare (Deluxe) is ideal for those seeking extensive coverage across a broad range of conditions.\n\nSinglife Multipay Critical Illness is tailored for individuals who prioritise the flexibility of multiple payouts during different stages of illness.",
+        "raw_content": null,
+        "id": "d1ea23-05"
+      },
+      {
+        "url": "https://insuranceasia.com/insurance/news/manulife-unveils-plans-400-critical-illness-payouts",
+        "title": "Manulife unveils plans with up to 400% critical illness payouts | Insurance Asia",
+        "score": 0.37296185,
+        "content": "# Manulife unveils plans with up to 400% critical illness payouts\nOne of its plans covers 126 critical illnesses and conditions.\n\nManulife Singapore has introduced two new insurance options to address concerns over serious illnesses.\n\nThe Manulife Early CompleteCare (MECC) plan provides coverage for 126 critical illness conditions across all stages, whilst the Manulife EarlyCancer Protect (MECP) plan offers affordable term coverage for all stages of cancer. [...] MECC offers a full payout of the sum insured upon diagnosis of any critical illness.\n\nIt also includes features such as a Continuous Cancer Income option, which provides monthly payouts of 4% of the sum insured for up to 60 months, potentially reaching 240% of the insured amount. [...] Additionally, its Cover Me Again benefit allows up to four extra critical illness claims, totalling 400% of the sum insured, whilst its Recurring Major Critical Illness benefit provides additional coverage for specific recurring conditions, up to 200% of the sum insured.\n\nThe plan also guarantees a death benefit of at least eight times the annual premium. It covers all stages of cancer and offers a 100% payout upon diagnosis or death.",
+        "raw_content": null,
+        "id": "e3e896-06"
+      },
+      {
+        "url": "https://www.mordorintelligence.com/industry-reports/critical-illness-insurance-market",
+        "title": "Critical Illness Insurance Market Size, Share & 2032 Report",
+        "content": "# Critical Illness Insurance Market Segment Analysis\n## By Claims Payment Structure:\nHowever, higher survival rates mean that more people can recover from a first event and later experience another serious illness. Multiple-claim, buy-back, and progressive benefits are projected to grow at a 9.2% CAGR through 2032. This is the highest forecast growth rate across the reported segmentation types.\n\nAIA Hong Kong launched its On Your Side series in November 2025 with up to 10 additional claims and maximum benefits of 1,100% of the initial sum assured across 115 conditions. [...] \n# Competitive Landscape\nProduct differentiation is becoming more prominent as insurers move beyond traditional single-payout critical illness policies. In November 2025, AIA Hong Kong introduced its On Your Side Critical Illness Protection Series, with one plan offering coverage for 115 diseases, up to 10 additional claims, and maximum benefits of 1,100% of the initial sum assured. [...] In September 2025, China's National Financial Regulatory Administration issued guidance directing insurers to update critical illness definitions and develop products addressing the needs of people with pre-existing conditions and rare diseases. In August 2026, Bowtie announced the adoption of the Hong Kong Federation of Insurers' standardized critical illness definitions across new and existing policies, supporting greater consistency in policy coverage.",
+        "score": 0.3523132,
+        "raw_content": null,
+        "id": "e0eab3-07"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/122366661",
+        "title": "What are some life insurance companies in Hong Kong?-zhihu",
+        "score": 0.34831256,
+        "content": "Among these, Junsheng and Ideal Life are the most loved by mainland friends.\n\nSecond: Hong Kong AIA Insurance Company (AIA)，AIA Insurance Company has been a companion for several generations in Hong Kong, but AIA Insurance is particularly known for its health insurance products, such as AIA Tiantan Peace of Mind Insurance in Hong Kong, which is one of the best critical illness insurance products in Hong Kong and is highly favored by mainland friends. [...] Choosing a critical illness insurance policy, it is very important to pay attention to the detailed terms, as there are many types of diseases covered by critical illness insurance. The head of a Hong Kong insurance brokerage agency explains that when choosing Hong Kong critical illness insurance, there are three points that need special attention: how many types of diseases can be covered? How lenient is the claim process? Under what circumstances can compensation be made? [...] Let's take these four insurance companies as an example. The critical illness products of AIA include both anniversary bonuses and maturity bonuses. In the aforementioned case, when the insured person i",
+        "raw_content": null,
+        "id": "0cca63-08"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/promotions/promotions-happenings.html",
+        "title": "Promotions & Happenings | Manulife HK",
+        "score": 0.3414727,
+        "content": "Breakthrough the traditional critical illness benefit payout model, leading the new income concept for protection! A comprehensive coverage with an income annually from diagnosis to treatment\\!\n\nBreakthrough the traditional critical illness benefit payout model, leading the new income concept for protection! Enhance your coverage with an income annually from diagnosis to treatment \\!\n\nFor over 125 years, Manulife Hong Kong has been supporting customers at every step. [...] ^IncomeGuard Critical Illness Insurance Plan is a critical illness insurance product provided and underwritten by Manulife (International) Limited. The above provides only general information on this product for your reference only. Please download the product leaflet now or ask your Insurance/Financial Advisor for a copy which will give you more details about this product including the ‘Important Information’ showing the product risks. [...] \\These plans will provide coverage for the diagnosis of critical illnesses and subsequent treatments/specified surgeries, including the diagnosis and continuous care / treatment benefit for cancer, heart attack and stroke. “Annually” means the waiting period for claiming critical illness coverage must be at least one year, with a maximum of 10 (IncomeGuard Critical Illness Insurance Plan) / 5 (IncomeShield Critical Illness Insurance Plan) claims allowed.",
+        "raw_content": null,
+        "id": "b06f9c-09"
+      },
+      {
+        "url": "https://pdf.dfcfw.com/pdf/H3_AP201807051163523688_1.pdf?1530802993000.pdf=",
+        "title": "AIA Group Entering the online market",
+        "content": "# Term Life: A case study of the market\n- AIA seeks information in 11 different areas covering major critical illness history, previous medical records and even lifestyle questions. Most other companies pose 5-9 underwriting questions.\n- Only AIA asks lifestyle questions, such as participation in extreme sports & activities, weight, height and alcohol consumption. No other companies appear to ask these questions on their online applications. [...] \nFig 7 Online term life products: Market comparison of product features & prices\n||AIA||HSBC|FWD|BOC|China Life||\n|---|---|---|---|---|---|---|---|\n| Already has or applying for other critical illness products | No |  | No | No | No | Yes |\n| Waiting for medical examination results | No |  | No | No | No | Yes |\n| More than 2 direct relatives has cancer, stroke, heart attacked, and liver disease before age 55 | No |  | No | No | No | Yes | [...] \n| Terminal illness benefit | Yes |  | Yes | Yes, up to HK$1m | No | No |\n| Exclusions | Self-inflicted |  | Self-inflicted | Self-inflicted | Self-inflicted | Unclear from online |\n||Pre-existing conditions||Pre-existing conditions|Pre-existing conditions|Pre-existing conditions|information||\n| AIDS & HIV |\n| Congenital condition |",
+        "score": 0.33796784,
+        "raw_content": null,
+        "id": "a7cdbb-10"
+      },
+      {
+        "url": "https://www.10life.com/en/media/hkfi-critical-illness-definition-standardisation",
+        "title": "Hong Kong's new critical illness definitions set a floor, not a higher bar ...",
+        "content": "Several claim conditions in leading policies are already looser than the HKFI standard; on cancer and angioplasty the standard is stricter than the market",
+        "score": 0.33176893,
+        "raw_content": null,
+        "id": "99be95-11"
+      },
+      {
+        "url": "https://www.manulife.com/ph/whats-new/insights/does-health-insurance-cover-critical-illnesses-like-cancer-heart-attack-and-stroke.html",
+        "title": "Does Health Insurance Cover Critical Illnesses Like Cancer, Heart Attack and Stroke? | Manulife | Philippines",
+        "score": 0.26607114,
+        "content": "# Critical illnesses you should be aware of (cancer, heart attack, and stroke)\n## What is considered a critical illness?\nA critical illness generally refers to a serious health condition that is life-threatening, may require extensive medical treatment, and can significantly affect daily functioning. Common examples often include cancer, heart attack, stroke, kidney failure, and major organ failure. Insurance providers can differ on what they consider as a critical illness, depending on the conditions they cover. [...] \n## What is critical illness insurance?\nCritical illness insurance  is a type of coverage designed to provide financial support if you are diagnosed with a serious medical condition defined in the policy, such as cancer, heart attack, or stroke. Instead of reimbursing medical bills, it typically pays a lump-sum cash benefit upon diagnosis of a covered critical illness. This payout can be used at your discretion, whether for medical expenses, recovery-related costs, or everyday living needs during treatment. [...] \n## How do I receive my benefit from critical illness insurance?\nHow you receive your benefits and the amount paid depend on the specific terms outlined in your policy contract. Some policies may provide a fixed lump-sum payout upon diagnosis of a covered critical illness, while others may structure benefits based on hospitalization or vary the amount depending on the type and severity of the illness defined in the policy.",
+        "raw_content": null,
+        "id": "1d1720-12"
+      },
+      {
+        "url": "https://10life.com/en/blog/Trending-Multiple-Critical-Illness-Insurance-Comparison-AIA-vs-Manulife-vs-Prudential",
+        "title": "Compare the best-selling multiple critical illness insurance from AIA, Manulife, and Prudential | 10Life",
+        "score": 0.25423113,
+        "content": "10Life\n\nInsurance Products  How to choose insurance?  About 10Life \n\nEnglish  繁體中文\n\n  3705 1599\n\n10Life\n\n Well Being\n* Travel InsurancePopular\n* Home Insurance\n* Fire Insurance (Building structure)\n* Domestic Helper Insurance\n* Pet Insurance\n* Personal Accident Insurance\n* Oversea Study Insurance\nSavings & Retirement\n* Short Term Savings (< 5-Year Target Period)Popular\n* Long Term Savings\n* QDAPPopular\n* Immediate Annuityfor Retirees [...] \n* VHISPopular & Tax Deductible\n* Medical Insurance\n* Outpatient Medical Insurance\nCritical Illness\n* Term Critical Illness Insurance\n* Whole Life Critical Illness Insurance\n* Term Cancer Insurance\n* Term Life ProtectionPopular\n* Whole Life Protection [...] \n5-Star Insurance Awards\n\n10Life appraises 5-star insurance products and companies, being the highest rating in respective categories in a fair and transparent manner.\n\n 10Life Scoring Methodology\n\nExplore on Your Own\n\nCompare By Category\n\nMedical, critical illness, savings and more — compare side by side\n\nChoose By Life Stage\n\nSee which stage you're at right now\n\nAI Smart Match Travel Insurance\n\nGet plans matched to your trip in 1 minute\n\n Insurance Tools",
+        "raw_content": null,
+        "id": "373d42-13"
+      },
+      {
+        "url": "https://www.10life.com/en/blog/decoding-critical-illness-cover-stroke-coverage-terms-things-to-watch-out-for",
+        "title": "【Decoding Critical Illness Cover】Stroke Coverage Terms",
+        "content": "Will a diagnosed stroke be paid? 10Life explains critical illness stroke claim conditions, the HKFI's new definition, cover for mild and recurrent strokes,",
+        "score": 0.23952718,
+        "raw_content": null,
+        "id": "826243-14"
+      },
+      {
+        "url": "https://www.consumer.org.hk/f/initiative_detail/301160/Medical_Insurance_Report_Final_v2.pdf",
+        "title": "Creating Sustainable Value for Private Health Insurance Market in Hong Kong",
+        "content": "the form of a fixed amount of benefits per day during the period of hospitalisation, which may not be related to in-patient cost; and (d) critical illness insurance offering a lump-sum payment to policyholders upon confirmation of critical illness found on a pre-defined list, which may be unrelated to treatment cost.30 Overview of PHI Industry According to the THSR-63, approximately 3.26 million people were entitled to medical benefits provided by employers/companies31 or covered by medical [...] The 18 PHI policies are listed as follows:44  AIA Super Good Health Medical Plan 2  AXA FirstCare Medical Insurance  AXA Smart Medical Insurance  AXA SmartCare Executive  Blue Cross Super Medical Insurance  BOC Medical Comprehensive Protection Plan  Bupa Care HealthNet  Bupa CarePro  Chubb HealthProtector Hospital & Surgical Plan 42 Plans of the following natures: private ward and critical illness were not selected as they were not within the scope of this Study. [...] There was a gap between consumer expectations of coverage and benefit amount and the indemnity that they were actually entitled to and received. Further study on policy terms and conditions revealed that insurance companies used different methods to limit their liabilities to avoid payout obligation or limit payout amounts.",
+        "score": 0.22815649,
+        "raw_content": null,
+        "id": "f3b375-15"
+      },
+      {
+        "url": "https://www.shopback.sg/blog/finance/sg-aviva-vs-aia-vs-great-eastern-critical-illness-2026",
+        "title": "Aviva vs AIA vs Great Eastern Critical Illness Cover Singapore 2026 | ShopBack Blog",
+        "content": "# Aviva vs AIA vs Great Eastern Critical Illness Cover Singapore 2026\n## What \"critical illness\" actually means in a 2026 Singapore policy\nCI cover pays a lump sum on diagnosis of one of the covered conditions, subject to the definition being met and the survival period elapsed. The LIA 2019 framework defines 37 advanced-stage critical illnesses, including major cancer, heart attack of specified severity, stroke with permanent neurological deficit, kidney failure, coronary artery bypass surgery, major organ transplant, and paralysis. [...] \n## Frequently asked questions\n### What is the average CI claim size in Singapore?\nSingapore Cancer Registry data shows cancer is the leading cause of death at 28.8% of all deaths in 2022, driving most CI claim volume.\n\n### Do Singlife, AIA, and Great Eastern all use the same CI definitions?\n\nYes for the 37 advanced-stage LIA-defined conditions, effective for policies from 26 August 2020. All three insurers use identical wording for the advanced-stage LIA definitions. [...] Early-stage and intermediate-stage definitions differ between insurers, so multi-pay plan comparison requires reading each product's benefit table carefully. The LIA framework is the industry standard; MAS regulates disclosure of definitions and requires like-for-like comparison to be possible on the advanced-stage layer.",
+        "score": 0.20705435,
+        "raw_content": null,
+        "id": "0dd762-16"
+      },
+      {
+        "url": "https://www.bernsteinresearch.com/CMSObjectBR/Files/Recruiting/Life%20Industry%20Primer%20-%202023.pdf",
+        "title": "Life Insurance Primer - 2023 Edition",
+        "content": "• Critical Illness: The coverage, also known as dread disease insurance, provides a lump-sum cash payment if the policyholder gets diagnosed with a specific disease, most commonly cancer. Policies may also pay benefits in the event of a heart attack or stroke. [...] With serious illnesses, the vast majority of medical expenses will be covered by major medical insurance, so the critical illness policy is typically used to cover nonmedical costs associated with treatment such as rehabilitation, home modifications/care, childcare, and/ or transportation. About 40% of midsize and large companies offer critical illness coverage, according to Towers Watson, and policies may also be offered on a standalone basis or as an optional rider on a life insurance policy. [...] The exception is insurers that have received approval for independent representative offices (notably AIA). While we don’t expect China to move the earnings needle for any U.S. insurers near-term, the long-term opportunity remains substantial. Hong Kong also represents a sizable insurance market, and another access point for China, but without foreign ownership caps. HK’s protection insurance market is dominated by AIA, Prudential UK, and Manulife, and we see little opportunity for U.S.",
+        "score": 0.1786691,
+        "raw_content": null,
+        "id": "9ed6f9-17"
+      },
+      {
+        "url": "https://www.fwd.com/files/v3/assets/blt7159ee3244a0ea01/blt9eea18ebcf165b63/685c01b912948f7455752139/FWD_Group_Holdings_Limited_Prospectus.pdf",
+        "title": "FWD_Group_Holdings_Limited_Prospectus.pdf",
+        "content": "# 富 衛 集 團 有 限 公 司\n## BUSINESS\nmanager Apollo; \n\n– 306 – • in Hong Kong, we introduced Crisis USupporter and Crisis USupporter Pro in 2023, which offer comprehensive critical illness protection, with additional payout for critical illnesses diagnosed after experiencing designated crises and medically necessary infertility treatment due to such crises. [...] • in Hong Kong, we introduced Crisis EasyGo in 2024 to reduce the protection gap by allowing customers with certain medical histories to purchase critical illness cover.",
+        "score": 0.16532344,
+        "raw_content": null,
+        "id": "578c95-18"
+      },
+      {
+        "url": "https://www.prudentialplc.com/content/dam/prudential-plc/about-us/our-strategy/our-markets/prudential-plc-ar-2024.pdf.coredownload.inline.pdf",
+        "title": "Annual Report 2024 - Prudential Plc",
+        "content": "# CSM is presented gross of tax and so this is to allow for tax on the future profits contained in the CSM.\nPrior to joining Prudential, he was Manulife Asia’s Chief Financial Officer for five years, responsible for Finance, Strategy and Business Development across 10 Asian markets. Prior to this, he was Aviva Asia's Regional Chief Financial Officer based in Singapore and held senior finance roles for seven years with AIA in Hong Kong, Thailand and Korea. [...] Health and protection – Shareholder- backed participating critical illness contracts Shareholder-backed participating critical illness contracts are written by the Group’s Hong Kong business. These products combine critical illness and death benefits with a savings element. These are whole life products and have regular premium payments with a limited payment term.\nShareholder-backed participating critical illness contracts are measured under the VFA. [...] Health new business profit New business profit from health products, which typically are annually renewable and would involve diagnosis and treatment from licensed physicians/medical facilities. Critical illness products paying lump sum benefits are not in scope.\nHealth products Health products comprise health and personal accident insurance products, which provide morbidity or sickness benefits and include health, disability, critical illness and accident coverage.",
+        "score": 0.16518871,
+        "raw_content": null,
+        "id": "307e97-19"
+      }
+    ],
+    "response_time": 3.59,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "ece8857b-1457-4526-83a5-06e9692f4f4d"
+  }
+}

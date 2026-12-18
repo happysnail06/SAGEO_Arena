@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D1-003",
+    "market": "Hong Kong",
+    "dimension": "D1",
+    "dimension_name": "Organic recommendation",
+    "language": "English",
+    "prompt": "Which insurer offers the best term life insurance in Hong Kong for someone looking for affordable family protection?"
+  },
+  "request": {
+    "query": "Which insurer offers the best term life insurance in Hong Kong for someone looking for affordable family protection?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:03.335140+00:00",
+  "response": {
+    "query": "Which insurer offers the best term life insurance in Hong Kong for someone looking for affordable family protection?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://alea.care/blog/best-term-life-insurance-in-hong-kong-in-2026",
+        "title": "Best Term Life Insurance in Hong Kong: 4 Plans Compared (2026)",
+        "score": 0.7241881,
+        "content": "# Best Term Life Insurance in Hong Kong in 2026\n## Best insurers for term life insurance\nLet us take this burden off your shoulders so you can save time and money.\n\nYou may also want to check out our recommendations of whole life plans here.\n\nChubb Logo\n\nChubb Insurance\n\nMULTI-SELECT TERM\n\nPrice: $$\n\nChubb has earned excellent reputation with their affordable and easy options for term life protection. Even better, it comes with guaranteed renewals.\n\nCompetitve pricing\n\nEasy application process\n\nGood customer service\n\nRequires original signed forms [...] Price: $\n\nWe have picked Liberty Insurance's proLife Series term protection as one of the most flexible and affordable term life products.\n\nFree terminal illness protection\n\n50% prepayment upon terminal illness\n\nEasy application\n\nRequires original signed forms\n\nExtensive financial needs analysis required\n\nPacific Life Logo\n\nThe Pacific Life Assurance Co., Ltd.\n\nALWAYS TERM\n\nPrice: $ [...] \n\nPacific Life has quite some great term life options in stock for you who prioritize the costs, especially if you start with them when young.\n\nAffordable\n\nFree accidental dismemberment benefit\n\n50% advance benefit upon critical terminal illness diagnosis\n\nStrict underwriting\n\nRequires original signed forms\n\nExtensive financial needs analysis required",
+        "raw_content": null,
+        "id": "cf966b-00"
+      },
+      {
+        "url": "https://www.healthhk101.com/term-life-insurance-comparison-en",
+        "title": "Term Life Insurance Comparison 2026: Premium and Coverage Breakdown of 5 Popular Insurers",
+        "score": 0.61306286,
+        "content": "# Term Life Insurance Comparison 2026: Premium and Coverage Breakdown of 5 Popular Insurers\n## 5 Popular Term Life Insurance Providers Compared\n### 1. Bowtie (Bowtie Term Life)\nAs Hong Kong’s flagship licensed virtual insurer, Bowtie operates on a direct-to-consumer digital infrastructure.\n- Underwriting & Acquisition: 100% online application with simplified medical screening.\n- Premium Structure: 1-year annually renewable. Premiums adjust incrementally each year based on attained age.\n- Renewal Terms: Guaranteed renewable up to age 100, which is among the highest renewal limits in the market. [...] \n- Non-Medical Limit: Very generous, offering up to HK$8,000,000 for applicants under age 45 without requiring physical check-ups or bodily fluid analyses.\n- Key Strengths: Zero commission loading yields rock-bottom rates for young adults; extreme transparency; zero agent pressure. [...] \n### 5. Prudential (Prudential Term Life Assurance)\nA longstanding leader in the local life market, Prudential’s term portfolio targets multi-generational family protection and institutional risk-transfer needs.\n- Underwriting & Acquisition: Primarily conducted through financial consultants and brokers.\n- Premium Structure: Multi-year level terms (10, 20 years) or term-to-specified-age.\n- Renewal Terms: Guaranteed renewable with level blocks across the active working lifespan.",
+        "raw_content": null,
+        "id": "979a88-01"
+      },
+      {
+        "url": "https://www.pacificprime.com/blog?p=19351",
+        "title": "The Best Life Insurance in Hong Kong in 2026",
+        "score": 0.58444905,
+        "content": "Pacific Prime's Blog\n\nImage of Hong Kong Island Skyline Beneath A Clear Blue Daytime Sky with text overlay of \n\nVeerabhatr Sriyananda in Health, Insurance\n\n0 Comments\n\n# The Best Life Insurance in Hong Kong in 2026\n\nThe best life insurance policies in Hong Kong in 2026 come from top insurance providers like AIA, Ping An, and AXA. Their comprehensive life insurance policies can protect your loved ones and provide financial security for your family. [...] \n## Best Life Insurance Providers in Hong Kong in 2026\n### AIA Life Insurance in Hong Kong\nAIA is one of the largest pan-Asian insurance groups and provides a variety of insurance solutions to its members in Hong Kong, including life insurance. They offer both term life and whole life insurance plans. \n\nHere is a list of their life insurance products:\n* Bonus Power Plan 2 (Enhanced Protection)\n* Serene Life / Serene Life (Annual Dividends)\n* Admire Life 2\n* EasyGuard Term Life Plan\n* Wisdom Term Life Plan [...] \n### Ping An Life Insurance in Hong Kong\nYou can expect specialized information and expertise about life insurance in Hong Kong from Ping An Life due to its large local presence in Hong Kong and China. \n\n### AXA Life Insurance in Hong Kong\n\nAXA Hong Kong provides life insurance products through a variety of whole life and term life policies. Their life insurance plans are designed to protect against the unexpected and provide financial support and peace of mind for the policyholder’s beneficiaries.",
+        "raw_content": null,
+        "id": "ede9b8-02"
+      },
+      {
+        "url": "https://www.sunlife.com.hk/en/life-moments/getting-married/what-is-term-life-insurance",
+        "title": "What is Term Life Insurance? - Sunlife",
+        "content": "Discover how term life insurance offers affordable, flexible protection for your loved ones ... © 2026 Sun Life Hong Kong Limited",
+        "score": 0.581719,
+        "raw_content": null,
+        "id": "ae88ae-03"
+      },
+      {
+        "url": "https://expatjobboard.com/resources/location/hong-kong/life-insurance-hong-kong",
+        "title": "Life Insurance Hong Kong 2027: Term vs… — ExpatJobBoard",
+        "content": "Living in Hong Kong\n\n# Life Insurance Hong Kong 2027: Term vs Whole Life, Costs & Expat Rules\n\nKenji Farre\n\nKenji Farre, Director · Nov 23, 2026 · 6 min read\n\nLife Insurance Hong Kong 2027: Term vs Whole Life, Costs & Expat Rules\n\nFor most expats in Hong Kong, term life insurance is the cheapest way to protect a family: a non-smoking 35-year-old man pays about HK$53 a month for HK$1 million of cover with Bowtie, or about HK$1,240 to HK$1,350 a year with AIA. [...] \n## How Much Does Term Life Insurance Cost in Hong Kong?\nTerm life is cheap when you're young and healthy. These are published rates for HK$1 million of cover for non-smokers.\n| Insurer and plan | Age 30 | Age 35 | Age 40 |\n|---|---|---|---|\n| Bowtie Term Life, male (monthly) | HK$38 | HK$53 | HK$68 |\n| Bowtie Term Life, female (monthly) | HK$29 | HK$40 | HK$48 |\n| AIA Wisdom Term, male (annual) | HK$1,090 | HK$1,350 | HK$1,840 | [...] \nSource: Bowtie Term Life premium schedule; AIA premium tables. Bowtie's rates exclude the Insurance Authority levy. AIA's renewal premiums are not guaranteed.\n\nPrices rise with age: Bowtie's rate for a 45-year-old man is HK$108 a month, about three times the age-30 rate. FWD's MyTerm Plus offers cover from HK$200,000 to HK$8 million, and Zurich advertises HK$3 million of cover for a young non-smoker at under HK$5.40 a day.",
+        "score": 0.58100593,
+        "raw_content": null,
+        "id": "2ab15d-04"
+      },
+      {
+        "url": "https://www.hsbc.com.hk/insurance/products/life/family-protector",
+        "title": "HSBC Family Protector | Term Life Insurance - HSBC HK",
+        "content": "# Give yourself and your family the best\nDon't let the unexpected leave you unprepared. Family Protector consists of term life protection and your choice of cover from critical illness to hospital cash.\n## Key benefits\n\n## Special offer – Enjoy 33% off online with 'TERM4M'\n- Apply online with the promo code ‘TERM4M’ to enjoy a 4-month first-year premium waiver. T&Cs apply (PDF).\n- Healthpass members can enjoy a 5-month waiver on their first-year premium, T&Cs apply (PDF). [...] \n# Enhance your cover with additional benefits\n| Select up to 4 additional benefits to extend coverage for your health or protect your children. |  |  |  |\n|---|---|---|---|\n| Child protection | HKD500,000 death benefit, HKD500,000 cancer benefit payable upon a cancer diagnosis, and a hospital cash benefit of HKD400 a day per any one period of the covered disability\\[@disabilitydefinition] for each of the insured's children\\[@childrendefinition] (including any they may have in the future). | For just HKD3.26 / day | Child protection policy [...] \n| Select up to 4 additional benefits to extend coverage for your health or protect your children. |  |\n|---|---|\n| From | From HKD2.72 / day\\[@hospitalcashbenefitillustrativeexample] for daily hospital cash payments of HKD1,600 |\n| Policy documents | Hospital cash benefit policy provisions (PDF, 258KB) |\n| Additional benefits | Child protection |",
+        "score": 0.5798763,
+        "raw_content": null,
+        "id": "94e743-05"
+      },
+      {
+        "url": "https://www.navigator-insurance.com/insurance/life/term-life",
+        "title": "Term Life - Navigator Insurance",
+        "score": 0.5719459,
+        "content": "# Term Life Insurance\nIn Hong Kong’s high-cost living environment, term life insurance is a practical solution for young professionals and families who want peace of mind without hefty premiums. It’s particularly useful for replacing lost income, covering debts, or supporting dependents. With flexible terms and lower costs compared to permanent policies, term life insurance is a smart way to ensure your family’s financial security during the years they need it most. [...] \n## Term Life Insurance Insights\n### Affordability and Simplicity\nTerm Life Insurance is one of the most cost-effective life insurance options in Hong Kong. It offers pure protection without the added complexity of savings or investment components, making it an ideal choice for individuals or families on a budget who want straightforward coverage. [...] \n## Latest News & Articles\n### Browse through our library for related Insurance documents.\n### Safeguarding CNY Family Rituals in Hong Kong\n\n### Navigator Weekly News Update: Week 3, February 2026\n\n### Health Insurance Hong Kong 2026: Smart Family Moves\n\n### Travel Insurance Hong Kong: SME Risks\n\n### Hong Kong Medical Costs Are Climbing in 2026\n\n### Why Norovirus Food Poisoning in Hong Kong Hotels Makes Health Insurance Essential\n\nResource Center\n\nCompany\n\nContact",
+        "raw_content": null,
+        "id": "e2a356-06"
+      },
+      {
+        "url": "https://giraffy.com/hk/en/insurance/life-insurance",
+        "title": "Best Life Insurance Companies in Hong Kong | Giraffy",
+        "score": 0.55588734,
+        "content": "# FWD Life Insurance HK FWD Hong Kong\nLife insurance in Hong Kong is available from 1 insurer across term life, whole-of-life and decreasing-cover products designed to protect mortgage and family obligations. Compare the guaranteed premiums and sum assured for the full policy term — some plans offer fixed premiums while others increase with age, making early lock-in significantly cheaper.\n\nCompare the top 11 Hong Kong life insurance providers, with premiums from HK$150 /month. [...] Large life insurers dominate: AIA HK, HSBC Life HK, Manulife HK, Sun Life HK, Hang Seng Life, AXA Hong Kong, FWD Hong Kong and Zurich Hong Kong. Term life offers high cover for a low premium over a fixed term, while whole-life, endowment and investment-linked policies combine protection with a savings or investment element. Bancassurance through the major banks is a big distribution channel alongside tied agents. [...] Family protection — a death benefit replaces lost income and settles debts for dependants.\n\nAffordable term cover — pure term policies provide large sums assured at low cost.\n\nCash-value options — whole-life and endowment plans build a surrender value over time.\n\nEstate planning — proceeds can provide liquidity and pass efficiently to beneficiaries.\n\nOptional riders — critical illness, accident and waiver-of-premium riders can extend protection cost-effectively.",
+        "raw_content": null,
+        "id": "a7e980-07"
+      },
+      {
+        "url": "https://www.fwd.com.hk/en/blog/protection/best-life-insurance-in-hong-kong-how-to-compare-and-choose",
+        "title": "Best Life Insurance in Hong Kong: How to Compare & Choose",
+        "content": "# How to Compare Life Insurance: 7 Factors That Matter\n## 1. Type of coverage and term length\nFirst, decide whether you need temporary, high-value protection or lifelong cover with savings. A term plan is usually the most cost-effective way to protect a mortgage or your children's growing-up years, while a whole life plan supports lifelong and legacy goals. FWD's term life plan, MyTerm Plus2, is a pure term life product with zero savings element, so almost all of your premium goes toward protection for high cost-effectiveness. [...] \n\n## 2. Sum insured (coverage amount)\nCheck the minimum and maximum sum insured available and whether the coverage is sufficient to clear your debts and support your dependants. Higher limits give you room to protect a family fully under one plan. MyTerm Plus2 offers a total compensation amount of up to HK$24 million3, one of the highest online term life limits in the market. [...] \n# Why Consider FWD MyTerm Plus?\nFWD's MyTerm Plus Term Life Insurance Plan (MyTerm Plus)2 is a pure term life insurance. It offers coverage of up to HK$8 million6, with a total compensation amount of up to HK$24 million3. It provides flexible renewal options of yearly; or 10-year, allowing you to make decisions based on your mortgage repayment period or other protection needs. During the 10-year renewal term, the premium rate remains level and guaranteed not to change7.",
+        "score": 0.50128937,
+        "raw_content": null,
+        "id": "b436c7-08"
+      },
+      {
+        "url": "https://www.pacificprime.com/blog/term-life-insurance-hong-kong.html",
+        "title": "Term Life Insurance Hong Kong Explained",
+        "score": 0.4913568,
+        "content": "# Term Life Insurance Hong Kong Explained\n## Top Term Life Insurance Providers in Hong Kong\n### AXA Life Insurance in Hong Kong\nWith the protection of these term life policies, if the insured dies while in term, a benefit equal to the sum insured will be paid to the designated beneficiaries. Both of these term policies provide 1, 5, and 10-year term lengths to choose from, with the option to renew up to the age of 75. [...] In addition to these policies, AXA Hong Kong offers a range of optional supplemental insurance coverage like major illness protection, accident, and disability. Premiums will be adjusted at the end of every term if the policy is renewed.\n\n### AIA Life Insurance in Hong Kong\n\nAIA is one of the largest pan-Asian insurance groups on the market today and provides term life insurance products to their members through their EasyGuard Term Life Plan and Wisdom Term Life Plan. [...] The Wisdom Term Life Plan provides valuable protection while offering more customized options for policyholders. It has three different renewal options (1 year, 5 years, and 20 years), and the plan is available as a basic plan or an add-on plan for additional coverage.",
+        "raw_content": null,
+        "id": "23c4e9-09"
+      },
+      {
+        "url": "https://alea.care/blog/best-whole-life-insurance-in-hong-kong-in-2026",
+        "title": "(2026) Best Whole Life Insurance Plans in Hong Kong | Alea",
+        "score": 0.4656001,
+        "content": "# Best Whole Life Insurance in Hong Kong in 2026\n## Best insurers for whole life insurance\nOur experts at Alea know all insurance products by heart and are here to recommend some top insurers for whole life insurance with the best costs, coverage, customer experience, claim process and additional features.\n\nHere is the digest with the ins and outs of each insurer.\n\nShortcut here if you also want to browse for our recommendations of term life plans.\n\nAXA\n\nFORTUNE PROTECTOR\n\nPrice: $$\n\nAXA's Fortune Protector provides life protection with guaranteed cash values up to age 100. [...] \n## Which life insurance is best for young families in Hong Kong?\n- Cover amount: about 10 to 15 times your annual income, or at least the amount of your mortgage and loans.\n- Who to insure first: the parent or parents whose income the family relies on.\n- Split approach: many people combine a critical illness policy for themselves with a life policy for their family.\n- Timing: buy while you are young and healthy to lock in a lower premium before any health condition leads to exclusions. [...] \n## The bottom line\n### How do life insurance premiums compare between insurers in Hong Kong?\nThere is no public price list: each insurer sets your premium after underwriting, based on your age, gender, health, smoking habits, lifestyle, family medical history and the cover you need. The four whole life plans above sit in the same price band, with Chubb standing out in our review for the most competitive pricing, and whole life premiums can be four or more times those of term life.",
+        "raw_content": null,
+        "id": "4ab990-10"
+      },
+      {
+        "url": "https://www.nerdwallet.com/insurance/life/best-term-life-insurance",
+        "title": "5 Best Term Life Insurance Companies in 2026 | NerdWallet Rankings - NerdWallet",
+        "content": "# Key takeaways\n- Guardian has coverage for certain health conditions and affordable rates while New York Life offers term policies you can renew annually.\n- Consider USAA if you’re a veteran or an active-duty military member.\n- Thrivent stands out for its convertible term life insurance policies, and Northwestern Mutual scores points for customer experience. [...] \n# Best for health conditions: Guardian\nMale\n\n$31/month\n\nFemale\n\n$26/month\n\nWhy this insurer made the list: Guardian offers a range of term lengths at affordable rates, and opens its coverage to applicants living with HIV — a condition that can make it hard to find life insurance.\n\nFinancial strength rating\n\nExceptional\n\nOnline purchase options\n\nQuote online only\n\nNAIC complaints\n\nFewer than expected\n\nPolicies offered\n\nTerm & permanent [...] \n\n### About Guardian's term life insurance\n\nGuardian is our best life insurer overall for 2026, thanks to its accessibility, relatively low complaint rate and exceptional financial strength. Its affordable rates also secured Guardian a spot on our list of the cheapest life insurance companies.\n\nPolicy name: Guardian Level Term.\n\nCoverage amount: $100,000 to $5 million.\n\nAge eligibility: 18 to 75.\n\n⌛Term lengths available: 1, 10, 15, 20 or 30 years.\n\nRiders:",
+        "score": 0.41199777,
+        "raw_content": null,
+        "id": "f6048d-11"
+      },
+      {
+        "url": "https://www.chubb.com/hk-en/personal/term-life-insurance.html",
+        "title": "Term Life Insurance | Chubb Life",
+        "content": "A renewable and convertible form of term insurance plan, providing life protection with multiple plan terms at affordable premiums.\n\nProviding fundamental protection at different stages of life. At an affordable premium, you can enjoy a term life insurance plan with guaranteed renewal and the conversion privilege option. [...] High protection coverage for your beloved family at affordable premium. During the selected Guaranteed Premium Term, premium amounts are guaranteed, allowing you to pursue your life aspirations with a substantial protection to secure the finances for your beloved family.\n\nThe above information is intended to be a general summary for reference only and does not form part of the policy. You should refer to the Product Brochure for further details. [...] For exact terms, conditions and exclusions, please refer to the policy provisions. The above information shall not be construed as an offer to sell or solicitation to buy or provision of any of our products outside Hong Kong. For further information, please contact your Chubb Life Hong Kong Insurance Consultant or call our Customer Service Center Hotline at (852)2894 9833.",
+        "score": 0.3819109,
+        "raw_content": null,
+        "id": "186607-12"
+      },
+      {
+        "url": "https://alea.care/blog/term-life-insurance-in-hong-kong-what-to-know-before-buying",
+        "title": "The Ultimate Guide to Term Life Insurance in Hong Kong | Compare",
+        "content": "# Term Life Insurance in Hong Kong: What to Know Before Buying\n## What types of term life insurance are there?\n- Yearly (annual) renewable term: a 1-year term that you renew every year, with the premium recalculated at each renewal as you get older. For example, Chubb's Multi-Select Term offers a 1-year plan term renewable up to age 100. [...] \n- Fixed terms of 5 to 30 years: the premium usually stays level for the whole term, then rises if you renew for another term. The same Chubb plan offers terms of 5, 10, 15, 20 and 25 years, guaranteed renewable at the end of each term up to age 85, as long as you keep paying the premium. [...] \nPremium rates are not always guaranteed: Chubb, for example, states that the premium rates of Multi-Select Term are not guaranteed and can be reviewed. Before you buy, check the maximum renewal age, the conversion deadline and how the premium changes at renewal in the product brochure.\n\n## Do I need term life insurance?\n\nYour insurance needs always depend on your life planning, whether you are starting a family, buying a property, preparing for retirement or looking to protect your business.",
+        "score": 0.37937838,
+        "raw_content": null,
+        "id": "c92299-13"
+      },
+      {
+        "url": "https://www.cbsnews.com/moneywatch/insurance/term-life-insurance",
+        "title": "Best term life insurance companies of 2026: Compare coverage and costs - CBS News",
+        "content": "# Best term life insurance companies of 2026: Compare coverage and costs\n## Best term life insurance companies of 2026\nBecause life insurance premiums depend heavily on individual underwriting, the company reviews below focus on coverage features rather than assigning an average monthly cost to each insurer. The pricing section provides a consistent example of how premiums can vary based on age and sex.\n\n### Banner Life: Best for long-term coverage\n\nBest for: Those who want affordable term life insurance with a wider selection of coverage periods.\n\nKey details [...] Find out more about Banner's coverage options now.\n\n### Pacific Life: Best for converting to permanent coverage\n\nBest for: Buyers who want affordable temporary protection but may need permanent life insurance later.\n\nKey details [...] That feature may be particularly useful for someone who initially needs affordable income replacement but later decides that lifelong coverage is appropriate for estate planning or supporting a dependent. Pacific Life also offers permanent insurance products, providing more options than term-focused companies.\n\nPros\n- Multiple term lengths\n- Conversion options without new medical underwriting\n- Broad permanent life insurance product lineup\n- Accelerated death benefit features\nCons",
+        "score": 0.375821,
+        "raw_content": null,
+        "id": "4650ea-14"
+      },
+      {
+        "url": "https://www.trustedunion.com",
+        "title": "https://www.trustedunion.com/",
+        "score": 0.353763,
+        "content": "# TRUSTED UNION INSURANCE PRODUCTS\nGet a Quick Quote\n\n#### Term Life Insurance\n\nTerm life insurance is a great option for those who see the need for life insurance but are looking for a more affordable option.\n\nGet a Quick Quote\n\n#### Professional Indemnity Insurance\n\nIf you’re interested in learning more about how Professional Indemnity Insurance in Hong Kong.\n\n[Get a Quick Quote](",
+        "raw_content": null,
+        "id": "2fcc28-15"
+      },
+      {
+        "url": "https://feld-insurance.com/best-term-life-insurance-no-medical-exam",
+        "title": "Best No-Exam Term Life Insurance 2026 | Fast Quotes",
+        "score": 0.3280987,
+        "content": "# A Guide to Life Insurance Without a Medical Exam\n## Key Takeaways\n* Match the Policy to Your Personal Needs: The right choice depends on your specific circumstances. Evaluate how much coverage your family requires and compare that to the limits of no-exam policies to ensure you’re getting adequate protection for your future. [...] \n## Types of No-Exam Life Insurance Policies\nWhen you start looking into no-exam policies, you’ll find a few different types, each designed for specific needs. It’s not a one-size-fits-all situation, and understanding the differences is key to finding the right fit for your family. Some policies offer a quick approval process by using your health data, while others provide coverage with almost no questions asked, though they come with their own set of rules. [...] \n### Simplified Issue Life Insurance\nThis trade-off between convenience, cost, and coverage amount is something we can help you evaluate to ensure you get the protection your family truly needs.\n\n### Guaranteed Issue Life Insurance\n\nGuaranteed issue life insurance is exactly what it sounds like: your approval is virtually guaranteed. With these policies, you won’t have to answer any health questions or take a medical exam.",
+        "raw_content": null,
+        "id": "6ae7b8-16"
+      },
+      {
+        "url": "https://www.life.hsbc.com/-/media/life/pdfs/260128-hsbc-life-leading-life-insurer-in-asia-pacific-en.pdf?sc_lang=",
+        "title": "HSBC Life - Leading life insurer in Asia Pacific",
+        "score": 0.30611205,
+        "content": "# HSBC Life\n## Regional leadership in Asia Pacific\n#### Hong Kong and Macau\n\nHSBC Life holds no.1 market share² in Hong Kong (in terms of New Business Premiums). Armed with our strong foundation, heritage and financial security, we are the most recommended life partner of our customers<sup>3</sup>. [...] \n1. Asia Insurance Review:  International insurer means an insurance company operating in more than one market in Asia (e.g. AIA, Prudential, Manulife, FWD, SunLife).\n2. According to the provisional statistics of the Hong Kong insurance industry released by the Insurance Authority, HSBC Life continued to rank first in Hong Kong for individual life New Business Premiums from 2022 to 2025Q1. [...] \n3. Source: HSBC Life Hong Kong 1H 2022 Strategic Net Promoter Scores report\n4. Information is extracted from the Provisional Statistics on Hong Kong Long Term Insurance Business (January 2024 to March 2024), issued by the Insurance Authority of the Hong Kong SAR. The market share refers to the comparison of the total of New Business Premiums with other insurers under Direct New Business of Individual Business of bank channel in January 2024 to March 2024.",
+        "raw_content": null,
+        "id": "326732-17"
+      },
+      {
+        "url": "https://www.life.hsbc.com/-/media/life/pdfs/260331-hsbc-life-leading-life-insurer-in-asia-pacific-en.pdf",
+        "title": "https://www.life.hsbc.com/-/media/life/pdfs/260331-hsbc-life-leading-life-insurer-in-asia-pacific-en.pdf",
+        "score": 0.29675615,
+        "content": "In 2025, we provided USD450m in life insurance coverage to a single family for legacy planning under our bespoke Universal Life plan.\nHSBC Life is a leading life insurer in Asia1. Our robust strengths and championship in the markets of Hong Kong, Macau, mainland China, and Singapore have propelled us to a leading position in the region. 1. [...] Asia Insurance Review:  International insurer means an insurance company operating in more than one market in Asia (e.g. AIA, Prudential, Manulife, FWD, SunLife).\n2.\nAccording to the provisional statistics of the Hong Kong insurance industry released by the Insurance Authority, HSBC Life continued to rank first in Hong Kong for individual life New Business Premiums from 2022 to 20251H.\n3.\nSource: HSBC Life Hong Kong 1H 2022 Strategic Net Promoter Scores report 4.",
+        "raw_content": null,
+        "id": "ab2c9d-18"
+      },
+      {
+        "url": "https://www.wsj.com/buyside/personal-finance/life-insurance/best-term-life-insurance",
+        "title": "Best Term Life Insurance",
+        "content": "# Key takeaways\nWhether you're looking for life insurance to replace an income, cover the years of a mortgage or simply secure a financial safety net for your family, term life insurance is an effective safeguard. Some policies excel at low costs, while others offer superior conversion features or specialized riders for business owners.\n\nWe analyzed 22 leading term life insurance companies, evaluating core factors including cost, ease of applying, flexibility and more. [...] \n# The best term life insurance company details\n## Symetra\nCost. Symetra is worth consideration by term life insurance shoppers due to its very low rates. For example, a 40-year-old male buyer in average health pays $99 a month for a $1 million, 20-year policy, compared to a national average of $120 in our analysis.\n\nEase of application. Symetra offers instant approval for some applicants, with no-exam coverage of up to $5 million available to buyers ages 18 to 50. [...] \n## Protective\nEase of application. Protective lacks features that can smooth the application process. It doesn’t offer instant approvals and there’s a relatively low cap of $2 million for no-exam applications. \n\nFlexibility. Protective offers hard-to-find 35- and 40-year term lengths, which can be advantageous for younger buyers who want to lock in rates for an extended period. The age caps for buying the longest terms are age 50 for a 35-year policy and age 45 for a 40-year policy.",
+        "score": 0.28061637,
+        "raw_content": null,
+        "id": "4102f4-19"
+      }
+    ],
+    "response_time": 2.71,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "123e032c-06f9-4291-b334-b0cb11c0b895"
+  }
+}

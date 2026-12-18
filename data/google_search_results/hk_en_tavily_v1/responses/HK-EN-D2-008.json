@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-008",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "For long-term savings in Hong Kong how do AIA and Manulife compare on guaranteed benefits and surrender terms?"
+  },
+  "request": {
+    "query": "For long-term savings in Hong Kong how do AIA and Manulife compare on guaranteed benefits and surrender terms?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:41.461374+00:00",
+  "response": {
+    "query": "For long-term savings in Hong Kong how do AIA and Manulife compare on guaranteed benefits and surrender terms?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.coursehero.com/file/255259628/Extension-2docx",
+        "title": "Comparing Annuities: HKMC vs AIA vs Manulife Features & Returns | Course Hero",
+        "score": 0.5656586,
+        "content": "Course Hero Logo\n\nExpert Help\n\n# Extension 2.docx - Annuity Offerings Comparison This...\n\nPages 2\n\nTotal views 83\n* HKU\n* FINANCE\n* FINANCE FINA1310\n* UltraApe804\n* 5/15/2026\n* Extension 2.docx [...] \nAnnuity Offerings ComparisonThis compares the guaranteed returns, fees, and features of Hong Kong's prominent public and private annuities: HKMC Annuity Plan, AIA Deferred Annuity Plan 2, and Manulife ManuLeisure Deferred Annuity.RatesHKMC: Leads in predictable returns with a 100% guaranteed payout rate of at least 5.6% annually (estimated 4% IRR).AIA & Manulife: Both rely partly on non-guaranteed dividends. AIA offers a 1.39%–1.62% guaranteed IRR and 3.67%–3.86% projected total IRR. [...] Manulife provides a 1.63%–1.74% guaranteed IRR with a 4.19%–4.29% projected total IRR.FeesAll three annuities penalize early exits.HKMC: Highly fee-friendly, absorbing the Insurance Authority levy and charging no surrender fees on medical withdrawals, though early full surrender yields a decreasing Guaranteed Cash Value.illnesses. It maintains reduced benefits during the income period but terminates during accumulation, effectively acting as partial critical illness insurance.Recommendation",
+        "raw_content": null,
+        "id": "018dd6-00"
+      },
+      {
+        "url": "https://gxbibi.com/en/compare/aia-vs-manulife-savings",
+        "title": "AIA vs Manulife Savings Comparison: IRR & Breakeven | GXBIBI",
+        "score": 0.4558041,
+        "content": "# AIA vs Manulife Savings Comparison: IRR, Breakeven, and Fit\n1\\) Mid-term efficiency focus: start with Genesis\n\n2\\) Long-term withdrawal flexibility: start with GlobalFlexi\n\n3\\) Broad multi-currency setup: start with GP3 / GlobalFlexi\n\n4\\) Complex legacy planning: compare both wordings, not only IRR\n\n## Company Comparison\n\nStart from insurer philosophy and product design, then compare product-level metrics.\n\nFounded in 1919. A leading Asia life insurer with broad distribution in Hong Kong.\n\nProduct focus [...] \n- IRR and breakeven figures are illustration-based and non-guaranteed.\n- For conservative planning, check the guaranteed versus non-guaranteed split.\nFounded in 1887. A long-established international insurer in Hong Kong.\n\nProduct focus\n\nMid-term efficiency, granular payment terms, and inheritance services.\n\nFlagship lineup\n\nGenesis / Genesis Centurion\n\nStrengths [...] \n## Payment and Feature Flexibility\nReal policy experience is often driven by flexibility instead of one-point returns.\n| Dimension | AIA | Manulife | Selection hint |\n|---|---|---|---|\n| Withdrawal mechanics | GlobalFlexi flexible withdrawal and value-safeguard options | Regular withdrawal options and terminal dividend lock mechanics | Request an advisor walkthrough with yearly cash-value impact before deciding. |",
+        "raw_content": null,
+        "id": "d82f07-01"
+      },
+      {
+        "url": "https://www.10life.com/en/blog/usd-savings-insurance-comparison-projected-guaranteed-returns",
+        "title": "Long-term savings insurance comparison! AIA, AXA, Manulife and Prudential products may differ in expected returns by 60% over 30 years. | 10Life",
+        "content": "Enquiries: enquiries@10life.com\n\nHotline: (852) 3705 1599\n\nAddress: 16/F Greatmany Centre, 109-115 Queen’s Road East, Wan Chai, Hong Kong\n\nInsurance productAllocated to policyholdersAllocated to insurance company\n\nAIA\n\nBonus Power Vantage\n\nNot specifiedNot specified\n\nAXA\n\nWealth Ultra Savings Plan (prepayment)\n\n90%10%\n\nManulife\n\nManuGrand Saver\n\nNot specifiedNot specified\n\nPrudential\n\nEvergreen Growth Saver PlusII\n\nAt least 90%Up to 10%\n\nNotes: [...] This English version of this article has been generated by machine translation powered by AI. It is provided solely for reference purposes. In the event of any discrepancy or inconsistency between this translation and the original Chinese version, the Chinese version shall prevail.\n\n身為10Life編輯團隊的一員，主力研究各種保險產品比較、拆解保單條款及索償細節，並與10Life持牌顧問緊密合作，致力將複雜術語轉化為易明分析，讓大眾更了解各種保險產品。 [...] If you have any questions on 10Life Product Comparison and 10Life Insurance Ratings, please email us at enquiries@10life.com",
+        "score": 0.40256825,
+        "raw_content": null,
+        "id": "f101ec-02"
+      },
+      {
+        "url": "https://www.aia.com.hk/en/products/save/global-flexi",
+        "title": "GlobalFlexi Savings Insurance Plan | Savings Insurance | AIA Hong Kong",
+        "content": "Not initialised.\n- Life insurance policies are long-term contracts of insurance. Should you surrender the policy early, you may receive an amount considerably less than the total amount of premiums paid.\n<!--THE END-->\n01. As of 23 June 2025, compared with savings insurance products provided by Hong Kong major insurance companies. [...] \n02. From the later of (i) the end of the 5th policy year and (ii) the end of the premium payment term of your basic policy, provided there is no policy debt under your policy, you can apply to set up instruction to withdraw policy values from your policy on a regular basis during a period as specified by you (\"Withdrawal Instruction\"), and to designate a payments recipient to receive such withdrawal payments. Your application is subject to our approval at our sole and absolute [...] \nTherefore, such withdrawal will reduce the death benefit, the surrender benefit, the value of your policy as well as its sustainability and potential growth.",
+        "score": 0.33884242,
+        "raw_content": null,
+        "id": "b737fa-03"
+      },
+      {
+        "url": "https://insuranceasia.com/insurance/news/manulife-hong-kong-launches-two-new-participating-savings-plans",
+        "title": "Manulife Hong Kong launches two new participating savings plans | Insurance Asia",
+        "content": "# Manulife Hong Kong launches two new participating savings plans\nThe Prestige Achiever Insurance Plan focuses on near-term financial security, offering a guaranteed cash value of up to 83% of total premiums paid from the first day of the policy. The plan also has a projected total internal rate of return of up to 4.6% by the end of the 10th policy year, according to the insurer. [...] For Genesis Centurion, Manulife said projected surrender values could reach four times total premiums paid by the 25th policy year, six times by the 31st year and eight times by the 35th year.  \nThe plan allows customers to choose from seven policy currencies and to switch currencies once a year from the third policy anniversary.  \nPolicyholders can make withdrawals without surrendering the policy through regular income options or customised withdrawals from the terminal bonus. [...] The plan also includes a one-time option to realise up to 100% of the terminal bonus if the insured is diagnosed with a designated critical or mental illness.  \nPrestige Achiever offers similar withdrawal features, with regular non-guaranteed income available from the second policy year and flexible access to the terminal bonus whilst the policy remains in force.  \nIt also includes the same critical and mental illness benefit linked to the terminal bonus.",
+        "score": 0.32231265,
+        "raw_content": null,
+        "id": "0452af-04"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/products/save/savings.html",
+        "title": "Savings Insurance | Savings Insurance Plan | Manulife HK",
+        "content": "Some of these plans are participating policies. In addition to death benefits, it allows policyholders to withdraw cash value, such as non-guaranteed annual dividends and non-guaranteed terminal dividends, during the coverage period or upon maturity subject to policy terms and condition. This enables you to achieve your savings goals with a single policy while enjoying life protection. [...] \n- \"Guaranteed Return\" refers to the return committed by the insurance company for policies with savings component when the policy being effective. This means that regardless of market conditions, the policyholder can receive a guaranteed cash value as a return. Insurance plan with savings element with higher portion of guaranteed return offers a relatively more stable return.\n<!--THE END--> [...] The surrender value refers to the amount that policyholder can receive from the insurance company if they terminate the insurance contract before the policy mature. This amount is usually the cash value minus any applicable surrender fees. The surrender value can be influenced by various factors, such as costs incurred from surrendering the policy before maturity, varying according to the insurance company's rules and the policy terms and conditions.",
+        "score": 0.31520876,
+        "raw_content": null,
+        "id": "0afc32-05"
+      },
+      {
+        "url": "https://manulife.com.hk/en/individual/products/save/savings.html",
+        "title": "Savings Insurance | Savings Insurance Plan | Manulife HK",
+        "score": 0.31520876,
+        "content": "Some of these plans are participating policies. In addition to death benefits, it allows policyholders to withdraw cash value, such as non-guaranteed annual dividends and non-guaranteed terminal dividends, during the coverage period or upon maturity subject to policy terms and condition. This enables you to achieve your savings goals with a single policy while enjoying life protection. [...] \n- \"Guaranteed Return\" refers to the return committed by the insurance company for policies with savings component when the policy being effective. This means that regardless of market conditions, the policyholder can receive a guaranteed cash value as a return. Insurance plan with savings element with higher portion of guaranteed return offers a relatively more stable return.\n<!--THE END--> [...] The surrender value refers to the amount that policyholder can receive from the insurance company if they terminate the insurance contract before the policy mature. This amount is usually the cash value minus any applicable surrender fees. The surrender value can be influenced by various factors, such as costs incurred from surrendering the policy before maturity, varying according to the insurance company's rules and the policy terms and conditions.",
+        "raw_content": null,
+        "id": "4413d5-06"
+      },
+      {
+        "url": "https://www.aia.com.hk/en/health-and-wellness/healthy-living-with-aia/life-stages/understanding-participating-products-fulfilment-ratio-tcv-ratio",
+        "title": "Participating Insurance: Fulfilment Ratio & Total Cash Value Ratio Guide ｜AIA Hong Kong",
+        "score": 0.31205547,
+        "content": "# What Is a Participating Insurance? Understanding Its Basic Operating Principles\n## What Is the Difference Between Guaranteed Benefits and Non-Guaranteed Benefits?\nIn the benefit illustration of a participating insurance, the benefits are generally divided into two main categories\n\n2:\n- #### Guaranteed Benefits:\nGuaranteed benefits refer to the amounts stated in the policy terms and conditions that the insurance company is obligated to pay. Regardless of changes in market conditions, the insurer must pay the specified amount according to the policy terms. [...] \n- #### Non-Guaranteed Benefits:\nNon-guaranteed benefits refer to the portion of returns that may vary depending on different factors. The final amount payable may be affected by factors including the insurer's investment strategy and actual performance, claims experience, operating expenses and other relevant factors. [...] \n# What Is the Fulfilment Ratio? How to Interpret the Payment of Non-Guaranteed Benefits\n## Fulfilment Ratio for Annual Dividends, Reversionary Bonuses and Terminal Dividends\nThey are declared based on the face amount. Once declared, the face value of the reversionary bonuses becomes part of the guaranteed benefits. However, the cash value of reversionary bonuses is not guaranteed and is generally reflected upon the death of the insured or surrender of the policy.\n- #### Terminal Dividends / Terminal Bonuses",
+        "raw_content": null,
+        "id": "42405f-07"
+      },
+      {
+        "url": "https://www.aia.com.hk/en/health-and-wellness/healthy-living-with-aia/life-stages/critical-illness-savings-guide",
+        "title": "Whole Life Critical Illness Insurance: Coverage Guide & Plan Comparison | AIA Hong Kong",
+        "score": 0.30455855,
+        "content": "# Whole Life Critical Illness Insurance: Coverage Guide & Plan Comparison\n## What Is Whole Life Critical Illness Insurance?\nFor participating policies, policyholders may receive an amount comprising both guaranteed and non-guaranteed benefits upon surrender; for non-participating policies, only guaranteed benefits are provided. For individuals seeking long-term protection, these plans provide a health safety net throughout the coverage period, while allowing access to the accumulated cash value upon surrender to meet future needs. [...] \n## Plan Comparison: Key Differences Between Savings-Type and Term Critical Illness Insurance\n### Cash Value\nWhole Life Critical Illness Insurance (Savings-type):Features cash value. For participating policies, if no claims have been made, the policyholder may receive the cash value comprising both guaranteed and non-guaranteed benefits upon surrender.\n\nTerm critical illness insurance:These policies are purely protection-based products and do not contain any cash value. All premiums paid are used to cover the risk cost during the policy period. [...] \n## Whole Life Critical Illness Insurance FAQs\nThe returns of such products usually consist of two components: \"guaranteed cash value\" and \"non-guaranteed bonuses\". The guaranteed portion is contractually promised, while the non-guaranteed bonus may be influenced by factors such as the insurer's investment performance, claims experience, and overall economic conditions. Therefore, the actual return may be higher or lower than expected.",
+        "raw_content": null,
+        "id": "ce13fa-08"
+      },
+      {
+        "url": "https://www.linkedin.com/pulse/aia-hong-kong-why-chinese-investors-buying-insurance-overseas-wan-9bqqc",
+        "title": "AIA HONG KONG: WHY ARE CHINESE INVESTORS BUYING INSURANCE OVERSEAS?",
+        "score": 0.27757087,
+        "content": "# AIA HONG KONG: WHY ARE CHINESE INVESTORS BUYING INSURANCE OVERSEAS?\n## 3. Hong Kong's Insurance Boom: A Market Reaching New Levels\nParticipating insurance has attracted attention because it can combine life insurance protection with participation in an insurer's participating fund. Depending on the policy structure, customers may receive guaranteed benefits together with additional non-guaranteed bonuses.\n\nThis combination makes participating insurance relevant to customers who are interested in integrating financial protection with longer-term savings and wealth planning. [...] \n## 4.2 Long-Term Wealth Planning\nHowever, insurance should not automatically be treated as a replacement for every other form of investment or financial planning.\n\nIts suitability depends on the policy's contractual terms, premium obligations, benefit structure, liquidity characteristics, and the customer's ability to maintain the policy over the intended period. [...] \n## 4.4 Product Diversity\nThe availability of different product structures can make Hong Kong attractive to customers who want to compare alternatives.\n\nNevertheless, a broader product selection does not necessarily mean that every product is appropriate for every customer.\n\nThe relevant consideration is whether the policy provides benefits that match the customer's financial objectives, risk tolerance, time horizon, and capacity to pay premiums.",
+        "raw_content": null,
+        "id": "325ef2-09"
+      },
+      {
+        "url": "https://www.shopback.sg/blog/finance/sg-term-life-aia-vs-great-eastern-vs-prudential-vs-manulife-2026",
+        "title": "Term life: AIA vs Great Eastern vs Prudential vs Manulife Singapore 2026 | ShopBack Blog",
+        "content": "# Term life: AIA vs Great Eastern vs Prudential vs Manulife Singapore 2026\n## The 2026 four-way side-by-side\n| Attribute | AIA Secure Flexi Term | Great Eastern GREAT Term | Prudential PRUActive Term | Manulife ManuProtect Term |\n|---|---|---|---|---|\n| Term type options | Level, decreasing, renewable | Level, decreasing, renewable | Level, decreasing, renewable | Level, decreasing, renewable |\n| Term length options | 5, 10, 15, 20, 25, 30 years, to age 65/70/75/85 | Similar range | Similar range | Similar range | [...] \n| Early-stage CI rider | Yes | Yes | Yes, best-in-class | Yes |\n| Total permanent disability | Standard | Standard | Standard | Standard |\n| Premium waiver rider | Available | Available | Available | Available |\n| Payer benefit rider | Available | Available | Available | Available | [...] \n| Distribution | Tied agents + FA channels | Tied agents + FA channels | Tied agents + FA channels | Tied agents + FA channels |\n| Free-look period | 14 days | 14 days | 14 days | 14 days |\n| ShopBack Singapore partner | No | No | No | No |",
+        "score": 0.27318642,
+        "raw_content": null,
+        "id": "7aa45b-10"
+      },
+      {
+        "url": "https://alea.care/blog/best-whole-life-insurance-in-hong-kong-in-2026",
+        "title": "(2026) Best Whole Life Insurance Plans in Hong Kong | Alea",
+        "content": "# Best Whole Life Insurance in Hong Kong in 2026\n## Which whole life plans offer savings and guaranteed returns?\nA whole life plan combines life cover with savings, but only its guaranteed cash value is promised; the long-term return depends on non-guaranteed bonuses, so no plan can promise the best return in advance. Among our picks, AXA, Chubb and FWD each build a guaranteed cash value and add bonuses. To compare savings plans, check: [...] \n- Guaranteed cash value: the minimum you receive if you surrender the policy.\n- Non-guaranteed dividends and bonuses: they depend on the insurer's investment results and may be higher or lower than in your benefit illustration. [...] \n- Fulfilment ratio: under the Insurance Authority's Guideline 16, insurers disclose how the bonuses they actually declared compare with the amounts illustrated at the point of sale. Ratios show past results only and are not directly comparable between different plans.\n- Early surrender: cash value takes years to build, so surrendering early will likely mean a loss.",
+        "score": 0.26740816,
+        "raw_content": null,
+        "id": "2f3c30-11"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/save/manuleisure-deferred-annuity.pdf",
+        "title": "ManuLeisure Deferred Annuity",
+        "score": 0.2359876,
+        "content": "# ManuLeisure Deferred Annuity\n|Product type||||Basic plan|||||\n|---|---|---|---|---|---|---|---|---|\nUS$125,000 less the total amount of the same or similar benefits paid under our other policies. (see note 9) Surrender value |  |  | • • | During annuity income period We will pay the higher of: | income due and payable (be it paid or not); or the guaranteed cash value and terminal bonus (if any) | the total basic plan premium paid, less any guaranteed annuity + any guaranteed annuity income and dividend that have been left [...] \nAnnual Non-annual\n|Annuity|Guaranteed IRR||Total projected IRR||Guaranteed IRR||Total projected IRR|\n|---|---|---|---|---|---|---|---|\n| is taken out throughout the policy term. |  | Surrender value to total basic plan premium paid ratio at the end of the first policy year (see note 13) Annual | The guaranteed and total projected Internal Rates of Return (‘IRRs’) at policy maturity may vary depending on the issue age, smoking status, premium payment period, premium payment mode and Annuity [...] \n| Annuity Start Age |  | Surrender value to total basic plan premium paid ratio^ |  |  |  | Surrender value to total basic plan premium paid ratio^ |\n| Min |  | Max |  | Min |  | Max |\n|55|40.6%||41.0%||37.6%||39.4%|\n|60|40.6%||41.0%||37.6%||39.4%|\n|65|40.6%||41.0%||37.6%||39.4%|\n| 70 | 40.6% |  | 41.0% |",
+        "raw_content": null,
+        "id": "de8f80-12"
+      },
+      {
+        "url": "https://www.manulife.com.hk/content/dam/insurance/hk/en/documents/products/save/genesis.pdf",
+        "title": "Genesis",
+        "score": 0.23335676,
+        "content": "# withdrawal options without cashing in your policy Potentially accelerate your [...] \n\nAlternatively, you may choose to make withdrawals by partially cashing in your policy. In other words, you may withdraw your guaranteed cash value and non-guaranteed terminal bonus through reduction of notional amount, but this will reduce the subsequent policy values and benefits (see notes 8 and 9). By making withdrawals, the future benefits under your policy will be reduced. \n\nExample 1 – Make irregular withdrawals Example 2 – Create regular income Policy anniversary [...] \n# opportunities with 7 policy currency options\nAs at the effective date of the currency switch, the surrender value in the existing policy currency will be converted at the prevailing currency exchange rate, while the amount of the guaranteed cash value, \n\nnon-guaranteed terminal bonus and non-guaranteed income (if any) may \n\nchange. The notional amount, premiums due and payable (if any) and \n\nprojected policy values will be determined and adjusted by us and may be higher or lower than the corresponding values before the currency switch",
+        "raw_content": null,
+        "id": "4b0416-13"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/save/future-assure.pdf",
+        "title": "Future Assure Insurance Plan",
+        "score": 0.23196201,
+        "content": "# Future Assure Insurance Plan\nEmbrace a future filled with financial confidence and the potential for wealth growth with Future Assure Insurance Plan.\n\n##### Enjoy total guaranteed cash payment(s) up to 50% of the\n\nnotional amount\n\n##### Potentially accelerate your long-term savings\n\n##### with terminal bonus\n\n##### Get extra liquidity with recurring terminal bonus\n\nrealization\n\n##### Access standby funds through Body and Mind\n\n##### Advance Benefit\n\n##### Prepare for the unexpected with Incapacity Care\n\n##### Service\n\n@ [...] \n#### Potentially accelerate your long-term savings\n\n#### with terminal bonus\n\nIn addition to the guaranteed cash value and guaranteed cash payment(s), we will help boost your potential returns through a non-guaranteed terminal bonus (see note 2), which will be a one-off payment made to you when you end your policy and cash it in, when the life insured passes away or when your policy is terminated. [...] Alternatively, you may choose to make withdrawals by partially cashing in your policy. In other words, you may partially withdraw your guaranteed cash value and non-guaranteed terminal bonus through reduction of notional amount, but this will reduce the subsequent policy values and benefits (see notes 5 and 6).\n\nBy making withdrawals, the future benefits under your policy will be reduced.",
+        "raw_content": null,
+        "id": "57e49f-14"
+      },
+      {
+        "url": "https://www.asiaadvisersnetwork.com/Article?aid=87984",
+        "title": "Hong Kong: Manulife launches new participating life-insurance savings plan",
+        "content": "Manulife Hong Kong has launched Genesis, a new participating life-insurance savings plan designed to help customers accelerate their long-term savings. With Genesis, customers only need to pay premiums for five years to enjoy a total internal rate of return (TIRR) of up to 4.29% at the end of the 10th policy year, and a TIRR of up to 7.19% at the end of the 100th policy year, allowing for potential wealth transfer to the next generation. [...] Mr Darren Thompson, Chief Product Officer of Manulife Hong Kong and Macau, said, \"When it comes to saving for the future, many conventional savings insurance products are often perceived as long-term commitments that lack liquidity.”\n\n“With saving being an essential part of one's financial planning, Manulife has developed Genesis as an innovative solution to meet short, mid and long-term financial needs. [...] Genesis offers a flexible withdrawal option that enables customers to receive a lifetime non-guaranteed income stream, and an advance benefit that covers designated critical and mental illnesses. This makes it a great option for those who wish to have the freedom to withdraw their savings when they need it and be covered in the event of an unforeseen illness,\" he added, reported PR Newswire.\n\nby AAN team | 18 Apr 2022\n\nby AAN team | 04 Apr 2022\n\n04 Apr 2022\n\nby AAN team | 28 Mar 2022",
+        "score": 0.23057307,
+        "raw_content": null,
+        "id": "c6a68f-15"
+      },
+      {
+        "url": "https://www.aia.com.bn/content/dam/bn/en/docs/product_brochures/savings/AIA_Smart_Growth(II)_Brochure-August_2019.pdf",
+        "title": "https://www.aia.com.bn/content/dam/bn/en/docs/product_brochures/savings/AIA_Smart_Growth(II)_Brochure-August_2019.pdf",
+        "score": 0.20930801,
+        "content": "Once credited to the policy, annual bonuses (if any) form part of the guaranteed benefits of the policy. Terminal bonus is a one-time, non-guaranteed, discretionary bonus that may be payable upon surrender, claim or maturity. [...] The plan includes both guaranteed and non-guaranteed payouts. The insured amount is guaranteed to be paid at maturity, death or TPD. The discretionary annual bonuses and terminal bonuses are not guaranteed and depend on the performance of AIA’s Participating Fund. However, the annual bonuses, once declared and credited to your policy, will form part of the guaranteed benefits.\nQ3. Are my premiums guaranteed?\nYes, the premiums for AIA Smart Growth (II) are guaranteed throughout the premium term. [...] AIA SMART GROWTH (II) SAVINGS & PROTECTION 05 | 1 Annual bonuses and terminal bonuses payable (if any) are non-guaranteed. Once credited to the policy, annual bonuses (if any) form part of the guaranteed benefits of the policy. Terminal bonuses is a one-time, non-guaranteed, discretionary bonuses that may be payable upon surrender, claim or maturity.",
+        "raw_content": null,
+        "id": "7d8061-16"
+      },
+      {
+        "url": "https://www.hubbis.com/news/aia-hong-kong-launches-hnw-savings-plan-with-legacy-planning-arrangement",
+        "title": "AIA Hong Kong Launches HNW Savings Plan with Legacy Planning Arrangement - Asian Wealth Management and Asian Private Banking",
+        "content": "# AIA Hong Kong Launches HNW Savings Plan with Legacy Planning Arrangement\nThe plan also includes liquidity features such as a Flexi Withdrawal Option, which allows regular withdrawals of policy values during a specified period, and a Value Safeguard Option, which allows customers to transfer certain policy values to a separate account while earning non-guaranteed interest. [...] Other features include Bonus Lock-in and Bonus Unlock options, allowing customers to lock in a portion of declared bonuses and later reallocate locked-in value in response to changing financial needs.\n\nThe plan also offers a Currency Exchange Option, which allows policy owners to switch the policy currency among major currencies while maintaining the policy’s effective date. [...] AIA said the product forms part of its efforts to support high-net-worth customers with wealth preservation, liquidity and succession planning. The insurer said the Future Wishes Arrangement is only available to designated insurance plans and policies that meet minimum premium eligibility requirements, and is subject to approval.\n\n   Recommended news\n\nAll news\n\nManulife Expands Dubai Office to Support Wealth Protection Business",
+        "score": 0.17681369,
+        "raw_content": null,
+        "id": "83727a-17"
+      },
+      {
+        "url": "https://www.manulifeim.com.hk/en/funds/compare-funds.html",
+        "title": "Compare Funds | Manulife Investment Management Hong Kong",
+        "content": "Manulife's fund comparison platform provides fund prices, performance, and risk rating. You can compare up to 6 mutual funds, and build your investment",
+        "score": 0.13217813,
+        "raw_content": null,
+        "id": "1da39c-18"
+      },
+      {
+        "url": "https://www.facebook.com/AdvisersNetwork/posts/manulife-hong-kong-and-macau-has-launched-two-new-participating-life-insurance-s/1447055807428682",
+        "title": "Asia Advisers Network on Facebook: \"Manulife Hong Kong and Macau has launched two new participating life insurance savings plans - Genes…\"",
+        "content": "# Asia Advisers Network on Facebook: \"Manulife Hong Kong and Macau has launched two new participating life insurance savings plans - Genes…\"\n\nManulife Hong Kong and Macau has launched two new participating life insurance savings plans - Genesis Centurion Insurance Plan and Prestige Achiever Insurance Plan - designed to help customers achieve financial goals with enhanced flexibility and growth potential.\n\n#HongKong #LifeInsurance #HealthInsurance [...] \n- Author: Asia Advisers Network\n- Posted: 2026-01-06T05:24:47+00:00\n- Shared link: Hong Kong: Manulife launches 2 new participating savings plans\n- Links: \n- Reactions: 0\n- Comment count: 0\n- Shares: 0\n- Privacy: Public",
+        "score": 0.10557884,
+        "raw_content": null,
+        "id": "a3decf-19"
+      }
+    ],
+    "response_time": 1.77,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "63799834-029a-4817-a7dc-4af541bdd0ef"
+  }
+}

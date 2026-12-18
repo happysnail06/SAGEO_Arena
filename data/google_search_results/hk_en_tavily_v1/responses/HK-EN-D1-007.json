@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D1-007",
+    "market": "Hong Kong",
+    "dimension": "D1",
+    "dimension_name": "Organic recommendation",
+    "language": "English",
+    "prompt": "Which savings insurance providers in Hong Kong should I consider for long-term financial goals?"
+  },
+  "request": {
+    "query": "Which savings insurance providers in Hong Kong should I consider for long-term financial goals?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:08.934860+00:00",
+  "response": {
+    "query": "Which savings insurance providers in Hong Kong should I consider for long-term financial goals?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.manulife.com.hk/en/individual/products/save/savings.html",
+        "title": "Savings Insurance | Savings Insurance Plan | Manulife HK",
+        "content": "Talk to our experts\n\nManulife's insurance plans with savings element provide life protection while building up your savings and offering additional protection for your loved ones. Insurance plans with savings element can help you to grow your wealth through potential returns from different plans, supporting you in achieving long-term or short-term savings goals.\n\nAnnuity\n\nGoldenStart Whole Life Immediate Annuity Insurance Plan [...] \n- Pays guaranteed monthly income for the lifetime starting from the 1st monthiversary\n- Offers a choice of Apex and Elite plan types\n- Financial support for multiple designated critical illness and mental illness conditions\nGrowth opportunity\n\nGenesis Centurion Insurance Plan\n- Potentially accelerate your savings to achieve your long-term life goals\n- Access liquidity when it matters most without cashing in your policy\n- Seize global opportunities with 7 policy currency options [...] \nSome of these plans are participating policies. In addition to death benefits, it allows policyholders to withdraw cash value, such as non-guaranteed annual dividends and non-guaranteed terminal dividends, during the coverage period or upon maturity subject to policy terms and condition. This enables you to achieve your savings goals with a single policy while enjoying life protection.",
+        "score": 0.70639306,
+        "raw_content": null,
+        "id": "32fd0a-00"
+      },
+      {
+        "url": "https://www.sunlife.com.hk/en/insurance/wealth-management/savings",
+        "title": "Savings Insurance | Sunlife Hong Kong",
+        "content": "Discover Sunlife Hong Kong's savings insurance plans designed for long-term financial growth, flexible withdrawals, and legacy planning.",
+        "score": 0.6873153,
+        "raw_content": null,
+        "id": "c670d0-01"
+      },
+      {
+        "url": "https://thebeat.asia/hong-kong/venture/lets-talk-about-money-top-3-financial-planners-in-hong-kong-to-help-organize-your-finances",
+        "title": "Top Financial Planners in HK to Help Organize Your Finances",
+        "score": 0.65962446,
+        "content": "# Manulife\nManulife Hong Kong is one of the most trusted financial institutions in the region for more than 120 years. They’ve been providing wealth protection and management services to about 2.2 million customers in Hong Kong and Macau.\n\nAs a committed insurance provider and financial planner in Hong Kong, Manulife offers the following savings plan in case you lack cash reserves in the future. [...] \n\n## Hongyu USD Insurance Plan\nThis plan features matures in five years and provides annualized return rate of 2.05% and 100% insured cash value in case of death. It also has flexible, convenient payment options.\n\n### Fengyu Succession Protection Plan 2\n\nThis product offers potential long-term returns through flexible fund withdrawal, is transferrable to your offspring/s, and has multiple premium payment term options. [...] \n# HSBC Bank\n## HSBC Wealth Goal Insurance Plan II\nPerfect for your long-term savings goals, this insurance plan offers life protection with supplementary benefits and a projected cash value of up to 400% of the total premium payment.\n\n### Income Goal Insurance Plan II\n\nThis type of insurance product is combined with savings elements, which allow the recipients to receive steady annuity income and build up their retirement plan through flexible payments.",
+        "raw_content": null,
+        "id": "f2e612-02"
+      },
+      {
+        "url": "https://www.generali.com.hk/EN_US/savings-and-retirement",
+        "title": "Saving Insurance Plan | Wealth Accumulation – Generali Hong Kong",
+        "content": "Generali Hong Kong's savings insurance offers amazing coverage & high projected returns to help grow your wealth and secure your future.",
+        "score": 0.6541219,
+        "raw_content": null,
+        "id": "ea1b56-03"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/savings-plans",
+        "title": "Savings Plans | AXA Hong Kong",
+        "content": "Max Wealth Savings Insurance helps you grow your funds efficiently by making your money work harder - and faster. Beyond a rapid timeframe to break even, you’ll also enjoy extraordinary legacy tools for better wealth planning.\n\n7% Premium Refund\n\nWealth Ultra Savings Insurance offers sustainable wealth growth across multiple generations, along with flexibility to counter against market shifts and changes in your financial standing. [...] Wealth Genius Income Savings Insurance pays you guaranteed cash coupons up to age 138 of the initial insured, giving you extra financial flexibility throughout each stage of your life.\n\nThe plan puts your finances in your control, offering 3 premium payment term options to match your financial requirements, as well as the option to change to a new insured so your wealth can support the next generation.\n\n10% Premium Refund [...] \n\nWealth Advance II Savings Insurance – Classic / Ultimate boosts your wealth accumulation by providing potentially high returns on your long-term savings in the form of bonuses.\n\nFlexible access to your savings allows you to stay on top of your evolving financial needs or even pass down your wealth to future generations, while life protection helps provide additional security for your loved ones.",
+        "score": 0.64880025,
+        "raw_content": null,
+        "id": "453b75-04"
+      },
+      {
+        "url": "https://www.10life.com/en/products/savings?target_period=20",
+        "title": "Savings Insurance Comparison 2026 | Short-Term & Long-Term Plans | 10Life",
+        "score": 0.58266914,
+        "content": "Enquiries: enquiries@10life.com\n\nHotline: (852) 3705 1599\n\nAddress: 16/F Greatmany Centre, 109-115 Queen’s Road East, Wan Chai, Hong Kong\n\nPolicy term\n\nPremium payment\n\nMain financial goals\n\nReturn structure\n\nWhat to compare\n\nCurrency options\n\nLiquidity\n\nEarly surrender risk\n\nAdditional features\n\nMay suit\n\nAround 1–8 years\n\nOften single premium or paid over 1–2 years\n\nMainly guaranteed returns\n\nGrow short-term savings and put idle cash to work [...] Education fund, retirement planning and wealth transfer\n\nProjected IRR, breakeven period, dividend fulfilment ratio and insurer financial strength\n\nMainly HKD and USD; some multi-currency plans allow currency conversion after policy inception\n\nFunds are generally committed for longer\n\nSome plans offer policy split, change of insured and multi-currency options\n\nPeople with long-term financial goals who can keep their money committed for longer [...] Standard savings insurance is generally not tax-deductible in Hong Kong.  \nOnly qualifying products, such as Qualifying Deferred Annuity Policies (QDAP) and eligible Voluntary Health Insurance Scheme (VHIS) policies, may qualify for tax deductions under the applicable tax rules.\n\nA long-term savings insurance plan often includes non-guaranteed bonuses as part of its projected return.",
+        "raw_content": null,
+        "id": "b078c8-05"
+      },
+      {
+        "url": "https://insuranceasia.com/insurance/news/manulife-hong-kong-launches-two-new-participating-savings-plans",
+        "title": "Manulife Hong Kong launches two new participating savings plans | Insurance Asia",
+        "content": "# Manulife Hong Kong launches two new participating savings plans\nThis comes as 7 in 10 Hong Kongers see financial health as important to longevity.\n\nManulife Hong Kong has launched two new participating life insurance savings products, the Genesis Centurion Insurance Plan and the Prestige Achiever Insurance Plan, as it expands its savings and wealth planning offerings in the city. [...] The Genesis Centurion Insurance Plan is positioned as a long-term wealth accumulation product, building on Manulife’s existing Genesis Plan, which is aimed at medium-term financial needs.\n\nManulife said the expanded Genesis Series is intended to give customers more options for different life stages and financial goals. [...] The Prestige Achiever Insurance Plan focuses on near-term financial security, offering a guaranteed cash value of up to 83% of total premiums paid from the first day of the policy. The plan also has a projected total internal rate of return of up to 4.6% by the end of the 10th policy year, according to the insurer.",
+        "score": 0.58148134,
+        "raw_content": null,
+        "id": "cb040b-06"
+      },
+      {
+        "url": "https://www.ctflife.com.hk/en/product/wealth/savings",
+        "title": "Savings Insurance | Savings Plan | Life Insurance | CTF Life",
+        "content": "- Striving to accelerate guaranteed / projected breakeven period, your choice for stable wealth accumulation\n- Enjoy Guaranteed Cash Value upon Policy starts\n- Dual Succession Scheme allows wealth to be passed on from generation to generation\n- Allows regular withdrawal, like “Creating your own pension\"\nEver Shine Savings Insurance Plan\n\nMyWealth Savings Insurance Plan 2 (Prestige) [...] \n- Features with “Wealth Accumulation Switching Option” allowing you to make flexible switching\n- Wealth Booster Option to enhance the projected return of your policy\n- Free conversion of 8 types of policy currency to complement your global development blueprint\n- Available with 2 years and 5 years premium payment period options\nMyWealth Savings Insurance Plan 2 (Premier)\n\nPrime Treasure Savings Insurance Plan [...] \n- Guaranteed breakeven period as short as 6 years, your choice for steady wealth accumulation\n- Policy Split Option allows flexible assets planning\n- Allows regular withdrawal, like “Creating your own pension\"\nPrime Treasure Savings Insurance Plan\n\nEverglow 128 Insurance Plan",
+        "score": 0.57517046,
+        "raw_content": null,
+        "id": "96d7a3-07"
+      },
+      {
+        "url": "https://www.bowtie.com.hk/blog/en/insurance101/savings-plans",
+        "title": "Comparing 10 Popular Saving Insurance in Hong Kong",
+        "score": 0.52883756,
+        "content": "# Comparing 10 Popular Saving Insurance in Hong Kong\n## Long-Term Savings Plans: Comparing 5 Popular Products\n|  |  |  |  |  |  |\n|---|---|---|---|---|---|\n| Product | Company P | Company F | Company A | Company X | Company C |\n| Currency | US Dollar |  |  |  |  |\n| Premium Payment Period | 5 years |  |  |  |  |\n| Total Premium | 100,000 US Dollars |  |  |  |  |\n| Coverage Period | 20 years |  |  |  |  |\n| Guaranteed Return Ratio | 102.8% | 102.7% | 100.6% | 100.4% | 102.5% |\n| Projected Return Ratio\\ | 267% | 268.4% | 263.6% | 253.9% | 247.7% | [...] \n## 4 Key Considerations Before Buying a Savings Plan\n### Clarify Your Savings Goals\nWhether you’re eyeing a short-term or long-term savings plan, carefully compare the guaranteed return rates listed in the policy, as these form the baseline of your returns. Long-term plans often lure customers with impressive projected returns, but remember, these include non-guaranteed bonuses, which are uncertain. It’s smart to check the insurance company’s past bonus realization rates to avoid disappointment when your overall returns are tallied.\n\nAssess Your Contribution Ability [...] \n## Why ‘Buy Term, Invest the Rest’ Outshines Long-Term Savings Insurance\n- Pure protection, with no savings component\n- Under the same premium, coverage is 40 times higher than typical savings life insurance products\n- For every HK$1,000,000 in coverage, the monthly premium is as low as HK$38\n- \\ Based on the standard premium for a 35-year-old non-smoking female insuring HK$1,000,000; Term Life Insurance: Data as of July 1, 2020, for standard premiums of term life insurance (20-year coverage period) in the market",
+        "raw_content": null,
+        "id": "3b3545-08"
+      },
+      {
+        "url": "https://www.yflife.com/en/product/savings",
+        "title": "Savings | Product | YF Life",
+        "content": "Beyond Infinity Savings Insurance Plan\n\n## Beyond Infinity Savings Insurance Plan\n\nRead More\n\nStable Wealth Growth with Higher Potential Returns Financial Flexibility Protection for Inability to Self-care Lifetime Annuity for Worry-free Retirement Legacy Planning 10Life Hong Kong Economic Journal\n\n## Vantage Infinity Savings Insurance Plan\n\nSavings | VIS [...] Vantage Infinity Savings Insurance Plan emphasizes long-term wealth management, offering potential for long-term returns, along with features for bonus locking and unlocking, allowing you to seize opportunities for value preservation and appreciation.\n\n## InfinityEdge Wealth Insurance Plan\n\nSavings | IEW3 [...] In this challenging era, seizing opportunities is the key to achieving financial success. InfinityEdge Wealth Insurance Plan (the \"Plan\") not only offers the potential for attractive returns but also provides the financial flexibility needed to navigate life’s various changes. The Plan offers a 2-year premium payment term, making it easier for you to achieve your wealth creation goals, along with a Death Benefit and Accidental Death Benefit, to safeguard yourself and your loved ones.",
+        "score": 0.48498225,
+        "raw_content": null,
+        "id": "8b0156-09"
+      },
+      {
+        "url": "https://www.10life.com/en/savings-insurance-2026",
+        "title": "How to Choose Savings Insurance | 10Life",
+        "content": "cookies-img\n\nSuccessfully updated your profile.\n\n對話零Hard Sell 意見放心聽\n1. 幫你了解所需\n2. 分析產品內容\n3. 搵到最好選擇\nimg\n\n10Life Financial Limited\n\nEnquiries: enquiries@10life.com\n\nHotline: (852) 3705 1599\n\nAddress: 16/F Greatmany Centre, 109-115 Queen’s Road East, Wan Chai, Hong Kong\n\nScan the QR code via WeChat\n\n Talk to 10Life on WeChat\n\nApplication Method\n\nOnline Application WhatsApp Consultation\n\nApplication Method\n\nAchieve Your Financial Goals with Smart Planning [...] To help you find the savings insurance for your life stage and goals, our actuarial team at 10Life conducts a strict evaluation of products, focusing on returns, their stability, the insurer's financial strength, policy flexibility, and liquidity.\n\nAchieve Your Financial Goals with Smart Planning [...] To help you find the savings insurance for your life stage and goals, our actuarial team at 10Life conducts a strict evaluation of products, focusing on returns, their stability, the insurer's financial strength, policy flexibility, and liquidity.\n\n### Choose the Right Savings Insurance in 4 Easy Steps\n\n1",
+        "score": 0.47808722,
+        "raw_content": null,
+        "id": "03b48e-10"
+      },
+      {
+        "url": "https://www.hkbea.com/html/en/wealth-enrich.html",
+        "title": "Wealth Enrich Savings Insurance Plan - The Bank of East Asia",
+        "content": "Wealth Enrich Savings Insurance Plan keeps pace with your financial obligations, so you can focus on your capital accumulation goals over time. for long-term",
+        "score": 0.47164914,
+        "raw_content": null,
+        "id": "3baab8-11"
+      },
+      {
+        "url": "https://www.asia.ccb.com/hongkong/personal/insurance/life_insurance.html",
+        "title": "Life Insurance | Insurance - China Construction Bank (Asia)",
+        "content": "# Life Insurance\n## Life Insurance CCB (Asia) partners with major insurer(s) to offer holistic wealth &health solutions\nFortune Delight Savings Insurance Plan offers you wealth growth while creating a lasting legacy for future generations. Whether you are planning for retirement, supporting your children’s future, or pursuing personal dreams, allowing you to achieve your goals with peace of mind for you and your loved ones.\n\nProsperous Future Savings Plan\n\n“Taiping Full Shine Deferred Annuity Plan III”#\n\nAnnuity Plan [...] Wealth Builder Savings Insurance Plan which offers both guaranteed cash value and non-guaranteed maturity dividend, helping you to build your wealth for future while enjoying life protection.\n\nFWD Life Insurance Company (Bermuda) Limited (incorporated in Bermuda with limited liability) -  Important Notes for Non-linked Long Term Insurance\n\nChina Taiping Life Insurance (Hong Kong) Company Limited -  Important Notes for Non-linked Long Term Insurance [...] Relevant life insurance products are the products of the insurance company(ies) but not the Bank. The above life insurance products are issued and underwritten by FWD Life or TPLHK. FWD Life and TPLHK are authorized and regulated by the Insurance Authority (“IA”) to carry on long-term insurance business in the Hong Kong Special Administrative Region.",
+        "score": 0.46930745,
+        "raw_content": null,
+        "id": "47ab0c-12"
+      },
+      {
+        "url": "https://www.fin-ark.com/en/a/insurance/hk-why-choose-2026",
+        "title": "Hong Kong Savings Insurance in 2026 | FIN-ARK",
+        "score": 0.44978532,
+        "content": "# 2. How do Hong Kong and mainland insurance differ at the core?\nHong Kong, as a free port, lets insurers invest globally. The Hong Kong insurance industry's asset pool isn't limited to Hong Kong, nor to Asia — it's global. This means Hong Kong savings insurance's long-term annualized return can reach 7%+ — note this number isn't magic, but the reasonable result of a global investment portfolio. Over the past two-plus decades, Hong Kong's top insurers' dividend fulfillment ratios have stayed around 100%. [...] \n# 3. The five core advantages of Hong Kong savings insurance — which is easiest to overlook?\nFirst, certainty of long-term returns. Hong Kong savings-dividend policies' guaranteed return is low — usually under 1%. But with dividends, the long-term IRR is around 7%. Some ask: dividends aren't guaranteed, why believe them? The answer is history. Hong Kong's large insurers' actual dividends over the past two-plus decades deviated very little from demonstrated returns. This isn't sentiment; it's data. [...] \n# 4. Can savings insurance really \"cross bull and bear\"?\nHong Kong savings insurance precisely fills that gap. It's not for short-term betting, but for anchoring long-term purchasing power. Its philosophy is simple: put money into a globally invested pool, let a professional asset manager run it, set a multi-year compounding cycle, then free your attention from daily ups and downs.",
+        "raw_content": null,
+        "id": "d32c61-13"
+      },
+      {
+        "url": "https://dl.iir.edu.ua/iir-news/top-hong-kong-insurance-companies-1767647399",
+        "title": "Quick Read: Top Hong Kong Insurance Companies",
+        "score": 0.43935645,
+        "content": "# Quick Read: Top Hong Kong Insurance Companies\n## Our Top Picks for Insurance Companies in Hong Kong\n### 1. AIA Hong Kong\nA financially stable insurer provides assurance that they can meet their long-term obligations to policyholders, which is paramount when choosing life or retirement products. Their extensive network of financial consultants provides personalized advice, helping individuals and families make informed decisions tailored to their unique circumstances. The breadth of AIA’s product portfolio is another reason for its prominence. [...] They cater to various life stages and financial goals, offering everything from basic term life insurance to sophisticated wealth management solutions. This means that whether you are a young individual starting your career or a seasoned investor looking to diversify your portfolio, AIA likely has a product that suits your needs. [...] Choosing AIA means opting for a reputable, financially sound, and customer-centric insurance provider that offers a comprehensive range of products and embraces innovation to serve its clients better. Their long-standing presence and deep understanding of the Hong Kong market make them a go-to choice for many seeking reliable insurance solutions and financial security.",
+        "raw_content": null,
+        "id": "baa3ac-14"
+      },
+      {
+        "url": "https://endowus.com/en-hk/insights/savings-insurance-hong-kong",
+        "title": "Savings insurance in Hong Kong: how to read the returns",
+        "content": "“Savings insurance” is among the most widely used financial products in Hong Kong: a long-term participating life policy, sold as a savings or retirement plan, handed with a benefit illustration that has two columns of numbers and one headline return. [...] \n# Where does savings insurance fit in a Hong Kong retirement plan?\nSavings insurance belongs in that discretionary layer. Whether it earns a place there depends on your personal preferences and risk profile. The questions to settle first are not about the rate, but rather how long the money can stay committed, in which currency you will eventually need it, and if the illustrated horizon is anywhere near your own.\n\n## Investment implications\n\nA participating policy combines life cover and accumulation in one contract. [...] The fulfilment ratio for the product series and the surrender value in each policy year should be checked.\n\nFor the accumulation years of a retirement account, Endowus offers globally diversified portfolios and Fund Smart, and Fixed-Rate Savings for shorter-term cash.",
+        "score": 0.41300356,
+        "raw_content": null,
+        "id": "17fa56-15"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/2879228861",
+        "title": "Is it worth buying savings-type insurance in Hong Kong?-zhihu - 知乎",
+        "content": "Meanwhile, many mainland families are choosing Hong Kong savings insurance, with long-term returns potentially reaching 6%. ... insurance company's performance,",
+        "score": 0.39776295,
+        "raw_content": null,
+        "id": "bd6d88-16"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/blog/finance/how-much-do-hong-kong-families-spend-each-month",
+        "title": "[Finance Wiz @Daniel] How much do Hong Kong families spend each month? 4 handy tips for building a savings plan!",
+        "score": 0.3934433,
+        "content": "For young people who are still new to financial planning, starting a family may bring many challenges, with one of the most important being how to accumulate enough funds to meet future expenses. Savings insurance, as a financial tool that combines both savings and insurance functions, can not only provide protection but also help young people build long-term savings plans to meet both medium-term and long-term goals. Below are three key benefits of savings insurance for young families: [...] The premiums and dividends in savings insurance are reinvested, managed by professional teams to achieve asset growth, allowing funds to grow steadily over time while ensuring risk control. The compound interest effect enables investors to realise long-term wealth growth.\n\nThis makes savings insurance an ideal wealth growth tool in the Hong Kong market, especially for those planning to start a family.\n\nSavings insurance: The cornerstone of financial planning for young families [...] As a relatively stable financial product, savings insurance provides solid financial protection for families when facing future expenses such as education, healthcare, and retirement. This is especially important in Hong Kong, a city with high living costs, where establishing an effective savings plan enables young people to lay a stable financial foundation for the future.",
+        "raw_content": null,
+        "id": "abc871-17"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/17644932575",
+        "title": "What are the benefits of buying a savings insurance in Hong Kong?-zhihu",
+        "score": 0.38670552,
+        "content": "logo\n\nPurchasing Hong Kong savings insurance has the following benefits:\n\n1\\. \\\\Revenue Aspects\\\\:\n\n\\- \\\\Higher Long-term Returns\\\\: Hong Kong savings insurance is typically dividend-paying insurance, consisting of guaranteed returns and expected returns. Over the long term, the expected yield is relatively high, with long-term returns potentially reaching 5% - 6.5% or even higher. [...] \\- \\\\USD-denominated Assets\\\\: Most Hong Kong savings insurance policies are priced in USD or HKD. For those who have overseas asset allocation needs, are concerned about currency risks, or have children studying abroad or future immigration plans, purchasing Hong Kong savings insurance can achieve diversified asset allocation, reducing risks such as currency depreciation. USD, as the world's primary reserve currency, has strong stability and liquidity in the international financial market. [...] \\- \\\\Flexible Withdrawal\\\\: Hong Kong savings insurance offers relatively flexible withdrawal options, without fixed forms or time limits. The policyholder can choose to withdraw the entire amount at once or receive a regular portion as educational funds, retirement funds, etc., to meet the financial needs of different life stages.\n\n4\\. \\\\Policy and Regulatory Aspects\\\\:",
+        "raw_content": null,
+        "id": "e6f008-18"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/blog/finance/how-to-grow-your-wealth-how-much-should-you-have-saved-by-30",
+        "title": "[Must-read for young people] How much should you have saved by 30? How to grow your wealth?",
+        "score": 0.38381448,
+        "content": "In this article, we will explore the financial goals you should aim for by 30 and effective saving strategies to help you navigate challenges with confidence and lay a solid foundation for your personal goals.\n\nAXA's Savings Plans\n\nAXA's savings plans offer sustainable wealth growth to save for your future while giving you protection.\n\nHow much should you have saved by 30? [...] With the high cost of living in Hong Kong and the many temptations to spend, it is crucial to resist these temptations and cultivate a regular saving habit. To ensure that saving remains consistent, consider investing in savings insurance and allocating a portion of your monthly income towards paying premiums. Insurance companies can automatically deduct the premiums from your designated bank account each month. [...] Additionally, savings insurance can support wealth transfer, ensuring that your legacy is passed on to your children after you are gone.\n\nChoosing the right savings insurance plan\n\nWhen selecting a savings insurance plan, consider the following key factors before making a decision:\n\nHow to ensure your savings goals are met?",
+        "raw_content": null,
+        "id": "2cf61d-19"
+      }
+    ],
+    "response_time": 1.12,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "96ef00b9-0623-4db9-ac80-ab9cac4cc23c"
+  }
+}

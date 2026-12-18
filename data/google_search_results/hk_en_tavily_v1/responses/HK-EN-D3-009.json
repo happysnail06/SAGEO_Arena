@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-009",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "How do customers describe the experience of surrendering a savings insurance policy with Manulife in Hong Kong?"
+  },
+  "request": {
+    "query": "How do customers describe the experience of surrendering a savings insurance policy with Manulife in Hong Kong?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:57:05.830665+00:00",
+  "response": {
+    "query": "How do customers describe the experience of surrendering a savings insurance policy with Manulife in Hong Kong?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/manage-your-account/surrendering-your-policy.html",
+        "title": "Surrendering your policy | Manulife HK",
+        "score": 0.40586078,
+        "content": "If you own a policy with an accumulated cash value, you can cancel or “surrender” your policy to withdraw that cash value or transfer it to another policy. Surrendering your policy, however, may hinder you from meeting your long-term financial objectives. Also, you may be unable to obtain a similar level of protection on the same terms in the future.\n\nInstead, you may have options to withdraw part of your policy value while maintaining your policy, such as: [...] We encourage you to contact your insurance advisor or call our Customer Service Hotline to discuss the options open to you for your policy and fully understand any associated impact on your coverage and/or future benefits.\n\nContact your insurance advisor for them to fill out the request form according to your instructions. Then, log in to the website or the app, follow the steps, review and submit the filled request form. [...] Your “guaranteed surrender value” may vary depending on product and how long you have held your policy. Please log on to ourwebsite to check your up-to-date policy value. Alternatively, you can refer to your most recent Policy Anniversary Statement or Policy Illustration (Hong Kong) / Standard Illustration (Macau) – both available online, please visit the “eStatement / eNotice” page after logging in – or consult your insurance advisor for the latest information.",
+        "raw_content": null,
+        "id": "629f42-00"
+      },
+      {
+        "url": "https://www.postclic.com/en-in/letters/health-wellness/cancellation-manulife",
+        "title": "Cancel Manulife Policy | Postclic",
+        "score": 0.3547683,
+        "content": "# Cancellation Manulife: Step-by-Step Guide\n## How to cancel Manulife\n### Step-by-step cancellation (after free-look)\n- Check your policy document for surrender or cancellation clauses and any applicable waiting periods or charges.\n- Submit a written request to surrender/cancel, including policy number, identity proof, and bank details for refund.\n- Follow up with customer care until the insurer issues the surrender payout or refund per the policy terms. [...] \n## Customer experiences\n### Positive feedback\nSome customers report satisfactory experiences and praise specific service aspects, though such comments are limited.\n\nPositive notes often refer to helpful agents or straightforward claim handling in isolated cases. [...] \n\n### Negative feedback and common themes\n- Complaints include delays in refunds, poor responsiveness, perceived hidden fees, and low surrender payouts for some products.\n- Some policyholders report long processing times for cancellations and difficulties accessing funds when surrendering policies.",
+        "raw_content": null,
+        "id": "c3b795-01"
+      },
+      {
+        "url": "https://insuranceasia.com/insurance/news/manulife-hong-kong-rolls-out-spectrum-life-plan",
+        "title": "Manulife Hong Kong rolls out Spectrum life plan | Insurance Asia",
+        "score": 0.2923932,
+        "content": "# Manulife Hong Kong rolls out Spectrum life plan\nThe Fixed Account pays interest daily, and its rate cannot drop below a guaranteed 2% a year. Manulife Hong Kong said that it will set the crediting rates at its discretion.\n\nFrom the second policy year, customers can ask to move money between the two accounts, subject to the policy terms and Manulife’s approval. If the life insured dies, the plan pays the greater of the account value and the notional amount, less applicable deductions. [...] Between the 11th policy year and the life insured’s 100th birthday, customers can withdraw funds without penalty up to a set limit, with Manulife's approval.\n\nA study by Manulife and FT Longitude found that 66% of affluent Hong Kong respondents are reshaping their portfolios to suit more adaptable lifestyles, whilst 48% overhauled their wealth planning over the past five years after a shift in life stage or family structure. [...] KC Cheung, chief product officer of Manulife Hong Kong and Macau, said the plan lets customers “adapt their protection and planning as their priorities evolve”.\n\nOn surrender, customers get the greater of the account value and a built-in minimum surrender value, after deductions. The minimum is built from net premiums compounded at 2% a year, less charges.\n\nCustomers can pay a single initial premium or add flexible planned premiums during the first five or 10 policy years.",
+        "raw_content": null,
+        "id": "d0a9ef-02"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/form-library.html",
+        "title": "Insurance Form Downloads | Manulife HK",
+        "score": 0.29188833,
+        "content": "Hospitalization\n\nAccident\n\nCritical Illness/ Female Benefit\n\nDisability/Premium Waiver\n\nDeath Benefit\n\nHospitalization and outpatient surgical\n\nOutpatient and dental\n\nIf choosing to surrender your policy at the next policy anniversary, you must apply within 60 days prior to the Anniversary Date. [...] If you need to surrender your policy, besides submitting the request form by mail / in person, you can contact your insurance advisor for them to fill out the request form according to your instructions. After that, simply log in to the website or the app, follow the steps to review and submit the filled request form. Enjoy an easy and convenient experience.\n\nOpening an InvestChoice Account [...] In person to either of the following eMPF Service Centres:  \nHong Kong Island: Unit 601B, 6/F, Dah Sing Financial Centre, No.248 Queen's Road East, Wanchai, Hong Kong  \nKowloon: Suites 1205-6, 12/F, Chinachem Golden Plaza, No. 77 Mody Road, Tsim Sha Tsui East, Kowloon  \nNew Territories: Suite 1802A, 18/F, Tower 2, Nina Tower, No. 8 Yeung Uk Road, Tsuen Wan, New Territories\n\nOffice hours:  \nMonday to Friday 9:00 am to 6:00 pm  \nSaturday 9:00 am to 1:00 pm  \nClosed on Sunday and Public Holidays",
+        "raw_content": null,
+        "id": "6382f9-03"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/QYZz2idE00Q5",
+        "title": "Manulife Hong Kong and Macau",
+        "content": "# Manulife Hong Kong and Macau\nwww.manulife.com.hk\nLegal name: Manulife (International) Limited\nAlso known as: manulife, manulife hong kong\nIndustry: Financial Services\nHeadquarters: Hong Kong\nLinkedIn: www.linkedin.com/company/manulife-hong-kong-and-macau · 35,982 followers [...] Description: Manulife Hong Kong has been a trusted name for more than 125 years, while we have served the Macau market for three decades. Since our operations began in Asia in 1897, we have grown into one of the top-tier providers of financial services, offering a diverse range of protection and wealth products and services to over 2.6 million customers in Hong Kong and Macau. We are committed to helping make decisions easier and lives better for our customers. [...] \n## Products and services\n- Business areas: Insurance Services, Wealth Management, Investment Management, Provident Fund Administration\n- Products: Life Insurance Plans, Health Insurance Plans, Critical Illness Protection Plans, Accident Insurance Plans, Disability Insurance Plans, Savings and Wealth Accumulation Products, Retirement Planning Products, Mutual Funds and Investment Products, Investment-Linked Life Insurance Plans, Tax-Deductible Insurance Products, Mandatory Provident Fund Schemes",
+        "score": 0.26101597600000004,
+        "raw_content": null,
+        "id": "e395f1-04"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/customer-feedback.html",
+        "title": "Customer Feedback | Insurance Services | Manulife HK",
+        "score": 0.24382246,
+        "content": "Providing you with world-class customer service is part of our mission. We want to hear about your experience with us. Whether it is a compliment or complaint, your feedback will help us serve you better.\n\nPlease have a look at our FAQ for some common answers to general concerns. [...] We are committed to always putting you first throughout the customer journey. If you feel you have not been treated in this way or if you want to share with us your experience, good or bad, we’d love to hear from you.\n\nWe treat all customer feedback and concerns with the highest priority. Please reach out to us either through your Manulife Insurance Advisor or one of the channels listed below.\n\nHow to Contact Us?\n\nHK [...] For example:  \nCompliment – \"Your contact center representative was very knowledgeable and helped answer my policy question in less than 5 minutes!\"  \nComplaint – \"I would like to know why my claim is taking so long to process? I was expecting an outcome 2 days ago.\"\n\nWe have several channels you can use to provide us with feedback.\n\nYour concerns are our concerns - it is best for you to contact us as soon as you feel something isn’t meeting your expectations.",
+        "raw_content": null,
+        "id": "fa94f3-05"
+      },
+      {
+        "url": "https://www.dbs.com.hk/private-banking/insurance/life-protection/manupremier-manuelite-protector",
+        "title": "ManuPremier Protector Insurance Plan | DBS Private Bank Hong Kong",
+        "score": 0.24328269,
+        "content": "The savings element is reflected in the surrender value (also known as ‘cash value’ in policy provision), which includes guaranteed cash value, non-guaranteed terminal bonus and any accumulated realized terminal bonus. The product is aimed at customers who can pay the premiums for the whole of the premium payment period. As a result, you are advised to save enough money to cover the premiums in the future. [...] You should be prepared to hold this product for the long term to achieve the savings target. However, under certain circumstances the surrender value could still be less than the total premiums you have paid, even though you hold the policy over a long period.&lt;/li&gt;&lt;li&gt;Credit Risk - Any premiums you paid would become part of Manulife’s assets and so you will be exposed to Manulife’s credit risk. [...] Manulife’s financial strength may affect its ability to meet the ongoing obligations under the insurance policy.&lt;/li&gt;&lt;li&gt;Risk from cashing in (surrender) early - If you cash in the policy, the amount Manulife will pay is the surrender value worked out at the time you cash in the policy, less any amount you owe Manulife. Depending on when you cash in your policy (whether in full or part), this may be considerably less than the total premiums you have paid. You should refer to the",
+        "raw_content": null,
+        "id": "d5365d-06"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-hong-kong-reports-strong-results-for-third-quarter-and-first-nine-months-of-2018.html",
+        "title": "Solid Gowth for Q3 and first half of 2018 | Manulife HK",
+        "score": 0.23792988,
+        "content": "“Manulife remains focused on customers and meeting their needs with tailored product solutions and enhanced customer experiences. This customer-first strategy has brought us another quarter of solid growth,” said Guy Mills, Chief Executive Officer of Manulife Hong Kong. “At the same time, we have expanded the number of our agents to a record level to offer customers stronger expert support they need to plan for their financial and protection needs.” [...] 1 MPF scheme sponsor position in Hong Kong, with a market share of 23% in terms of assets under management as at September 30, 2018, and 36.5% in terms of estimated net cash flows for the period from July 1 to September 30, 2018. “In the third quarter, we completed the restructure of our MPF schemes, resulting in greater operational efficiency and savings which we have been passing back to our MPF customers through a broad fee reduction,” Mr. Mills added. [...] \n\nManulife Hong Kong has been enhancing customer experiences with a host of digital solutions. About 40% of its eligible customers are already using “claimsimple.hk”, a simple, fast and convenient online claims platform launched since early 2018. During the third quarter, the company further upgraded its electronic point of sales tools of its agency force to streamline the policy purchase process, giving customers a better experience.",
+        "raw_content": null,
+        "id": "447857-07"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-hk-appoints-albert-mak-cao.html",
+        "title": "Manulife Hong Kong Appoints Albert Mak as Chief Agency Officer | Individuals| Manulife HK",
+        "score": 0.22473529,
+        "content": "Agree\n\nManulife has recently identified fraudulent SMS messages claiming to be from “Manulife” or “宏利”. These messages claim that the recipient has taken out a savings insurance policy and that a payment will be deducted from an account in the recipient’s name. They also provide a suspicious phone number and encourage the recipient to call for enquiries or cancellation. Please note that these SMS messages and their contents are fraudulent and were not issued by Manulife.",
+        "raw_content": null,
+        "id": "5f490b-08"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/NpEDzdbYcbFs",
+        "title": "Manulife",
+        "content": "# Manulife\nwww.manulife.com\nLegal name: Manulife Financial Corporation\nAlso known as: the manufacturers life insurance company\nIndustry: Insurance\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/manulife-financial · 421,645 followers\n\nDescription: Manulife is a leading international financial services group that helps people make their decisions easier and lives better. [...] \n## Products and services\n- Business areas: Insurance Services, Wealth Management, Financial Planning, Retirement Planning\n- Products: Life Insurance, Annuities, Investment Products, Retirement Planning Services, Wealth Management Services, Financial Advisory Services\n- Categories: insurance, finance/finance, customers, canada, advisors, services, finance, financial exchanges, financial services, financial-services, financial-management, investment-management [...] \n## Locations\n- Offices:\n  - 500 King St N, Waterloo, ON N2L, CA\n  - 223-231 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 25 Water St S, Kitchener, ON N2G 4Z4, CA\n  - 200 Bloor St E, Toronto, Ontario M4W, CA\n  - 250 Bloor St E, Toronto, ON M4W 1E6, CA\n  - 223 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 51 Bras Basah Rd, Singapore, Singapore 189554, SG\n  - Quezon Ave 1050, Quezon City, National Capital Region, PH\n  - Jalan Jenderal Sudirman, Lombok Barat, West Nusa Tenggara 83311, ID",
+        "score": 0.21895157680000002,
+        "raw_content": null,
+        "id": "0e1db4-09"
+      },
+      {
+        "url": "https://www.manulife.com/sg/about-us/news/manulife-launches-manuglobal-saver-to-help-people-accumulate-wealth",
+        "title": "Manulife launches ManuGlobal Saver to help people accumulate wealth | Manulife",
+        "score": 0.21190567,
+        "content": "# Manulife launches ManuGlobal Saver to help people accumulate wealth\nDanny Lee, Chief Product Officer, Manulife Hong Kong and Macau. “When it comes to wealth accumulation, acting sooner buys customers time to reap the long-term potential benefits. ManuGlobal Saver complements Manulife’s current holistic saving portfolios, allowing customers to tap into the potential of global currencies.”\n\n \n\nKeen interest in multi-currency insurance products [...] A recent survey\\ conducted by Manulife Hong Kong indicated that 42% of respondents find multi-currency insurance products appealing. Over half of respondents (57%) are interested in purchasing such a plan for themselves or their family members. When Manulife took a deeper dive into respondents who have children, 66% were eager to learn more about the plan, indicating higher interest among parents. [...] \\ Survey conducted between November 2021 to January 2022 surveyed 502 Hong Kong working individuals aged 25 to 60 with monthly personal income HKD20,000 or above, who currently own or intend to purchase any insurance products and are likely to migrate to other countries in the next 5 years.\n\n\\ The accumulation interest rate for building up the realized terminal bonus left with Manulife is not guaranteed and Manulife may change it from time to time.",
+        "raw_content": null,
+        "id": "93e4e6-10"
+      },
+      {
+        "url": "https://www.dbs.com.hk/personal/insurance/life-protection/incomeguard-critical-illness-protector",
+        "title": "IncomeGuard Critical Illness Insurance Plan| DBS Hong Kong",
+        "score": 0.2024432,
+        "content": "You should be prepared to hold this product for the long term to achieve the savings target. However, under certain circumstances the surrender value could still be less than the total premiums you have paid, even though you hold the policy over a long period.&lt;/li&gt; &lt;li&gt;Credit Risk - Any premiums you paid would become part of Manulife’s assets and so you will be exposed to Manulife’s credit risk. [...] Manulife’s financial strength may affect Manulife’s ability to meet the ongoing obligations under the insurance policy.&lt;/li&gt; &lt;li&gt;Risk from cashing in (surrender) early - If you cash in the policy, the amount Manulife will pay is the surrender value worked out at the time you cash in the policy, less any amount you owe Manulife. Depending on when you cash in your policy (whether in full or part), this may be considerably less than the total premiums you have paid. You should refer to [...] the proposal for the illustrations of the surrender value Manulife projects.&lt;/li&gt; &lt;li&gt;Please refer to the product leaflet for details of product risks.&lt;/li&gt;&lt;/ul&gt;&lt;/li&gt; &lt;li&gt;The Bank, being registered with the Insurance Authority as a licensed insurance agency, is appointed as an insurance agency of Manulife for the distribution of life insurance products in the Hong Kong Special Administrative Region.&lt;/li&gt; &lt;li&gt;The Bank",
+        "raw_content": null,
+        "id": "80b45a-11"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/manulife-hong-kong-and-macau_manulife-hong-kong-has-launched-genesis-activity-7191007051949436930-iYVM",
+        "title": "Manulife Hong Kong has launched “Genesis”, a new participating life-insurance savings plan, designed to accelerate long-term savings with first-in-market features and value-added services. At the… | Manulife Hong Kong and Macau",
+        "score": 0.19329962,
+        "content": "# Manulife Hong Kong and Macau’s Post\nof features and value-added services including:    ⭐ Total Internal Rate of Return as high as 7.19% at the end of the 100th policy year\\, allowing for potential wealth transfer to the next generation ⭐[Market-first]\\\\ “Easy Choice”, a flexible withdrawal option that enables customers to receive regular non-guaranteed income drawn from the terminal bonus^, after their total premium has been paid in full and for as long as the policy remains in force ⭐ [Market-first]\\\\ \"Body and Mind Advance [...] \\This figure is not guaranteed and are based on a policy with a 5-year payment term and USD as the policy currency, assuming that throughout the policy term, (i) no Body and Mind Advance Benefit has been exercised; (ii) no policy loan is taken out; (iii) no currency switch option has been exercised; (iv) no Easy Choice or realization option has been exercised; (v) no withdrawal is made through reduction of the notional amount; and (vi) no premium holiday has been exercised, and all premiums [...] are paid annually in full when due.  \\\\The statement about first-in-market features is based on comparisons with other publicly available savings insurance plans issued by Hong Kong’s major life insurance companies for individual customers as of April 2024.  ^The terminal bonus is not guaranteed. Manulife will review and adjust the terminal bonus at least once a month, but Manulife may do so more often.",
+        "raw_content": null,
+        "id": "502394-12"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/products/understanding-your-participating-policy/fulfillment-ratio.model.json",
+        "title": "https://www.manulife.com.hk/en/individual/products/understanding-your-participating-policy/fulfillment-ratio.model.json",
+        "score": 0.19178137,
+        "content": "aem-Grid--12 aem-Grid--default--12\",\"columnCount\":12,\"appliedCssClassNames\":\"xfpage-footer\\_\\_layout-container\",\":items\":{\"experiencefragmentmf\":{\"fragmentPath\":\"/content/experience-fragments/insurance/hongkong/footer-experience-fragment/master-en-hk\",\"text\":\"ABOUT US Our Business Our people Newsroom Investor Relations Annual Disclosures Corporate Social Responsibility Join us Fulfillment and Total Cash Value ratio for participating insurance products Our Business Our people Newsroom Investor [...] Insurance\",\"xdm:linkURL\":\"/en/individual/products/life/life-protection.html\"}}},{\"id\":\"leftnavigation-dd1bcf3047-item-af750e14fd\",\"path\":\"/content/insurance/hk/en/individual/products/save/savings\",\"children\":[],\"level\":1,\"active\":false,\"current\":false,\"lastModified\":1792565330890,\"url\":\"/content/insurance/hk/en/individual/products/save/savings.html\",\"description\":\"\\u003Cp\\u003EManulife Savings Insurance assist you to accumulate wealth through plans with various premium payment periods. Compare [...] plans with savings element\",\"xdm:linkURL\":\"/en/individual/products/save/savings.html\"}}},{\"id\":\"leftnavigation-dd1bcf3047-item-aa2762f237\",\"path\":\"/content/insurance/hk/en/individual/products/health/vhis\",\"children\":[],\"level\":1,\"active\":false,\"current\":false,\"lastModified\":1783578195541,\"url\":\"/content/insurance/hk/en/individual/products/health/vhis.html\",\"description\":\"\\u003Cp\\u003EManulife is a registered provider of Voluntary Health Insurance Scheme certified plans to protect you and your",
+        "raw_content": null,
+        "id": "4cd12f-13"
+      },
+      {
+        "url": "https://adv.portfolio-adviser.com/manulife-rolls-out-two-hong-kong-savings-plans",
+        "title": "Manulife rolls out two Hong Kong savings plans | PA Adviser",
+        "score": 0.17567945,
+        "content": "Log In\n\nLog in\n\nMANAGE\n\nSubscribe\n\nlogin\n\nLog in\n\nPA Adviser\n\n# Manulife rolls out two Hong Kong savings plans\n\nThe solutions will help customers prioritise ‘guaranteed returns or potential growth’\n\nSearch PA Adviser\n\nRobbie Lawther\n\nSavers in Hong Kong will have more solutions to choose from following financial services group Manulife unveiling two savings plans. [...] Customers can opt for the ManuGrand Saver, which offers a higher guaranteed cash value for extra stability, or ManuImperial Saver for a higher non-guaranteed cash value for a potential higher return.\n\nThe firm said ManuGrand Saver will suit those “who value certainty in their financial planning”, while ManuImperial Saver “targets those with a higher risk appetite”. [...] \n## Details of plans\n• The option to lock in gains – To realise long-term savings gains without cashing in the policy, customers can lock in up to 50% of the terminal bonus on their policy anniversary, from the 15th year onwards. This amount is added to the annual dividend accumulation, where it earns interest and can be withdrawn as needed.",
+        "raw_content": null,
+        "id": "37e90c-14"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/demo-business-review/test/manulife-hong-kong-garners-four-major-awards-at-imoney-insurance-excellence-awards.html",
+        "title": "Manulife Hong Kong garners four major awards at iMoney Insurance Excellence Awards",
+        "score": 0.16424818,
+        "content": "Guy Mills, Chief Executive Officer of Manulife Hong Kong, said, “These awards are a testimony to our determination to do the right thing for our customers. We excel in the areas that are important to customers in Hong Kong — from MPF to critical illness protection and the claims experience. We will keep pushing limits to bring best-in-class products and services to our customers, helping make decisions easier and lives better.” [...] It also features a guaranteed and level premium, along with life protection and long-term savings, to allow for better financial planning4.\n\nInnovations that enhance the customer experience are a key pillar of Manulife’s digital strategy. Winning both the “Best Insurtech Innovation (Customers)” award and “Best Claims Service” for 2018, Manulife’s eClaims solution, hosted on claimsimple.hk, is a prime example of digitalization in action. [...] Launched in January 2018, this online claims service with easy access from any digital device and a no-fuss login radically simplifies and automates the claims process so that submissions can be completed in as little as one minute. About 40% of eligible customers are already using this web-based platform to submit claims. As measured by the Net Promoter Score (NPS), customer satisfaction for eClaims is 30 points higher than traditional paper-based claims.",
+        "raw_content": null,
+        "id": "025c94-15"
+      },
+      {
+        "url": "https://www.manulife.com/en/news/manulife-hong-kong-launches-two-new-savings-plans.html",
+        "title": "https://www.manulife.com/en/news/manulife-hong-kong-launches-two-new-savings-plans.html",
+        "score": 0.14402843,
+        "content": "Manulife Hong Kong launches two new savings plans\n*          search \nSkip to main contentSkip to notification content [...] \n    *   Image 37: MalaysiaImage 38: MalaysiaMalaysia\n    *   Image 39: PhilippinesImage 40: PhilippinesPhilippines\n    *   Image 41: SingaporeImage 42: SingaporeSingapore\n    *   Image 43: TaiwanImage 44: TaiwanTaiwan\n    *   Image 45: VietnamImage 46: VietnamVietnam\n*   Image 47: NewsImage 48: NewsNews [...] \n    *   [Image 63: Past events![Image 64: Past events](",
+        "raw_content": null,
+        "id": "a4bb81-16"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-hong-kong-launches-genesis-centurion-insurance-plan-and-prestige-achiever-insurance-plan.html",
+        "title": "Manulife Hong Kong Launches Genesis Centurion Insurance Plan and Prestige Achiever Insurance Plan | Manulife HK",
+        "score": 0.14294825,
+        "content": "For Immediate Release\n\nHong Kong – Manulife Hong Kong today announced the launch of two new participating life insurance savings plans — Genesis Centurion Insurance Plan and Prestige Achiever Insurance Plan — designed to help customers achieve financial goals with enhanced flexibility and growth potential. [...] The non-guaranteed figures shown (such as projected total internal rate of return and the projected surrender value, where applicable) are estimates based on the current terminal bonus projection. They are not guaranteed and may vary depending on policy currency, premium payment term, and payment mode. The actual figures (such as actual terminal bonus, actual total internal rate of return and actual surrender value, where applicable) may be higher or lower than those illustrated. [...] 9 The description about this policy service being 'first-in-market' is based on comparisons with other publicly available long-term participating life insurance products with a savings element issued by Hong Kong’s major life insurance companies for individual customers as at January 4, 2026.\n\nAbout Manulife Hong Kong",
+        "raw_content": null,
+        "id": "a5ff94-17"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/manage-your-account/online-transfer-or-withdraw-policy-value-user-guide.html",
+        "title": "Online insurance policy value withdrawal user guide | Manulife HK",
+        "score": 0.14092636,
+        "content": "Manulife Hong Kong website\n\nAfter logging into the Manulife Hong Kong website, click on \"Accounts\" from the menu bar and select \"Transfer / withdraw policy value\".\n\nSelect eligible policies.\n\nWithdrawal:\n\nChoose the policy value amount to be withdrawn and payment method.\n\nTransfer:\n\nChoose the policy value amount to be transferred and the purpose of transfer\n\nIf you have no identity document (ID) in our records\n\nSubmit a copy of valid ID document [...] Review details, confirm declaration & authorization, and submit instructions\n\nYou will receive SMS and email acknowledgment upon online submission. You can also go to Accounts &gt; Policy / account activity summary on Manulife Hong Kong digital service platform to view your instruction record.\n\nRemarks: [...] \n- This function is not applicable to joint-owners / company-owned policies and individual-owned Investment-linked Assurance Schemes (ILAS) or Universal Life policies issued in Hong Kong or Macau.\n- Transfer / Withdraw Policy Value covers Dividend, Coupon, Paid-up Additions Cash Value, Premium Refund Benefit, etc. under eligible policies.\n- SMS only covers customers with mobile number in Hong Kong, Macau and China.",
+        "raw_content": null,
+        "id": "1763db-18"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/newsroom/manulife-hk-launches-spectrum-universal-uife-insurance-plan.html",
+        "title": "Manulife HK Launches Spectrum Universal Life Insurance Plan | Corporations | Manulife HK",
+        "score": 0.13764834,
+        "content": "“As customers think more holistically about protecting their families and building a lasting legacy, they increasingly value solutions that can support both priorities over the long term,” said KC Cheung, Chief Product Officer of Manulife Hong Kong and Macau. “Spectrum brings together whole-life protection, opportunities for wealth accumulation and safeguards designed to provide greater stability in policy value. [...] 4 If a withdrawal exceeds the applicable Penalty Free Withdrawal Limit, the amount exceeding the limit will reduce the Notional Amount by the same amount and may be subject to an applicable surrender charge. Any unused Penalty Free Withdrawal Limit cannot be carried forward to the next policy year. Please refer to the policy provisions for details. [...] Upon approval of the conversion request, the new plan will be issued, this policy will be terminated, and the applicable Net Surrender Value will be payable. This option may only be exercised once and, once exercised, cannot be reversed.",
+        "raw_content": null,
+        "id": "038390-19"
+      }
+    ],
+    "response_time": 1.35,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "d685bb94-8276-4e1c-9c7b-434280568261"
+  }
+}

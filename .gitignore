@@ -1,0 +1,26 @@
+.env*
+!.env.example
+.venv/
+__pycache__/
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+
+# Captured webpage bodies stay outside Git; retain manifests and URL mappings.
+data/corpus/documents*.json*
+data/corpus/*/documents.jsonl
+data/corpus/*/capture_conflicts.jsonl
+data/corpus/*/sources/crawl_documents.jsonl
+
+# Rebuildable artifacts and machine-specific experiment configuration.
+experiments/**/baseline_index/lucene/
+experiments/**/baseline_index/jsonl/*/
+experiments/**/index/
+experiments/**/*_passage_texts.json
+experiments/**/model_config.json
+experiments/**/runtime_config.json

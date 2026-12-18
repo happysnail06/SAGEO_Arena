@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-004",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "What is Manulife's reputation for customer service responsiveness in Hong Kong?"
+  },
+  "request": {
+    "query": "What is Manulife's reputation for customer service responsiveness in Hong Kong?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:57.482429+00:00",
+  "response": {
+    "query": "What is Manulife's reputation for customer service responsiveness in Hong Kong?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/customer-feedback.html",
+        "title": "Customer Feedback | Insurance Services | Manulife HK",
+        "score": 0.6854233,
+        "content": "Providing you with world-class customer service is part of our mission. We want to hear about your experience with us. Whether it is a compliment or complaint, your feedback will help us serve you better.\n\nPlease have a look at our FAQ for some common answers to general concerns. [...] We are committed to always putting you first throughout the customer journey. If you feel you have not been treated in this way or if you want to share with us your experience, good or bad, we’d love to hear from you.\n\nWe treat all customer feedback and concerns with the highest priority. Please reach out to us either through your Manulife Insurance Advisor or one of the channels listed below.\n\nHow to Contact Us?\n\nHK [...] For example:  \nCompliment – \"Your contact center representative was very knowledgeable and helped answer my policy question in less than 5 minutes!\"  \nComplaint – \"I would like to know why my claim is taking so long to process? I was expecting an outcome 2 days ago.\"\n\nWe have several channels you can use to provide us with feedback.\n\nYour concerns are our concerns - it is best for you to contact us as soon as you feel something isn’t meeting your expectations.",
+        "raw_content": null,
+        "id": "f63e7d-00"
+      },
+      {
+        "url": "https://www-aem-stage.igp.manulife.ca/content/dam/igp/documents/en/partners/local-partners/igp-local-link-hong-kong-manulife.pdf",
+        "title": "Manulife Hong Kong:",
+        "score": 0.49367937,
+        "content": "# Manulife Hong Kong:\n## Your Local Link to IGP in Hong Kong\n### Why Partner with Manulife Hong Kong\n- Proven Experience and Reliability – Manulife Hong Kong has been a trusted name for 125 years. Since it started serving customers in Hong Kong in 1897, Manulife Hong Kong have grown to become one of the country’s top providers of financial services, offering a diverse range of protection and wealth products and services to 2.4 million customers in Hong Kong and Macau. [...] \n- Well-recognized Services – No. 1 Customer Satisfaction Insurance Brand in Hong Kong for 5 consecutive years by YouGov Brand Tracking during January 1, 2018 - December 31, 2022.2\n- Comprehensive Solutions-A broad product and service portfolio is designed to help people make their decisions easier and lives better and strives to cater to the protection and wealth management needs of individual and corporate customers. [...] \n### Recent Awards & Recognitions\nnd consecutive year) Insurance Company of the Year (2<sup>nd</sup> -MPF Provider of the Year (2 consecutive year) -Also recognized in 11 other categories, including:  five Excellence awards in Life Insurance, Critical Illness, Qualifying Deferred Annuity, MPF Product/Service, and Training Program of the Year; and  six Outstanding awards in Saving Plan, Medical Care, Voluntary Health Insurance, Life & Wealth Management Insurance (Product/ Service), Integrated Marketing (Product), and Corporate",
+        "raw_content": null,
+        "id": "9ad4e4-01"
+      },
+      {
+        "url": "https://www.scmp.com/presented/business/topics/trusted-name-125-years/article/3177339/125-years-how-hong-kong-and",
+        "title": "125 years: how Hong Kong and Manulife, the city’s longest-continuous insurer, are entwined | South China Morning Post",
+        "score": 0.43674216,
+        "content": "A trusted name for 125 years\n\nBusiness\n\n# 125 years: how Hong Kong and Manulife, the city’s longest-continuous insurer, are entwined\n\n###  Company stays with the city through many ups and downs, including wartime invasion, stock market crashes and epidemics  Agents’ dedication to serving their customers recognised by awards and highlighted by record-breaking business performance\n\nPaid Post:Manulife Hong Kong\n\n8-MIN READ8-MIN\n\nManulife’s agents pictured in Central in 1977. Photo: Manulife [...] Manulife’s faith in the city’s potential pays off as the sales team of its South China Branch, based in Hong Kong, wins the Manulife President’s Trophy in 1932 – recognising the outstanding achievements of the top insurance sales team compared with the company’s other global branches. It is a huge accomplishment for a small overseas branch – the first of many such successes for the Hong Kong team in the ensuing decades – and a clear sign of the city’s thriving economy.\n\nPhoto: Manulife [...] Sound and proactive policies help the city’s economy to rapidly expand. In the 1960s, Hong Kong – along with Singapore, South Korea and Taiwan – becomes known as one of the region’s four Asian Tigers. Manulife recognises the city’s potential and strengthens its commitment by renaming its South China Branch the Hong Kong Branch in 1959 and increasing its sales team to 30 full-time agents by 1962.\n\nAn Asian Tiger\n\n1970s: educated ‘middle class’ workforce",
+        "raw_content": null,
+        "id": "503e68-02"
+      },
+      {
+        "url": "https://nz.trustpilot.com/review/www.manulife.ca",
+        "title": "Manulife is rated \"Bad\" with 1.2 / 5 on Trustpilot",
+        "score": 0.3579041,
+        "content": "# Manulife Reviews\n## Review summary\nConsidering 132 reviews, most reviewers were let down by their experience overall. Customers frequently struggled with unresponsive customer support, exceedingly long phone hold times, and severely delayed claim processing across multiple departments. Many people reported that financial requests were frequently denied or ignored without proper explanation, creating immense stress for individuals w aiting on payments. [...] \n## Customer service\n### Was this summary helpful?\n\n### What people talk about most\n\nConsumers find customer service to be a source of deep frustration, reporting extremely long wait times and... See more\n\n## Claim\n\nReviewers highlight deep frustration with claim processing, noting that consumers frequently face extended... See more\n\n## Payment\n\nCustomers had negative experiences with payment, reporting immense frustration over prolonged delays and a... See more [...] \n## Staff\n### Reviews shaping this summary\nIn 5 decades of banking Manulife Wealth Inc provided the single worst service I have ever encountered. A simple withdrawal transaction took more than four week and not a single advisor or customer ser... See more\n\nUseful\n\nShare\n\nSee all 618 reviews\n*  ",
+        "raw_content": null,
+        "id": "0aa15e-03"
+      },
+      {
+        "url": "https://www.manulife.com/en/news/manulife-hong-kong-appoints-new-coo-oct-2021.html",
+        "title": "Manulife Hong Kong appoints new Chief Operations Officer to drive operational excellence | Manulife",
+        "score": 0.32509187,
+        "content": "# Manulife Hong Kong appoints new Chief Operations Officer to drive operational excellence\nIn her role, Ms. Au Yeung is responsible for driving Manulife Hong Kong's operational strategies and leading its core insurance operations such as underwriting, claims, policy administration, office and agency support, high-net-worth operations and customer service functions. She also oversees the Company's efforts to further strengthen its strong service culture, ensuring a relentless pursuit of excellence for both its policyholders and distribution channels. [...] Ms. Au Yeung joins Manulife from Prudential Hong Kong Limited, where she most recently headed up the function of customer service, claims, medical network and policy administration. Before Prudential, she had served at a few other multinational insurers overseeing their operations, customer service and relations, as well as relationship management. [...] This appointment reflects Manulife’s strategic focus on transforming its customer experience by developing more customer-centric services and processes and deploying new digital tools, as well as optimizing support for its growth-focused agency force. Ms. Au Yeung will play a pivotal role in driving the Company's Operations Transformation and Customer Experience agenda.\n\nAbout Manulife Hong Kong",
+        "raw_content": null,
+        "id": "4108e4-04"
+      },
+      {
+        "url": "https://www.comparably.com/brands/manulife",
+        "title": "Manulife NPS & Customer Reviews | Comparably",
+        "score": 0.31997076,
+        "content": "Manulife\n\nMarketing or Exec? Claim Your Free Account\n\nManulife's Logo  \n\\\nManulife\n\nRate this Brand\n\nManulife's Logo\n- Brand Overview\n- NPS\n- Customer Reviews\n- Customer Loyalty\n- Product Quality\n- Pricing Info\n- CSAT\n- Customer Service\n⋮\n\nRate this Brand\n1. Home\n2. Brands\n3. Manulife [...] \n\n# About Manulife's Brand\nAmong its major competitors, Manulife is ranked in 2nd place for NPS while Rbc is 1st, and Sun Life is 3rd.Their current market cap is $35.59B\n\n### Brand at a Glance\n\n72%\n\nCustomer Loyalty\n\n3.6/5\n\nProduct Quality\n\n3.5/5\n\nPricing\n\n3.5/5\n\nCustomer Service\n\nPRO Demo Our Brand Intelligence Solutions\n## Manulife Ranking\n- #2 / 4 of its competitors [...] \n# Manulife Customer Reviews\nOut of the 8 Manulife customer reviews 5 were positive and 3 were constructive. Manulife customer reviews reflect that more than half of the customers have a favorable experience using the products/services of the company.\n\nAll Reviews\n\nPositive Reviews\n\nConstructive Reviews",
+        "raw_content": null,
+        "id": "66fbe8-05"
+      },
+      {
+        "url": "https://www.manulife.com/content/dam/manulife-com/ca/company-news-and-communications/pas/en/2025/MFC_SR_2025_EN.pdf",
+        "title": "2025 Manulife Sustainability Report",
+        "content": "# Health and Safety\n## Occupied Real Estate\n(BCA Green Mark Platinum) and Hong Kong (WELL Core Certificate \n\nPlatinum). Our current portfolio in mainland China also includes \n\nleases in 13 buildings certified LEED Gold and LEED Platinum. 2025 Sustainability Report Introduction  Sustainable Investing  Environmental  Social  Governance  Data Appendices \n\n# Customer \n\n# Experience \n\nOur Strategy Summarized \n\n• We are committed to providing high-quality products and \n\nservices to help our customers live longer, healthier, more [...] \n## Customer Experience\ntransparency, and responsiveness of our customer interactions. \n\n• Our proprietary VOICE platform  is a core example of this \n\nprogress. Powered by AI, VOICE analyzes feedback and signals from \n\nacross our customer touchpoints — not only surveys but also the \n\nfull spectrum of day -to -day interactions — to help us understand \n\nhow customers experience our products and services in real time. \n\nThe platform provides a continually refreshed view of customer [...] questions efficiently and confidently. This capability reduces search \n\ntime, improves clarity and consistency across responses, and \n\nultimately supports enhancements to the quality and speed of service \n\nwe provide to customers, demonstrating how AI is strengthening both \n\nour operational efficiency and customer experience. \n\nTotal Manulife Customers (millions) \n\n2020 \n\n30 \n\n2021 \n\n33 \n\n2022 \n\n34 \n\n2023 \n\n35 \n\n2024 \n\n36 \n\n2025 \n\n37 \n\nGlobal Customer Net Promoter Score (rNPS) \n\n2017 \n\n1",
+        "score": 0.31721473,
+        "raw_content": null,
+        "id": "bdc49c-06"
+      },
+      {
+        "url": "https://nz.trustpilot.com/review/www.manulife.ca?page=5",
+        "title": "Manulife Reviews | Read Customer Service Reviews of www.manulife.ca | 5 of 26",
+        "score": 0.29128316,
+        "content": "# Manulife Reviews 536\n## Review summary\nCustomers frequently report problems with the overall service, describing it as a nightmare and highlighting a lack of understanding or compassion. The payment process is often criticized for being slow, with many experiencing long waits for funds, while response times from the company are consistently reported as poor.See more [...] \n## Response time\n### Based on these reviews\nManulife. This insurance company does not care about its customers. They refuse to provide clear explanations, show no effort to understand claims, and completely ignore the human side of people’s sit... See more\n\nRated 1 out of 5 stars\n\nTheir customer service is awful, their claims process is a complete joke. They deny payouts for items on their benefits, then accept them when you submit them a second time wasting a full month as the... See more\n\nRated 1 out of 5 stars [...] In 5 decades of banking Manulife Wealth Inc provided the single worst service I have ever encountered. A simple withdrawal transaction took more than four week and not a single advisor or customer ser... See more\n\nRated 1 out of 5 stars\n\nAbsolutely terrible. The amount of stress created by Manulife makes any illness worse!!!???? All the \"proof\" needed after a Dr literally just sent in the ridiculous paperwork, is unnecessary. Lack of... See more\n\nRated 1 out of 5 stars",
+        "raw_content": null,
+        "id": "70ddf4-07"
+      },
+      {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0321/2025032101765.pdf",
+        "title": "2025 Management information circular",
+        "content": "This underscores our focus on accelerating profitable growth and our commitment to achieving 50% of total company core earnings from the Asia region • Expanded Manulife Pro, our proprietary offering for top-tier agents, to Indonesia, Japan, and Hong Kong, providing selected agents with unique resources such as dedicated underwriting support and enhanced customer engagement services.",
+        "score": 0.27786472,
+        "raw_content": null,
+        "id": "eebb84-08"
+      },
+      {
+        "url": "https://ca.2shay.co/manulife",
+        "title": "https://ca.2shay.co/manulife/",
+        "score": 0.2672169,
+        "content": "Manulife customer service: phone number, hours & reviews\n\nSkip to content\n\nImage 1: 2Shay\n\nImage 2: 2Shay\n\nCustomer careCustomer care\n\nMenu\n\nImage 3: 2Shay\n\nMenu\n*   Down Radar\n*   Questions & Answers [...] \nImage 4: Manulife\n\nThe company strives to keep its customers content and offer them consistent and efficient customer care and support via its official website.\n\nSo, let’s review what Manulife has to offer to its customers.\n\n How to Get in Touch with Manulife Customer Care\n1.   Find an Advisor\n2.   FAQs\n3.   Contact Manulife\n    *   Group Plans\n    *   Insurance\n    *   Investments:\n    *   Wealth Management:\n    *   Corporate\n4.   Find a Form\n5.   Support\n6.   The Bottom Line [...] \nWrite a review\n\nHere are some ways in which Manulife delivers excellent customer support services.\n\nFind an Advisor\n\nImage 5: manulife-find-advisor\n\nManulife has an incredibly helpful “Find an advisor” webpage on its website. This webpage has four varied categories that you can choose from to find an advisor for your specific query.",
+        "raw_content": null,
+        "id": "3e7404-09"
+      },
+      {
+        "url": "https://services.citi.com/clients/manulife-international-hong-kong-limited",
+        "title": "Manulife International (Hong Kong) Limited",
+        "score": 0.23318209,
+        "content": "Supports the capital market issuance and transaction execution needs of global institutions\n\nCiti customer service representatives are available to answer your questions and help you find what you need.\n\nPlease be advised that this form is not intended for urgent inquiries or servicing requests. For such matters, kindly contact your Citi representative directly.\n\nYou can report your lost/stolen/suspected fraud Corporate Card details by contacting our Citi Customer Service by phone: [...] You can report your lost/stolen/suspected fraud Corporate Card details by contacting our Citi Customer Service by phone or by email: customerservice.commcards@citi.com Cardholder Customer Service: 000 800 050 8767 (+6568042767) Programme Administrators: 000 800 050 8767 (+6568042767) PA Passcode: 87539247\n\nYou can report your lost/stolen/suspected fraud Corporate Card details by contacting our Citi Customer Service by phone or by email: commcard.indonesia@citi.com [...] You can report your lost/stolen/suspected fraud Corporate Card details by contacting our Citi Customer Service by phone or by email: commcards.th@citi.com\n\nLocal: +66 2 232 4299\n\nInternational: +66 2 232 4299\n\nLocal: 0 850 222 0 500\n\nInternational: +90 850 222 0 500\n\nLocal: (044) 495 64 65\n\nInternational: +38 (044) 495 64 65\n\nLocal: 6005 222 30\n\nInternational: +971 6005 222 30\n\nLocal: +44 20822 84700\n\nInternational: +44 20390 12815\n\nLocal: 800-248-4553\n\nInternational: 904-954-7314",
+        "raw_content": null,
+        "id": "fa1ff3-10"
+      },
+      {
+        "url": "https://www.wikifx.com/en/dealer/7071663270.html",
+        "title": "Manulife Review - Does It Provide Financial Services? - WikiFX",
+        "score": 0.22867282,
+        "content": "0  1  2  3  4  5  6  7  8  9\n\n# Manulife\n\nHong Kong Hong Kong | 5-10 years\n\nListed  Regulated in Hong Kong | Derivatives Trading License (AGN) | Global Business | Medium Risk\n\nTime Machine\n\nRating Index\n\n6.93\n\n#### Influence\n\nInfluence\n\nA\n\nInfluence Index NO.1\n\nCanada Canada  8.77\n\nSurpassed 69.30% brokers\n\nBusiness Region  Search Statistics  Ad Campaigns  Social Media Index\n\n#### Contact\n\n+852 2108 1188\n\nHighlight Labels\n\n## license Forex License 2\n\nHong Kong China\n\nSFC  Regulated [...] \n## Basic Information\nRegistered Region \n\nHong Kong Hong Kong\n\nOperating Period \n\n5-10 years\n\nCompany Name \n\n宏利金融有限公司\n\nAbbreviation \n\nManulife\n\nEmployees \n\n--\n\nEmail \n\nservice\\_hk@manulife.com\n\nContact Number \n\n+85221081188\n\nCompany Website \n\nFacebook \n\nLinkedin \n\nManulife Hong Kong  Verified:  Operational Office Confirmed\n\nManulife Hong Kong  Verified:  Operational Office Confirmed\n\nManulife Hong Kong  Verified:  Operational Office Confirmed\n\nWikiFX Survey\n\nManulife [...] \n\nManulife Hong KongA Visit to Manulife in Hong Kong – Office Found\n\nA Visit to Manulife in Hong Kong – Office Found\n\nA Visit to Manulife in Hong Kong – Office Found\n\nWikiFX Survey\n\nManulife\n\nManulife Hong KongManulife Hong Kong  Verified:  Operational Office Confirmed\n\nManulife Hong Kong  Verified:  Operational Office Confirmed\n\nManulife Hong Kong  Verified:  Operational Office Confirmed\n\nWikiFX Survey\n\nManulife\n\nManulife Hong Kong\n\nListing Information\n\nTrading Strategy",
+        "raw_content": null,
+        "id": "16f5e8-11"
+      },
+      {
+        "url": "https://www.manulife.com/content/dam/manulife-com/ca/financial-documents/investors/MFC_SR_2025_Y1_EN.pdf",
+        "title": "2025 Annual Report",
+        "content": "# most trusted partner for customers’ health, wealth, and financial well-being.\n## Asia segment\ncollaboration with global healthcare \n\ncompany Bupa International \n\nLimited that aims to expand \n\ncustomer access to a more robust \n\nand integrated healthcare network \n\nin Hong Kong. \n\n• Launched the enhanced \n\nManulifeMOVE, our flagship \n\nlifestyle program, with initial \n\nrollout in Singapore and the \n\nPhilippines, aimed at empowering \n\ncustomers to take charge of their \n\nhealth and well-being. \n\n• Hosted Asia’s inaugural Manulife \n\nLongevity Symposium in Singapore [...] \n# Strategic Priorities and Progress Update\nacross the organization, becoming a tool our colleagues lean on to make their work easier, better, and faster. \n\n• In Asia, we: \n\n◦ Launched advanced AI-enabled agency tools across the region to enhance sales support and improve customer \n\nexperience. In Indonesia, Singapore and Japan, we rolled out AI assistants to provide faster access to product and \n\npolicy information and streamline administrative tasks. In Hong Kong, we launched AI Sales Pro – a GenAI-powered [...] \n# Strategic Highlights\nrobust and integrated healthcare network for our customers. By combining the strengths of both organizations, this                                 \n\n> 1This item is anon-GAAP financial measure. See “Non-GAAP and Other Financial Measures” below for more information.\n> 2MDRT membership awarded based on prior year production.\n> 3Asia agency APE sales per active agents.\n> 29\n\ncollaboration in Hong Kong aims to expand customer access to high-quality care while enhancing convenience, value, and",
+        "score": 0.21833587,
+        "raw_content": null,
+        "id": "daf88b-12"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/demo-business-review/test/manulife-announces-senior-appointments-in-hong-kong.html",
+        "title": "Manulife announces senior appointments in Hong Kong",
+        "score": 0.21386933,
+        "content": "# Important Notice: Information Security Incident\nIf you have any doubts, please contact us immediately at (852) 2108 1188 (HK) or (853) 8398 0383 (Macau), or email us at service\\_hk@manulife.com (HK & Macau) for assistance.\n\nView more\n\nImportant Notice\n\nPlease note that during the December festive season, our Customer Service Hotlines and Customer Service Centre will close early at 3:30 PM on Tuesday, December 22, for Winter Solstice, and at 12:30 PM on Thursday, December 24, for Christmas Eve, and Thursday, December 31, for New Year’s Eve. [...] Also, if you notice any suspicious transaction activities in your account with Manulife, or any account that is under your name but not set up by you, please inform us immediately. If you are in doubt, please contact us at (852) 2108 1188 (HK) / (853) 8398 0383 (Macau) or by email at service\\_hk@manulife.com (HK & Macau) for assistance.\n\nView more [...] The non-customer facing application is not part of Manulife’s core technology infrastructure. Our core services have not been affected and continue to operate as usual.\n\nWe will notify affected individuals as our investigation continues. Those with enquiries about this incident may contact us at (852) 2108 1119 (Hong Kong) / (853) 8398 0383 (Macau) or by email at service\\_hk@manulife.com.",
+        "raw_content": null,
+        "id": "3ba54e-13"
+      },
+      {
+        "url": "https://www.manulife.com/content/dam/manulife-com/ca/financial-documents/investors/MFC_MDA_2025_Y1_EN.pdf",
+        "title": "2025 Annual MD&A Report",
+        "content": "# Strategic Priorities and Progress Update\n◦ Agreed to establish a strategic collaboration with Bupa International Limited, a global healthcare company, to create a more robust and integrated healthcare network for our customers. By combining the strengths of both organizations, \n\nthis collaboration in Hong Kong aims to expand customer access to high-quality care while enhancing convenience, \n\nvalue, and affordability through integrated healthcare solutions and personalized support throughout their healthcare \n\njourney ; [...] across the organization, becoming a tool our colleagues lean on to make their work easier, better, and faster. \n\n• In Asia, we: \n\n◦ Launched advanced AI-enabled agency tools across the region to enhance sales support and improve customer experience. In Indonesia, Singapore and Japan, we rolled out AI assistants to provide faster access to product and \n\npolicy information and streamline administrative tasks. In Hong Kong, we launched AI Sales Pro – a GenAI-powered [...] \n# Strategic Highlights\n> 21 2025 Annual Report Management’s Discussion and Analysis\n> 1This item is a non-GAAP financial measure. See “Non-GAAP and Other Financial Measures” below for more information.\n> 2MDRT membership awarded based on prior year production.\n> 3Asia agency APE sales per active agents.\n\ncollaboration in Hong Kong aims to expand customer access to high-quality care while enhancing convenience, value, and",
+        "score": 0.20898497,
+        "raw_content": null,
+        "id": "4e47ee-14"
+      },
+      {
+        "url": "https://www.cimigo.com/en/trends/segmenting-vietnams-life-insurance-market",
+        "title": "Segmenting Vietnam’s life insurance market | Market research Vietnam Indonesia",
+        "content": "Manulife excels in professionalism and offers flexible payment options that resonate with the Golden Segment and Successful Traders. The brand’s focus on long-term stability and family-oriented solutions makes it a strong performer across various segments. However, Manulife’s customer service approach is often seen as impersonal. To strengthen its appeal, the brand needs to enhance empathy in customer interactions and improve emotional connections through storytelling.",
+        "score": 0.19961986,
+        "raw_content": null,
+        "id": "fc081f-15"
+      },
+      {
+        "url": "https://hk.indeed.com/cmp/Manulife/reviews",
+        "title": "Working at Manulife: 69 Reviews | Indeed.com",
+        "score": 0.17967445,
+        "content": "# Manulife Employee Reviews\n## 69 reviews\n#### Head of Customer\n  \n  Hong kongIt was a unique experince. Ok in terms of people, money and work. But they have lost thier way. I would only recomend to poeple if they were desperate for work.\n- October 23, 2023Good environment and benefit but salary increased a little [...] \n#### Wealth Management Manager\n  \n  Hong KongI've been with Manulife for 8 years. Started in the post of Financial Officer, I learned the craft of sales and importance of listening. There's plenty of support and recognition which kept me going.\n- April 22, 2023working environment [...] \n#### Senior Insurance Consultant\n  \n  Hong KongSuit my work style, needs own initiative Very good administrative management with good employers and leaders Fair and kind company to commitment Happy to work there...Show more",
+        "raw_content": null,
+        "id": "666eb9-16"
+      },
+      {
+        "url": "https://www.linkedin.com/in/kate-tsang-abb80b212",
+        "title": "Kate Tsang - Customer Service Specialist at Manulife Hong Kong",
+        "score": 0.17342815,
+        "content": "# Kate Tsang\nCustomer Service Specialist at Manulife Hong Kong\nHong Kong, Hong Kong SAR, HK  \nN/A connections, N/A followers\n\n## About\nN/A\n\n## Experience\n### Customer Service Specialist  \nManulife Hong Kong  \nN/A - Present   \nN/A  \n\n## Education\nN/A\n\n## Publications\nN/A\n\n## Honors & Awards\nN/A\n\n## Certifications\nSucceeding as an LGBT Professional (LinkedIn); The Six Morning Habits of High Performers (LinkedIn)\n\n## Volunteering\nN/A\n\n## Languages\nN/A\n\n## Organizations\nN/A\n\n## Activity\nN/A [...] \n\n## People Also Viewed\nN/A",
+        "raw_content": null,
+        "id": "599adc-17"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/NpEDzdbYcbFs",
+        "title": "Manulife",
+        "content": "# Manulife\nwww.manulife.com\nLegal name: Manulife Financial Corporation\nAlso known as: the manufacturers life insurance company\nIndustry: Insurance\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/manulife-financial · 421,645 followers\n\nDescription: Manulife is a leading international financial services group that helps people make their decisions easier and lives better. [...] \n## Workforce\n- Employees on LinkedIn: 34,925\n- Company size: 10,001+ employees\n- Employee change: +1,678 yearly (+5.0%) · +193 quarterly · +36 monthly\n- By country: Canada 7,790, Philippines 4,245, Hong Kong 1,502, Indonesia 1,049, Singapore 519, Vietnam 507, United States 458, China 293\n- By department: Finance 3,937, Technical 2,179, Consulting 1,917, Other Department 1,617, Operations 1,331, General Management 1,147, Sales 1,108, Customer Service 830, HR 775, Project Management 592 [...] \n## Locations\n- Offices:\n  - 500 King St N, Waterloo, ON N2L, CA\n  - 223-231 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 25 Water St S, Kitchener, ON N2G 4Z4, CA\n  - 200 Bloor St E, Toronto, Ontario M4W, CA\n  - 250 Bloor St E, Toronto, ON M4W 1E6, CA\n  - 223 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 51 Bras Basah Rd, Singapore, Singapore 189554, SG\n  - Quezon Ave 1050, Quezon City, National Capital Region, PH\n  - Jalan Jenderal Sudirman, Lombok Barat, West Nusa Tenggara 83311, ID",
+        "score": 0.13799648,
+        "raw_content": null,
+        "id": "e57809-18"
+      },
+      {
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2024/0322/2024032201145.pdf",
+        "title": "2024 Management information circular",
+        "content": "compared with 2022 CONTRIBUTION TO THE DELIVERY OF MANULIFE’S FIVE STRATEGIC PRIORITIES AND ESG STRATEGY • Led Manulife’s successful transition to reporting under the IFRS 17 and IFRS 9 accounting standards • Continued to enhance our mainland Chinese visitor (MCV) customer capabilities to complement our prominent domestic franchise in Hong Kong with the support from the launch of an expanded hospital network covering more than 3,000 hospitals in mainland China and the opening of our second [...] prestige service centre in Hong Kong. Our continued investments in MCV capabilities have contributed to robust MCV APE sales in 2023, more than double that of our 2019 pre-pandemic levels • Launched a unified high net worth onboarding platform in Bermuda, Hong Kong and Singapore. The new platform makes new business application, underwriting and compliance processes simpler and faster, enabling more streamlined interactions and an overall enhanced experience for both our brokers [...] to a notional account for each participant Eligible compensation is calculated as base salary and the annual incentive, including the amount taken as deferred share units Our notional contributions vest after three years of service Investment income credits are based on the investment options selected by the participant Participants receive the value of their account in 18 monthly instalments beginning the seventh month after leaving employment Hong Kong Defined contribution plan (Manulife",
+        "score": 0.1187934,
+        "raw_content": null,
+        "id": "5470b5-19"
+      }
+    ],
+    "response_time": 4.07,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "af2a24cf-33ff-4d0c-a8e9-d4c30779dfda"
+  }
+}

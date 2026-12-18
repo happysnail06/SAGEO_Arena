@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-006",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "How do HSBC and Manulife compare as MPF providers in Hong Kong on fees and fund choice?"
+  },
+  "request": {
+    "query": "How do HSBC and Manulife compare as MPF providers in Hong Kong on fees and fund choice?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:33.353171+00:00",
+  "response": {
+    "query": "How do HSBC and Manulife compare as MPF providers in Hong Kong on fees and fund choice?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.lowrisktradesmart.org/en/blog/mpf-fund-comparison-guide-beginners",
+        "title": "MPF Fund Comparison for Hong Kong Workers — Returns, Fees and How to Choose | TradeSmart Blog",
+        "score": 0.8106289,
+        "content": "# MPF Fund Comparison for Hong Kong Workers — Returns, Fees and How to Choose\n## MPF Fund Comparison Guide for Beginners: Fees, Fund Types, and How to Choose in Hong Kong\nTL;DR\n- Scheme-level Fund Expense Ratios (FER) vary significantly: HSBC SuperTrust Plus averages 1.10%, while Manulife Global Select averages 1.60% -- that 0.5% gap costs roughly HK$50,000 over 30 years on a HK$1.5M portfolio\n- The Default Investment Strategy (DIS) caps fees at 0.95% and automatically de-risks from age 50 to 64 -- a decent option if you do not want to actively manage [...] \n## Fee Comparison by Provider\n| Scheme | Trustee | Avg Management Fee | Avg Fund Expense Ratio | FER Rank (of 24) |\n|---|---|---|---|---|\n| HSBC SuperTrust Plus | HSBC | 1.06% | 1.10% | 6th (lowest) |\n| Hang Seng MPF | Hang Seng | 1.09% | 1.14% | 8th |\n| AIA Prime Value Choice | AIA | 1.12% | 1.37% | 18th |\n| Sun Life Rainbow | Sun Life | 1.34% | 1.39% | 19th |\n| Manulife Global Select | Manulife | 1.57% | 1.60% | 23rd | [...] \nA caveat about scheme-level averages: These numbers are scheme-wide averages. Individual funds within each scheme can have very different FERs. An index-tracking equity fund within HSBC might have an FER of 0.79%, while an actively managed bond fund in the same scheme might charge 1.20%. Always check the specific fund, not just the scheme average.",
+        "raw_content": null,
+        "id": "8851e5-00"
+      },
+      {
+        "url": "https://www.lowrisktradesmart.org/en/blog/mpf-fund-selection-practical-guide",
+        "title": "MPF Fund Selection Hong Kong — Asset Allocation by Age, Switching Fees and DIS Explained | TradeSmart Blog",
+        "score": 0.7985012,
+        "content": "# MPF Fund Selection Hong Kong — Asset Allocation by Age, Switching Fees and DIS Explained\n## MPF Fund Selection: A Practical Guide to Choosing and Switching Funds in Hong Kong\n- Your age and years-to-retirement should drive roughly 70% of your allocation decision -- younger workers can tolerate more equity exposure, but \"100% equity\" isn't automatically correct\n- MPF fund fees (Fund Expense Ratio) range from about 0.39% to over 2% -- a 1% fee gap on HK$1.5M over 30 years costs around HK$150,000 in lost returns [...] \n## Fee Comparison: What You're Actually Paying {#fee-comparison}\nFees are the one factor you can control completely, and they compound just as relentlessly as returns do.\n| Provider | Scheme | Average FER |\n|---|---|---|\n| HSBC | SuperTrust Plus | ~1.10% |\n| Manulife | Global Select | ~1.60% |\n| AIA | Prime Value Choice | ~1.35% |\n| Sun Life | Rainbow | ~1.40% |\n| DIS (any provider) | Core + Age 65 Plus | Capped at 0.95% | [...] \nThat 0.5% difference between HSBC and Manulife doesn't sound like much. But on a HK$1.5M portfolio over 30 years, it adds up to roughly HK$50,000-75,000 in lost compounding. On a HK$3M portfolio, you're looking at over HK$100,000.\n\nThe eMPF platform (fully rolled out in January 2026) makes fee comparison easier than ever -- all schemes are now on one digital system.",
+        "raw_content": null,
+        "id": "ff1a03-01"
+      },
+      {
+        "url": "https://coverhk.com/en",
+        "title": "CoverHK — Comprehensive Hong Kong Insurance, Savings, ILAS & MPF Clause Comparison",
+        "score": 0.77696157,
+        "content": "# Look past opaque star ratings. Compare real policy clauses, IRRs, and fees.\n## All 8 Hong Kong Insurance & Wealth Categories\nMPF Funds25 View all→\n\n24 Schemes · 450+ Funds\n\nBenchmark all 24 Hong Kong MPF schemes and 450+ constituent funds directly from MPFA Fund Platform data: Fund Expense Ratios (FER), risk classes, DIS fee caps, and 10–30 year compound fee drag.\n\n## Six Transparent Calculators\n\nOpen formulas with editable assumptions across VHIS, MPF, Savings/QDAP fulfillment stress-testing, ILAS fee drag, Term vs. Whole Life, and CI coverage gaps.\n\nView all→\n\nVHIS Medical Open Calculator→ [...] \n## Compare\n### AIA 2-in-1 PLP (Regular) vs. HSBC Wealth Select PLP: Fee Stack & COI Showdown\nHead-to-head KFS audit of two flagship HK Protection-Linked Plans: AIA's 2.8%→1.5% stepped fee and post-65 COI waiver vs. HSBC's flat 1.5% fee, pre-65 no-lapse guarantee, and lifetime COI.\n\nvs MPF Funds· 2026-11-20 [...] \n\n### HSBC MPF SuperTrust Plus vs. Manulife Global Select: FER & US Equity Showdown\nHong Kong's two largest MPF schemes head to head on live MPFA data (31 Oct 2026): HSBC's 0.82% US/Global equity trackers vs. Manulife's 1.73%–1.74% active flagship equity funds on 5Y returns and 20-year fee drag.\n\nManulife Provident Funds Trust Company Limited logo\n\nView all (32) →\n\n## Guides\n\nView all (14) →\n\nVHIS Medical·9 min read·2026-11-19",
+        "raw_content": null,
+        "id": "7ce6d4-02"
+      },
+      {
+        "url": "https://coverhk.com/en/guides/hk-mpf-lowest-fer-us-global-equity-funds",
+        "title": "Lowest-FER Hong Kong MPF US & Global Equity Funds Compared (Official MPFA Data) | CoverHK",
+        "score": 0.7749242,
+        "content": "# Lowest-FER Hong Kong MPF US & Global Equity Funds Compared (Official MPFA Data)\n## Key Takeaways\n- In the same US equity asset class, the market's largest fund (HK$46.5B AUM) — Manulife MPF North American Equity Fund — charges 1.73% FER while returning 5.68% p.a. over 5 years, trailing low-cost trackers by &gt;4.6% p.a.\n- Global equity shows the same pattern: HSBC Global Equity (0.82%, 5Y 9.69%) and AIA World Fund (0.84%, 5Y 9.08% / 10Y 10.15%) undercut 1.74% FER active international funds (5Y 5.20%) on both cost and net return. [...] \n## Global MPF Equity Funds: Low-FER Core Options vs. High-FER Active Benchmark\n| Fund / Benchmark | FER (% p.a.) | Risk Class | Asset Allocation | Structural Notes |\n|---|---|---|---|---|\n| Manulife Provident Funds Trust Company Limited logoManulife MPF International Equity Fund | ≤ 1.74% | 6 / 7 | Equity Fund - Global Equity Fund | Constituent fund under Manulife Global Select (MPF) Scheme; official MPFA Fund Platform data as of 2026-10-31 (launched 01-12-2000). | [...] \n## Frequently Asked Questions\n### My current employer uses a higher-FER MPF scheme — how can I cut my fee drag?\nOpen Calculator→\n\n## Compare\n\nHSBC MPF SuperTrust Plus vs. Manulife Global Select: FER & US Equity Showdown\n\nHong Kong's two largest MPF schemes head to head on live MPFA data (31 Oct 2026): HSBC's 0.82% US/Global equity trackers vs. Manulife's 1.73%–1.74% active flagship equity funds on 5Y returns and 20-year fee drag.\n\nHSBC SuperTrust Plus vs. AIA Prime Value Choice: Top Low-FER MPF Showdown",
+        "raw_content": null,
+        "id": "04a973-03"
+      },
+      {
+        "url": "https://www.linkedin.com/posts/henriquecentieiro_you-need-to-read-this-if-you-are-in-hong-activity-7288081689266831360--wla",
+        "title": "You need to read this if you are in Hong Kong and have an MPF. | Henrique Centieiro",
+        "score": 0.70212173,
+        "content": "# Henrique Centieiro’s Post\nYou need to read this if you are in Hong Kong and have an MPF. MPF trustees are not protecting their fiduciary trustee duty. I was paying outrageously high MPF fees at Manulife and just moved the MPF to HSBC, where I'm paying less than half. Some MPF funds charge outrageous fees that will greatly impact the time of your retirement. Over 30 years, a 1% higher fee will eat up 25% of your returns. Over 40 years, a 1% higher fee will eat up 31% of your returns. This is VERY SIGNIFICANT. [...] Say you invest in a low-cost index fund, and by the time of your retirement, you have $10 million. But if you invest with an MPF with a 1% higher fee, you end up paying over $2 million in fees and getting $8 million at retirement. MOST Hong Kong MPFs have inexplicably high fees, and ALL HIGH-FEE MPFs UNDERPERFORM when compared to low-fee ETFs. These are the MPF trustees with the worst fees (on average): YF Life, BCOM, Fidelity, Manulife, and Sun Life. [...] On the other hand, lower fees are offered by: BEA, AIA, Hang Seng and HSBC. Higher fees always mean lower returns for investors. The only things high fees increase are the bonuses of fund distributors, fund manager salaries and marketing budgets. I slashed my expense ratio from 1.77% at Manulife North America Equity Fund to just 0.81% at HSBC ValueChoice North America Equity Tracker Fund. 0.81% fee is still high compared to regular index funds but less than half of the 1.77% paid at Manulife.",
+        "raw_content": null,
+        "id": "221620-04"
+      },
+      {
+        "url": "https://giraffy.com/hk/en/banking/pensions",
+        "title": "Compare the Best Pensions in Hong Kong for August 2026 | Giraffy",
+        "score": 0.6514658,
+        "content": "# Compare Pensions in Hong Kong\n## Live offers\n### 匯豐強積金退休儲蓄計劃 HSBC Life HK\n1.45% AMC\n\n### Sun Life Rainbow MPF Sun Life HK\n\n1.47% AMC\n\n### 恆生強積金超值之選 Hang Seng Life\n\n1.50% AMC\n\n### AIA MPF AIA HK\n\n1.53% AMC\n\n### 宏利人壽 MPF Manulife HK\n\n1.68% AMC\n\n### 朋友互助國際儲蓄計劃 Friends Provident International\n\nHK$500\n\n### 英傑華國際儲蓄計劃 Aviva International\n\nHK$500\n\n### 安盛國際人壽儲蓄計劃 AXA International Life\n\nHK$500\n\n### 加拿大永明人壽國際儲蓄計劃 Canada Life International\n\nHK$500\n\n### Generali 國際儲蓄計劃 Generali International\n\nHK$500\n\n### 宏利國際儲蓄計劃 Manulife International\n\nHK$500 [...] \n### How the Hong Kong market works\nMPF is administered by approved trustees and regulated by the Mandatory Provident Fund Schemes Authority (MPFA); employees pick funds within their employer scheme and can consolidate personal accounts. Voluntary retirement products come from life insurers such as AIA HK, Manulife HK, HSBC Life HK, Sun Life HK and Hang Seng Life, plus international life providers like Friends Provident International, Aviva International and AXA International Life. [...] \n## Pensions in Hong Kong — FAQ\n### What is the best pension or retirement savings account in Hong Kong?\nGiraffy tracks 5 pension and retirement savings products across HSBC Life HK,Sun Life HK,Hang Seng Life,AIA HK,Manulife HK providers in Hong Kong. Compare by Annual Management Charge (AMC) and investment fund range to find the best fit for your retirement timeline.",
+        "raw_content": null,
+        "id": "281985-05"
+      },
+      {
+        "url": "https://mpfwatch.com/en/funds/manulife-global-select/manulife-mpf-hang-seng-index-esg-fund-907",
+        "title": "Manulife MPF Hang Seng Index ESG Fund: -0.02% 5y p.a., Fees & Drawdown (Sep 2026)",
+        "score": 0.58593065,
+        "content": "# Manulife MPF Hang Seng Index ESG Fund: Performance & Fees (data as of 2026-09-30)\n## Category peers (by 5-year return)\n| Fund | Scheme | 5y ann.\\ | FER\\ | Months† | Max drawdown† |\n| --- | --- | --- | --- | --- | --- |\n| BEA Hong Kong Tracker Fund | BEA (MPF) Industry Scheme | +2.90% | 0.58% | 75 | -46.76% |\n| BEA Hong Kong Tracker Fund | BEA (MPF) Master Trust Scheme | +2.83% | 0.58% | 75 | -46.83% |\n| Hang Seng Index Tracking Fund | HSBC Mandatory Provident Fund - SuperTrust Plus | +2.71% | 0.78% | 75 | -47.60% | [...] \n| Hang Seng Index Tracking Fund | Hang Seng Mandatory Provident Fund - SuperTrust Plus | +2.71% | 0.78% | 75 | -47.60% |\n| Fidelity Hong Kong Tracker Fund | Fidelity Retirement Master Trust | +2.70% | 0.74% | 75 | -46.95% | [...] \n## About the fund\n* Scheme: Manulife Global Select (MPF) Scheme\n* Trustee: Manulife Provident Funds Trust Company Limited\n* MPFA fund type: Equity Fund - Hong Kong\n* Launch date: 2012-04-23\n* Management fee (as disclosed): 0.61% p.a.",
+        "raw_content": null,
+        "id": "4ca91c-06"
+      },
+      {
+        "url": "https://mpf.hk/en/fund/manulife-mpf-hang-seng-index-tracking-fund-2",
+        "title": "Manulife MPF Hang Seng Index ESG Fund – MPF.hk",
+        "score": 0.532729,
+        "content": "# Manulife MPF Hang Seng Index ESG Fund\n## Straight talk on this fund\n- Risk class 6, near the top of the scale. Worst calendar year on record: 2023 (-13.3%). Not everyone can stomach that ride.\n- Top 10 index constituents (AIA Group Ltd., Tencent Holdings Ltd., HSBC Holdings PLC.…) are 61% of the index — this isn't the manager betting on favorites, it's the index itself being top-heavy. Buying this tracker means riding those heavyweight constituents up and down. [...] \n- This is an index tracker — its mandate is to mirror the Hang Seng Index, not beat it. The portfolio (AIA Group Ltd., Tencent Holdings Ltd., HSBC Holdings PLC.… — the index's own heavyweights) matches the job description. Expect index-like returns minus the 0.92% fee — you're paying for replication, not stock-picking. [...] \n## Manager's LensWhat the portfolio reveals about the manager's thinking\nPassive index tracker with top-10 concentration of 61.0%; return equals index minus fees. Can serve as a portfolio core, paired with other styles for diversification. Suggested horizon 5+ years.\n\n## Five-axis profile\n\nThis fund on five axes, each scored 0-100 against funds in its own category. The dashed outline is the category median — the typical fund sits on it; where this fund’s shape leans shows where it stands among its peers.\n\nManulife MPF Hang Seng Index ESG Fund",
+        "raw_content": null,
+        "id": "7c1345-07"
+      },
+      {
+        "url": "https://mpfcomparison.com/funds/boc-prudential-easy-choice-mandatory-provident-fund-scheme--boc-prudential-hong-kong-equity-fund",
+        "title": "BOC-Prudential Hong Kong Equity Fund — Fees, Returns & Risk | MPFcomparison",
+        "score": 0.5234508,
+        "content": "# BOC-Prudential Hong Kong Equity Fund\n## Comparable funds(Equity Fund - Hong Kong Equity Fund)\n* Hong Kong and China FundAIA5Y 2.52% · FER 0.857%\n* Hong Kong Equities FundMASS5Y 0.89% · FER 1.034%\n* Allianz Hong Kong Fund - Class TManulife5Y 0.69% · FER 1.183%\n* Allianz Hong Kong Fund - Class BManulife5Y 0.66% · FER 1.213% [...] \n* Allianz Hong Kong Fund - Class AManulife5Y 0.46% · FER 1.412%\n* Principal Hong Kong Equity Fund - Class DBCT MPF Scheme Series 8005Y -0.14% · FER 1.249%\n* Hong Kong and Chinese Equity FundHang Seng5Y -0.19% · FER 1.486%\n* Hong Kong and Chinese Equity FundHSBC5Y -0.19% · FER 1.486%",
+        "raw_content": null,
+        "id": "b238ed-08"
+      },
+      {
+        "url": "https://mpfwatch.com/en/schemes/hsbc-supertrust-plus",
+        "title": "HSBC SuperTrust Plus MPF: Fund Returns & Fees (Sep 2026 Data) | MPF Watch",
+        "score": 0.47776732,
+        "content": "# HSBC Mandatory Provident Fund - SuperTrust Plus: Constituent Fund Performance & Fees (data as of 2026-09-30)\n## Comparisons\n* hsbc supertrust plus vs manulife global select\n* aia prime value choice vs hsbc supertrust plus\n* hsbc supertrust plus vs sun life rainbow [...] \n\n## Other MPF schemes\nManulife Global Select (MPF) Scheme · Sun Life Rainbow MPF Scheme · AIA MPF - Prime Value Choice · BOC-Prudential Easy-Choice Mandatory Provident Fund Scheme · Hang Seng Mandatory Provident Fund - SuperTrust Plus · BCT (MPF) Pro Choice · Fidelity Retirement Master Trust · BCT MPF Scheme Series 800 · BCT Strategic MPF Scheme · BCT MPF - Smart Plan · BEA (MPF) Industry Scheme · BEA (MPF) Master Trust Scheme · Manulife RetireChoice (MPF) Scheme · BCOM Joyful Retirement MPF [...] \n## FAQ\nAs of 2026-09-30, MPFA lists 20 constituent fund classes across 15 of our categories, total assets about HK$302.4bn.\n\nWhat are HSBC Mandatory Provident Fund - SuperTrust Plus's fees?\n\nFERs range from 0.77% to 2.05%, median 0.90%.\n\nIs HSBC Mandatory Provident Fund - SuperTrust Plus on the eMPF Platform?\n\nYes — onboarded on 2026-01-29 per eMPF information.",
+        "raw_content": null,
+        "id": "7c17ec-09"
+      },
+      {
+        "url": "https://www.gumhk.com/en-HK/newsroom/post/gum-bct-enters-the-top-5-mpf-providers-another-guaranteed-fund-terminated-in-november",
+        "title": "GUM: BCT enters the Top 5 MPF providers, Two More Guaranteed Funds Terminated in November",
+        "score": 0.47380942,
+        "content": "Press Release (MPF)\n\nGUM: BCT enters the Top 5 MPF providers, Two More Guaranteed Funds Terminated in November\n\nShare\n\nCopied\n\n2023-12-18\n\n【Hong Kong, December 18, 2023】According to the MPF Market Share Report released by GUM today, the total assets of the MPF market increased by 4.5% in November to HKD 1.11 trillion. In terms of market share, Manulife takes the lead with a share of 27.6%, followed by HSBC (17.6%) and Sun Life (11.1%). [...] \nTable 1：Market Share of Top 10 MPF Providers from the Beginning of 2023\n|  |  |  |  |  |  |\n|---|---|---|---|---|---|\n| 2023 YTD Change in Market Shares |  |  |  |  |  |\n| Market Share Rank | Providers | Market Shares | Due to Net Switching | Due to InvestmentReturn | Total change |\n| 1 | Manulife | 27.6% | 0.21% | 0.40% | 0.61% |\n| 2 | HSBC | 17.6% | -0.18% | -0.04% | -0.22% |\n| 3 | Sun Life | 11.1% | 0.21% | -0.46% | -0.25% | [...] \n(HKD’m)\n\nManulife Global Select (MPF) SchemeManulife MPF Interest FundManulife30,250\n\nManulife Global Select (MPF) SchemeManulife MPF Stable FundManulife14,270\n\nHSBC Mandatory Provident Fund – SuperTrust PlusGuaranteed FundHSBC9,849\n\nAIA MPF – Prime Value ChoiceGuaranteed PortfolioAIAT9,275\n\nHang Seng Mandatory Provident Fund – SuperTrust PlusGuaranteed FundHSBC2,981\n\nChina Life MPF Master Trust SchemeChina Life Joyful Retirement Guaranteed FundChina Life1,404",
+        "raw_content": null,
+        "id": "53b5ba-10"
+      },
+      {
+        "url": "https://www.broking.hsbc.com.hk/content/dam/hsbc/hk/docs/mpf/fund-performance-update/202305.pdf",
+        "title": "https://www.broking.hsbc.com.hk/content/dam/hsbc/hk/docs/mpf/fund-performance-update/202305.pdf",
+        "score": 0.4687298,
+        "content": "of similar funds of its respective category based on 5-year cumulative return2 7 out of 20 HSBC MPF Constituent Funds with lowest management fee in their respective fund categories3 Lowest management fee 7 Constituent Funds The average fund expense ratio for HSBC MPF Constituent Funds is 1.02%4, which is more than 20% lower than the market average of 1.33%4 Lower than market average Average fund expense ratio You can now log on to HSBC HK Mobile Banking app or HSBC Online Banking to manage and [...] Voted as the most popular MPF Scheme by the employers of Hong Kong, HSBC MPF has also been awarded the ‘Employers’ Choice’ for the 2nd consecutive year, demonstrating the highest level of employer satisfaction. Ways to manage your MPF accounts HSBC MPF Fund Performance Update as of 31 May 2023 Note: Investors should remember that investment return may fall as well as rise. Investment involves risks. Past performance is not indicative of future performance. [...] 5 Source: MPF Ratings (provider of independent MPF research, views and education). The 'MPF Scheme of the Year' recognizes HSBC MPF as the top ranked MPF scheme. The assessment criteria includes investment choices and performance, fees and charges, and an assessment of overall services of within the schemes. The MPF Scheme of the Year is awarded to the best aggregate value for money MPF scheme. For details, please refer to .",
+        "raw_content": null,
+        "id": "716afb-11"
+      },
+      {
+        "url": "https://baofactor.com/learn/manulife-vs-aia-mpf",
+        "title": "Manulife MPF vs AIA MPF — Hong Kong Comparison Guide (2026) | BaoFactor.com",
+        "score": 0.46869943,
+        "content": "飽Bao Factor\n\nSign in\n\nHomeLearnManulife Vs Aia Mpf\n\nProvider comparison\n\n# Manulife MPF vs AIA MPF — Hong Kong Comparison Guide (2026)\n\nTwo of Hong Kong's most-searched MPF providers, compared on fund returns, fees, and scheme design — using data sourced from the MPFA.\n\nFor information only. Not advice, recommendation, or solicitation. Data has not been independently verified — always verify directly with the authorised intermediary or fund provider before making decisions. [...] \n## Fees (Fund Expense Ratio)\nAIA's average FER (≈1.25%) sits below Manulife's average (≈1.36%). On the DIS Core Accumulation Fund — where most passive savers default — both providers are inside the regulatory cap of 0.75% management fee + 0.20% recurrent out-of-pocket expenses. A 0.10–0.15% gap may sound trivial; over a 30-year MPF career it compounds to several percent of final balance. [...] \n## FAQ\nNeither is universally 'better'. AIA shows lower average fees and stronger average historical returns in our dataset, while Manulife offers more single-country and sector funds for investors who want to tilt their allocation. Compare the specific funds you plan to hold.\n\nCan I switch from Manulife MPF to AIA MPF?",
+        "raw_content": null,
+        "id": "cbf98e-12"
+      },
+      {
+        "url": "https://static1.squarespace.com/static/58ecfa82e3df284d3a13dd41/t/6666c08a2fa5ba3ea9cd06eb/1718009995358/MPF+Canada+briefing_2024.docx.pdf",
+        "title": "HONG KONG’S MANDATORY PROVIDENT FUND: THE ROLE OF CANADIAN",
+        "score": 0.46423358,
+        "content": "# HONG KONG’S MANDATORY PROVIDENT FUND: THE ROLE OF CANADIAN\nCanadian banks occupy 39% of the MPF market.¹² Specifically, Manulife and Sun Life each oversee the provision of one scheme and are blocking thousands of Hong Kongers from accessing an estimated C$2 billion worth of retirement savings after they have permanently fled Hong Kong.\n\n<u>⁶ <u>df</u> ⁷Total assets (HK$1.14 trillion) divided by accounts (4.75 million). [...] \n## Manulife alone holds almost 28% of the MPF market with over C$56 billion assets\nunder management. Sun Life has around C$23 billion. Management fees for the Manulife MPF funds vary between 0.75% and 1.98%.¹³ Sun Life’s vary from 0.77% to 2.13%.¹⁴ [...] RECOMMENDATIONS\n\nThere is around C$5.33 billion of MPF assets that Hong Kongers are currently being denied access to. Hong Kong Watch details its recommendations to the Canada-based MPF trustees, as well as the Canadian government, below.\n1. Manulife and Sun Lif",
+        "raw_content": null,
+        "id": "da6320-13"
+      },
+      {
+        "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/mpf/fund-performance-update/202403.pdf",
+        "title": "HSBC MPF Fund Performance",
+        "score": 0.41709343,
+        "content": "# Update as of 31 March 2024\n## Lowest\n7 Constituent management Funds\n||fee||market average|\n|---|---|---|---|\n|7 out of 20 HSBC MPF Constituent Funds with||The average fund expense ratio for HSBC MPF||\n| lowest management fee in their respective fund |  | Constituent Funds is 1.19% | , which is more than |\n|categories³||15% lower than the market average of 1.41%|| [...] \nfee\n\nHSBC MPF awards\n\nThe only MPF provider that has been crowned both the ‘MPF Scheme of the Year’ & ‘Employers’ Choice’ for 2 consecutive years⁵\n\n15% Average fund lower than expense ratio market average\n\n<sup>4</sup> <sup>4</sup>\n\nWays to manage your MPF accounts\n\nYou can now log on to HSBC HK Mobile Banking app or HSBC Online Banking to manage and change your MPF investment allocation, and review the latest performance of MPF Constituent Funds anytime, anywhere. [...] The awards are based on MPF Ratings’ assessment criteria. For the awardee and assessment criteria/methodology, please refer to. The above awards are for reference only and do not represent the actual return of constituent funds. 6 The funds are all denominated in Hong Kong dollars. 7 For more details on product features and risks involved, the Constituent Funds, fees and charges and how these fees and charges may be altered in the future, please refer to the MPF Scheme Brochure.",
+        "raw_content": null,
+        "id": "951392-14"
+      },
+      {
+        "url": "https://ca.finance.yahoo.com/news/hong-kongs-mpfa-reviews-low-093000680.html",
+        "title": "Hong Kong's MPFA reviews low-fee funds to address needs of silver economy",
+        "score": 0.4119386,
+        "content": "# Hong Kong's MPFA reviews low-fee funds to address needs of silver economy\nSince 2017, all 12 MPF providers have been required to offer members a DIS investment fund option, which caps total fees at 0.95 per cent, making it the scheme's only investment fund that has control over fees.\n\nA key focus of the review will be whether the DIS fee cap needs to be lowered. Lau said additional fee cuts were possible because the digital platform eMPF can help MPF providers cut costs. [...] The MPFA review of the DIS funds came as firms like Manulife, HSBC Holdings and BOC Life have been targeting retirees with new investment products that offer regular income streams amid a broader government-led initiative to capture opportunities in the so-called silver economy.",
+        "raw_content": null,
+        "id": "d81e94-15"
+      },
+      {
+        "url": "https://www.investing.com/funds/sun-life-rainbow-mpf-scheme-sun-lia",
+        "title": "0P00008ST8 Fund | Sun Life Rainbow MPF Scheme Sun Life MPF Hong Kong Equity Fund - Class A - Investing.com",
+        "score": 0.4098702,
+        "content": "| Name | Rating | Total Assets | YTD% | 3Y% | 10Y% |\n| --- | --- | --- | --- | --- | --- |\n| HSBC Mandatory Provident Fund Supe |  | 32B | -2.07 | 14.35 | 3.12 |\n| Sun Life Rainbow MPF Scheme Sun HKB |  | 30.32B | -13.71 | 5.78 | 2.35 |\n| Hang Seng Mandatory Provident FuHSI |  | 12.99B | -8.73 | 13.29 | 2.60 |\n| Manulife Global Select MPF Scheme M |  | 8.32B | -11.91 | 8.13 | 0.99 |\n| BCT MPF Pro Choice BCT Pro Hang Sen |  | 4.81B | -8.71 | 13.12 | 2.54 |",
+        "raw_content": null,
+        "id": "971208-16"
+      },
+      {
+        "url": "https://www.asiaasset.com/awards-news/mpf-ratings-announces-its-fifth-annual-ratings-of-hong-kongs-mpf-schemes",
+        "title": "MPF Ratings announces its fifth annual ratings of Hong Kong's MPF schemes - Asia Asset Management",
+        "score": 0.40957496,
+        "content": "“What sets apart the Gold and Silver rated schemes is usually a unique balance across performance, fees and overall service quality. For 2017 a significant differentiator was innovation; an unexpected benefit of DIS and the realisation that schemes needed to differentiate beyond performance and fees in an environment that is expected to show less product differentiation,” he points out.\n\nMr. [...] 2017 Silver Ratings: Silver-rated MPF schemes offer members good value for money. These schemes are generally well regarded across most key assessment criteria.\n- AIA MPF – Prime Value Choice\n- Allianz Global Investors MPF Plan\n- BCT (MPF) Pro Choice\n- BEA (MPF) Industry Scheme\n- BEA (MPF) Master Trust Scheme\n- BOC-Prudential Easy-Choice Mandatory Provident Fund Scheme\n- Manulife Global Select (MPF) Scheme\n- Principal MPF Scheme Series 800 [...] \n- HSBC Mandatory Provident Fund – SuperTrust Plus\n- HSBC Mandatory Provident Fund – ValueChoice\n- Manulife MPF Plan – Advanced\n- Manulife MPF Plan – Basic\n- Mass Mandatory Provident Fund Scheme\n- Principal MPF – Simple Plan\n- Principal MPF – Smart Plan\n- SHKP MPF Employer Sponsored Scheme",
+        "raw_content": null,
+        "id": "5eaa1c-17"
+      },
+      {
+        "url": "https://forms.hsbc.com.hk/mpf/management-fees",
+        "title": "MPF Management Fees | MPF Scheme Fees & Charges - HSBC HK",
+        "score": 0.4050957,
+        "content": "# MPF management fees\n## MPF management fees and Fund Expense Ratio\n### Management fees and Fund Expense Ratio for your MPF accounts\n| Balanced Fund | 1.135% | 1.43418% |\n| Growth Fund | 1.235% | 1.53957% |\n| Global Equity Fund | 0.67% | 0.81583% |\n| North American Equity Fund | 1.085% | 1.31602% |\n| European Equity Fund | 1.085% | 1.33185% |\n| Asia Pacific Equity Fund | 1.235% | 1.49622% |\n| Hong Kong and Chinese Equity Fund | 1.235% | 1.48591% |\n| Chinese Equity Fund | 1.235% | 1.49364% |\n| ValueChoice Balanced Fund | 0.67% | 0.90995% |\n| ValueChoice North America Equity Tracker Fund | 0.67% | 0.81844% | [...] \n| Fund Expense Ratio[@mpf-fundexpenseratio] | 2.05155% |\n|\n| Name of constituent funds | Age 65 Plus Fund |\n| Management fees[@mpf-mpffeetable1],[@mpf-mpffeetable2]  (As a percentage of NAV per annum) | 0.67% |\n| Fund Expense Ratio[@mpf-fundexpenseratio] | 0.77708% |\n|\n| Name of constituent funds | Core Accumulation Fund |\n| Management fees[@mpf-mpffeetable1],[@mpf-mpffeetable2]  (As a percentage of NAV per annum) | 0.67% |\n| Fund Expense Ratio[@mpf-fundexpenseratio] | 0.77603% |\n| [...] \n| Name of constituent funds | Stable Fund |\n| Management fees[@mpf-mpffeetable1],[@mpf-mpffeetable2]  (As a percentage of NAV per annum) | 1.035% |\n| Fund Expense Ratio[@mpf-fundexpenseratio] | 1.32797% |\n|\n| Name of constituent funds | Balanced Fund |\n| Management fees[@mpf-mpffeetable1],[@mpf-mpffeetable2]  (As a percentage of NAV per annum) | 1.135% |\n| Fund Expense Ratio[@mpf-fundexpenseratio] | 1.43418% |\n|\n| Name of constituent funds | Growth Fund |",
+        "raw_content": null,
+        "id": "5f1741-18"
+      },
+      {
+        "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/speeches/archived/2017-03-21-table-chairman-e.pdf",
+        "title": "Comparison of Existing Default Investment Arrangement (DIA) and the Default Investment Strategy (DIS)",
+        "score": 0.3981139,
+        "content": "# Comparison of Existing Default Investment Arrangement (DIA) and the Default Investment Strategy (DIS)\n|Trustee|MPF Scheme|Type of existing default fund|DIS||||\n|---|---|---|---|---|---|---|\n||||Actively managed (A) / Passively managed (P)|Allowing scheme members to invest only part of their MPF according to the DIS at the time of enrolment?|Current Management Fees Core Accumulation Fund (CAF)|Age 65 Plus Fund (A65F)|\n| HSBC Provident Fund Trustee (Hong Kong) Limited | Hang Seng Mandatory Provident Fund-SuperTrust Plus | MPF conservative fund | A | X | 0.75% | 0.75% | [...] \n| HSBC Mandatory Provident Fund-ValueChoice | MPF conservative fund | A | X | 0.75% | 0.75% |\n| HSBC Mandatory Provident Fund-SuperTrust Plus | MPF conservative fund | A | X | 0.75% | 0.75% |\n| HSBC Mandatory Provident Fund-ValueChoice | MPF conservative fund | A | X | 0.75% | 0.75% |\n| Sun Life MPF Master Trust | Others¹ | A | X | 0.75% | 0.75% | [...] \n| Principal MPF Scheme Series 800 |  | A | √ | 0.75% | 0.75% |\n| Principal MPF-Simple Plan | MPF conservative fund | A | √ | 0.75% | 0.75% |\n| Principal MPF-Smart Plan | MPF conservative fund | A | √ | 0.75% | 0.75% |\n| RBC Investor Services Trust Hong Kong Limited | Manulife MPF Plan – Advanced | MPF conservative fund | P | X | 0.75% | 0.75% |",
+        "raw_content": null,
+        "id": "d4f046-19"
+      }
+    ],
+    "response_time": 0.77,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "f0f03ccd-c063-4157-9006-761cd22b33f1"
+  }
+}

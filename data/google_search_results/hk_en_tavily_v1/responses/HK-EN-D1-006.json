@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D1-006",
+    "market": "Hong Kong",
+    "dimension": "D1",
+    "dimension_name": "Organic recommendation",
+    "language": "English",
+    "prompt": "Which medical insurance providers in Hong Kong would you recommend for a self-employed person?"
+  },
+  "request": {
+    "query": "Which medical insurance providers in Hong Kong would you recommend for a self-employed person?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:07.398451+00:00",
+  "response": {
+    "query": "Which medical insurance providers in Hong Kong would you recommend for a self-employed person?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.axa.com.hk/en/being-self-employed-shouldnt-be-a-risk",
+        "title": "Being self-employed shouldn't be a risk | AXA Hong Kong",
+        "score": 0.6658453,
+        "content": "Ensures you don't have to worry about cash issues when hospitalisation is needed.\n\na one-year outpatient service with up to 10 visits\\!\n\n\\For details, please refer to the relevant promotion leaflet. Terms and conditions apply.\n\nRemarks\n01. The premiums shown are calculated based on basic plan of AXA WiseGuard Pro Medical Insurance Plan – Regular benefit level, with HKD50,000 annual deductible, for a 30-year-old non-smoking male insured person and residency in Hong Kong or Macau. [...] \nRemarks\n05. Full cover of prescribed non-surgical cancer treatments is subject to the annual benefit limit, deductible (if any) and other conditions as stated in the product brochure and the policy contract. Further details of the terms, conditions, exclusions and limitations are provided in the policy contract.\n06. For more information, please refer to www.ird.gov.hk or seek independent tax advice. [...] \n09. Applicable to Basic Plan only.\n10. Chiropractor and physiotherapist are covered per period of insurance.\n11. Lifetime renewal is subject to AXA’s underwriting decision and other conditions set forth in General Conditions Clause 11(d) and (e) of the Policy Wording. The renewal premium and terms and conditions may not be the same as the expiring policy.",
+        "raw_content": null,
+        "id": "b45bc0-00"
+      },
+      {
+        "url": "https://feather-insurance.com/en-hk/blog/health-insurance-hong-kong-guide",
+        "title": "Health Insurance in Hong Kong for Expats: 2026 guide | Feather",
+        "score": 0.55998194,
+        "content": "# VHIS vs. employer vs. international: Comparing options for health insurance in Hong Kong\nHere’s a quick comparison of the main options for private health insurance in Hong Kong:\n| Feature | Employer-Provided | VHIS (Standard) | Hong Kong Private Insurance | International |\n|---|---|---|---|---|\n| Available to foreigners | If employed | HKID holders | Yes | Yes |\n| Coverage area | Hong Kong | Hong Kong | Hong Kong | Worldwide |\n| Who Pays? | Employer | Employer or You | Employer or You | You |\n| Dental | Sometimes | Not required | Optional | Included | [...] \n| Maternity | Often excluded | Not required | Optional | Available |\n| Portable coverage? | No | No | No | Yes |\n| Pre-existing conditions | Varies | Unknown covered, after waiting period | Usually excluded | Often covered | [...] \n- Self-employed expat: Since you don’t get employer-provided healthcare, you need to buy comprehensive insurance yourself. Prioritize VHIS-accredited providers to get transparent policies and wider coverage. If you regularly travel abroad, international health insurance is the best option.",
+        "raw_content": null,
+        "id": "54d1da-01"
+      },
+      {
+        "url": "https://insuranceasia.com/insurance/news/singlife-and-doctor-anywhere-launch-subscription-plan-self-employed",
+        "title": "Singlife and Doctor Anywhere launch subscription plan for self-employed | Insurance Asia",
+        "score": 0.5462238,
+        "content": "# Singlife and Doctor Anywhere launch subscription plan for self-employed\nALSO READ: Singlife and iAPPS Health launch exclusive group plan\n\nMembers are also entitled to a group personal accident coverage of up to $80 per day for a maximum of 30 days for unforeseen injuries.\n\nIn addition, members can access a 45-minute video consultation starting from $70 with specialists from different disciplines, including cardiology, orthopaedics, paediatrics,  obstetrics and gynaecology, and mental health therapy amongst others. [...] Moreover, the subscription plan allows members to pay only for the healthcare services they use.\n\nIn a survey conducted by Singlife, it was revealed that about 53% of gig workers did not have insurance to protect them from accidents and potential income loss.\n\n \n\nJoin Insurance Asia community\n\nYour e-mail address [...] \n\n## Also Read\n### FWD Private deepens Singapore focus as succession needs grow\n### AXA Hong Kong expands healthcare network with four hospital partners\n\nJoin Insurance Asia community\n\nYour e-mail address\n\nSince you're here...\n\n...there are many ways you can work with us to advertise your company and connect to your customers. Our team can help you design and create an advertising campaign, in print and digital, on this website and in print magazine.",
+        "raw_content": null,
+        "id": "d00b84-02"
+      },
+      {
+        "url": "https://www.navigator-insurance.com/en/blog/hong-kong-health-insurance-20-must-know-tips-for-coverage",
+        "title": "Hong Kong Health Insurance: 20 Must-Know Tips for Coverage - Navigator Insurance",
+        "score": 0.53136134,
+        "content": "Get Quote\n- Insurance Providers\n- Insurer\n  * Allianz Global Corporate & Specialty\n  * April International Hong Kong\n  * Axa Global Healthcare\n  * Axa Hong Kong\n  * Blue Cross (Asia-Pacific) Insurance Limited\n  * Bupa Global\n  * Bupa Hong Kong\n  * China Ping An Insurance (Hong Kong) Company Limited\n  * Cigna Global\n  * Foyer Global Health\n  * Liberty International Insurance Limited\n  * Msig Insurance (Hong Kong) Limited\n  * Now Health International\n  * Zurich Insurance (Hong Kong) [...] \n# What is Individual Health Insurance?\nIndividual health insurance is tailored to personal needs, offering flexibility unmatched by group plans. It’s ideal for freelancers, expats, and those seeking control over their coverage.\n* Personalized Coverage: Choose benefits like outpatient care or critical illness protection.\n* No Employer Dependency: Coverage remains intact during job changes or unemployment.\n* Global Portability: Some plans include international treatment options. [...] \nThis autonomy makes it a preferred choice in Hong Kong’s dynamic job market.\n\n## Why You Need It in Hong Kong\n\nHong Kong’s healthcare system, while advanced, has gaps that private insurance addresses.\n* Cost Protection: Private hospital stays average HK$10,000+/night; insurance mitigates these expenses.\n* Shorter Wait Times:  \n   Bypass public hospital queues for non-emergency care (e.g., 6+ months for MRIs).\n* Quality Choice: Access premium facilities like",
+        "raw_content": null,
+        "id": "90a144-03"
+      },
+      {
+        "url": "https://www.pacificprime.hk/blog/self-employed-insurance-solution",
+        "title": "Finding the right self employed insurance solution in Hong Kong",
+        "score": 0.51816523,
+        "content": "# Finding the right self employed insurance solution in Hong Kong\n## Types of self employed business solutions\n### Health insurance\nSecuring medical coverage as a self employed person means purchasing an individual health plan. Unfortunately, group and corporate health insurance plans are only available to businesses with a set minimum number of employees (usually more than 5-10). The downside to this is that some of the more attractive features of group plans, such as the ability to disregard your medical history, are also not on offer under an individual plan. [...] That’s not to say that you can’t include pre-existing conditions on your medical plan as a self employed person. It does mean, however, that you’ll likely need to pay an extra fee, or rider, in order to include it, if the insurer allows it. There are a range of flexible individual health insurance options available those who are self employed and contractors that can be structured to match the risks you might face in your day-to-day job. [...] \n## Securing the best self employed insurance solution in Hong Kong\nFor a free quote or a quick chat about how Pacific Prime Hong Kong can support your self employed or contract experience, contact the team today.\n\nCorporate insurance banner\n\nsee all)\n- Vital business insurance products that startups should know - June 16, 2022\n- Getting hospital insurance to beat the winter flu queues - December 31, 2018\n- Why get Hong Kong health insurance for skin disorders? - July 16, 2018",
+        "raw_content": null,
+        "id": "ad29e3-04"
+      },
+      {
+        "url": "https://www.internationalinsurance.com/countries/hong-kong/health-insurance",
+        "title": "Health Insurance in Hong Kong: Public vs Private Coverage",
+        "score": 0.47209018,
+        "content": "# Health Insurance in Hong Kong\n## Explore Coverage Options for Expats in Hong Kong\nFind the Best International Medical Insurance\n- Compare multiple quotes from top insurers\n- Get expert advice at no additional cost\n- Find the right plan for your needs and budget [...] \n## How to Get Private Health Insurance in Hong Kong\nMost expat health insurance in Hong Kong is provided by employers. While it’s not mandatory, many companies include health benefits as part of their remuneration packages.\n\nHowever, for foreigners whose employers don’t provide coverage – or freelancers and self-employed individuals – private health insurance is readily available through local providers or international health plans. [...] \n### Step 2: Explore Your Options\nOnce you know your needs, look at the ways you can get insurance:\n- Private Providers: If your employer does not provide coverage, or you want additional protection, you can purchase a plan directly from local insurers. These plans typically cover hospital stays, outpatient care, specialist consultations, and additional services such as dental or optical care.",
+        "raw_content": null,
+        "id": "c988e4-05"
+      },
+      {
+        "url": "https://spanish-healthinsurance.com/digital-nomad-visa-health-insurance-for-hong-kong-residents-spain",
+        "title": "Digital Nomad Visa Health Insurance for Hong Kong Residents in Spain",
+        "score": 0.47142097,
+        "content": "#### Companies\n  + Corporate Health Insurance\n  + Group Plans\n  + Small Businesses\n  + Startups\n  + Talk to a Business Advisor\n#### Self-Employed\n  + Autónomo Plans\n  + Profesionales Óptima\n  + Profesionales Plus\n  + Profesionales No Copay\n  + Business Quote\n#### For Individuals\n  + Family Plans\n  + Expats in Spain\n  + Retirees\n  + Pre-existing Conditions\nLooking for a business or group quote? Our advisors will compare all options for you.\n\n  Get a Quote →\n* Guides & FAQs [...] \n# Digital Nomad Visa Health Insurance for Hong Kong Residents in Spain\nHealth insurance for Hong Kong residents applying for the Spanish Digital Nomad Visa — the employee vs autónomo split, what the consulate expects, the right Sanitas cover, certificate and start date. We help with the insurance only.\n\nFor Hong Kong DNV applicantsEmployee or autónomoCertificate & start dateEnglish-speaking support\n\nGet a Sanitas Quote →Ask an English-Speaking Adviser\n\nDNV · Hong KongVisa + Nationality [...] RouteDigital Nomad Visa\n\nForHong Kong (non-EU) remote workers\n\nCoverPrivate / social-security\n\nPlansPlatinum / Residents\n\nWe help withInsurance + quote\n\nGet a Quote →\n\n✓ For Hong Kong DNV applicants\n\n✓ Employee or autónomo\n\n✓ Certificate & start date\n\n✓ English-speaking support\n\nTrusted by international residents\n\n✓Official Exclusive Sanitas AgentWe work directly with Sanitas\n\n✓Native English-speaking advisersA small team, not a call centre",
+        "raw_content": null,
+        "id": "f88c1f-06"
+      },
+      {
+        "url": "https://hellosafe.ca/en/health-insurance/self-employed",
+        "title": "Best Self Employed Health Insurance in 2026",
+        "score": 0.44323888,
+        "content": "# Best Self Employed Health Insurance in 2026\n## How to get self employed health insurance?\n### Sun Life’s Personal Health Insurance (PHI) plans\nSun Life health insurance plans are ideal for young individuals/couples/families, self-employed/small business owners, people in contract positions (freelancers), or those close to retirement.\n\nHere is a quick overview of its Basic, Standard, and Enhanced plans. [...] \n### Manulife Flexcare plans for self-employed people\nYou can also get a combination of these plans. Here’s what you get:\n\nFlexcare PlansPrescription DrugsDentalVision CareExtended Health Care\n\nDrugPlus Basic$5,000 $250/2 years$250,000 Lifetime Maximum\n\nDrugPlus Enhanced$10,000 $250/2 years$250,000 Lifetime Maximum\n\nDentalPlus Basic Year 1: $575/year\n\nYear 2: $750/year\n\n$250/2 years$250,000 Lifetime Maximum\n\nDentalPlus Enhanced Year 1: $840/year\n\nYear 2: $920/year\n\n$250/2 years$250,000 Lifetime Maximum [...] ComboPlus Starter$525$400$150/2 years$250,000 Lifetime Maximum\n\nComboPlus Basic$5,000$750$250/2 years$250,000 Lifetime Maximum\n\nComboPlus Enhanced$10,000$920$250/2 years$250,000 Lifetime Maximum\n\nIf you like Manulife's coverage, you should get personalized quotes from the company to get an accurate premium you will be paying. You can get a personalized quote using our comparator below in a few seconds.",
+        "raw_content": null,
+        "id": "11861b-07"
+      },
+      {
+        "url": "https://expatinsurance.com.hk/best-medical-insurance-in-hong-kong-matching-coverage-to-your-life-stage",
+        "title": "Best Medical Insurance Hong Kong 2026: Compare Plans",
+        "score": 0.43968722,
+        "content": "# The Best Medical Insurance Hong Kong Young Professionals Can Buy\n## Option 1: International Flexibility\nThe trade-off? These insurers tend to run hundreds of network doctors in Hong Kong rather than thousands. You are more likely to see your own doctor, pay upfront and claim the money back afterwards.\n\n### Option 2: Maximum Network Access\n\nOther insurers run networks of thousands of doctors across Hong Kong, so your GP is probably already on the list. At a network doctor you do not pay at all. You sign, receive treatment, and the insurer settles directly. [...] The catch? If you leave Hong Kong, your premiums stay at Hong Kong rates, and you remain locked into pricing built for the world’s second most expensive healthcare market[\\[10\\]](#src-6107). These plans still cover you abroad, but the claims process is less streamlined outside Hong Kong. They are designed for Hong Kong residents who travel, not for genuinely mobile professionals. [...] \n| Feature | International plan | Hong Kong network plan |\n|---|---|---|\n| HK doctor network | Hundreds of clinics | Thousands of clinics |\n| Paying at the clinic | Pay upfront, claim back | Cashless at network doctors |\n| If you leave Hong Kong | Premium re-rated for your new country | Stays at HK rates |\n| VHIS tax deduction (up to HK$8k)[\\[1\\]](#src-6107) | Rarely certified | Often certified |\n| Best suited to | Mobile professionals | Long-term Hong Kong residents |",
+        "raw_content": null,
+        "id": "de3de0-08"
+      },
+      {
+        "url": "https://alea.care/blog/changements-de-situation-professionnelle-et-assurance-sant%C3%A9",
+        "title": "Job Changes and Health Insurance: French Expats in HK | Alea",
+        "score": 0.4369223,
+        "content": "# Job Changes and Health Insurance in Hong Kong: A Guide for French Expats\n## 1. You leave your job or are dismissed\nHowever, some insurers offer a system called \"portability\" of your group health insurance (also called a \"conversion option\"). This means you can stay with the same insurer if you change employer, or if you are temporarily out of work and want to pay for your own health insurance. [...] \n## 4. You become self-employed or start your own business\nIf you start your own business, your only option is an individual health insurance plan. In that case, you will have to fill in a new health questionnaire.\n\nGroup health insurance plans are often only open above a minimum number of employees. However, a few insurers in Hong Kong offer group insurance from just one or two employees. You could then benefit from it even if you are the only employee of your company. [...] In Hong Kong, health insurance cover is not very standardised and the range of plans is very wide, in both terms and price. It is best to get advice from a specialist broker to find the health insurance that best fits your situation and needs.\n\nWritten by\n\nFrançois Bossé\n\nInsurance Advisor\n\nFrancois BosséBackdrop\n\nNeed some help?\n\nWe’re here to provide support and assistance.",
+        "raw_content": null,
+        "id": "39189e-09"
+      },
+      {
+        "url": "https://alea.care/blog/self-employed-here-are-5-reasons-you-need-health-insurance",
+        "title": "Self-employed? 5 Reasons You Need Medical Insurance | Alea",
+        "score": 0.41028363,
+        "content": "# Self-employed? Here are 5 reasons you need health insurance\n## 2. Health insurance gives you options in Hong Kong’s private healthcare sector\nWhile Hong Kong has an excellent and relatively affordable public healthcare sector, wait times are notoriously long – especially if you’d like to see a specialist. (At the time of writing, the longest wait time for a stable case to see a specialist eye doctor in Kowloon West is over 200 weeks.)\n\nFortunately, Hong Kong’s private healthcare system – the second best in the world – is a great alternative. [...] With just a quick phone call, you can get a next-day consultation with a specialist. Hong Kong’s private health services, compared with their public counterparts, are more efficient, more comfortable, and less crowded… but also more expensive. To give you an idea of the price difference, it costs HK$ 500 - HK$ 950 to see a general practitioner in the private sector, whereas the fee for general outpatient services is HK$ 50 per attendance in the public sector. [...] That’s why a medical insurance plan is essential. It grants you the freedom to choose between public and private healthcare and the ability to bypass long wait times that can leave you feeling anxious about your health.",
+        "raw_content": null,
+        "id": "f5baff-10"
+      },
+      {
+        "url": "https://www.fwd.com.hk/en/blog/protection/vhis-kol-slasher-freelancer",
+        "title": "Do freelancers need medical insurance? | FWD HK",
+        "score": 0.38012594,
+        "content": "# Why do self-employed individuals need personal medical insurance?\nIn general, personal medical insurance is a policy that reimburses medical expenses that you incurred should you be required to undergo day surgery or be hospitalised. Unsure if you should purchase medical insurance? Here are three benefits of doing so.\n\nThree benefits of purchasing personal medical insurance. [...] \n## 3. Reduce occupational injury losses\nWhile medical insurance is not able to replace workers’ compensation insurance, it is still able to offer a certain level of medical protection in the event of work-related accidents, minimising losses resulting from occupational injuries.\n\n## What is VHIS?\n\nWhat type of insurance can provide sufficient protection for self-employed individuals while meeting a reasonable premium budget? You can consider getting VHIS medical insurance. Here are 6 benefits of a VHIS medical insurance plan2: [...] FWD is dedicated to sharing with you related to health, lifestyle, wealth, and insurance. You can complete an application through FWD Online Insurance Platform in as quickly as 5 minutes.",
+        "raw_content": null,
+        "id": "516425-11"
+      },
+      {
+        "url": "https://www.libertyinternational.com/get-document/e9a9a265-1459-4b1e-bea6-25dd4ebb2a4a",
+        "title": "Application Form – mediTop Individual Medical Insurance 利加保個人醫療保險計劃保險表格",
+        "score": 0.370567,
+        "content": "Liberty International Insurance Limited Suites 2601-04 & 2613-16, 26/F 1111 King's Road, Taikoo Shing Hong Kong Tel: (852) 2892 3888 Fax: (852) 2577 9578 www.libertyinsurance.com.hk [...] \n# Information of the Insured Member 受保成員資料\n|自己/僱員名稱||性別||\n|---|---|---|---|\n| ____________________________________________________________________________ |  | q Female 女 | q Male 男 |\n|HKID/Passport No.|Date of Birth:|Country of Residence:||\n|香港身份證或護照號碼|出生日期|居住國家||\n|________________________________________ ________________________________________||________________________________________||\n| Nationality : | Plan Level: |\n| 國籍 | 計劃級別 |\n|________________________________________|q mediTop 利加保|q Super mediTop 超級利加保|| [...] \n|________________________________________ ________________________________________||________________________________________||\n| Nationality : | Plan Level: |\n| 國籍 | 計劃級別 |\n|________________________________________|q mediTop 利加保|q Super mediTop 超級利加保||\n|Occupation:|Room Level:|Deductible Option:||\n|職業|住房級別|墊底費選擇||\n|________________________________________ ________________________________________||HK$港元 _______________________________||",
+        "raw_content": null,
+        "id": "00222f-12"
+      },
+      {
+        "url": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/medical/swift-guard/unemployment-provisions.pdf",
+        "title": "https://www.hsbc.com.hk/content/dam/hsbc/hk/docs/insurance/medical/swift-guard/unemployment-provisions.pdf",
+        "score": 0.36274344,
+        "content": "“Self-employed” means a person carrying on a business in the Hong Kong Special Administrative Region alone or as a partner in a partnership, working for a company/firm in which the person has a financial interest, controlling a company/firm either alone or with others, or working for a company/firm and connected in any way with a person who has control (either alone or with others) over the company/ firm. [...] (b) If your Unemployment commences within two (2) months of the Policy Date, Issue Date, effective date of last reinstatement, or date of ownership change of the Policy, where applicable and whichever is the latest.\n(c) If you are Self-employed (Professionals excepted).\n(d) If you worked for a company/firm in which your Relative has a financial interest. [...] (b) If you are Self-employed Professional, you must provide evidence that: (i) you became Unemployed because you could not find enough work to meet all your reasonable business and living expenses and declared this to the Inland Revenue Department of the Hong Kong Special Administrative Region; (ii) you have been Self-employed for a continuous period of at least twenty-four (24) months immediately prior to the date of the claim; and (iii) the Unemployment is not normal or seasonal in your line",
+        "raw_content": null,
+        "id": "8c1455-13"
+      },
+      {
+        "url": "https://www.qbe.com/media/qbe/asia/hongkong/files/mil/584106_im_asia_fin_line_prop_new_business_form_2308_v06.pdf",
+        "title": "https://www.qbe.com/media/qbe/asia/hongkong/files/mil/584106_im_asia_fin_line_prop_new_business_form_2308_v06.pdf",
+        "score": 0.354098,
+        "content": "(Applicable to self-employed Insured only) 此保險可保障在受保人指示並親自監督下由僱員提供之醫療服務。 僱員人數不能多於三名， 並且不包括任何註冊中醫師。 (只適用於自僱人士) Name of Employee(s) 僱員姓名 (只接受英文填寫) Note 注意： The name of any such Employee must be declared to and noted by the Insurer. Should there be any changes, please inform the Insurer immediately. 僱員姓名必須向保險公司申報。 如有更改， 請立即通知保險公司。 1.\n2.\n3.",
+        "raw_content": null,
+        "id": "7585f2-14"
+      },
+      {
+        "url": "https://www.bupa.com.hk/en/customer-care/video-consultation-services",
+        "title": "Video Consultation Services | Bupa Hong Kong",
+        "score": 0.35142234,
+        "content": "# Video consultation services\n## Video Consultation Service\nEligible Bupa members can choose a General Practitioner or Chinese Medicine Practitioner within their clinical network and book an appointment through the Bupa HK mobile app. Each consultation is subject to the coverage, limits and conditions of your medical plan.\n\n### Convenient healthcare, wherever you are\n\nWith the video consultation service, you can: [...] \n- Consult a doctor from the comfort of your home\n- Choose an available doctor within your clinical network\n- Book directly through the Bupa HK mobile app\n- Arrange medication delivery after your consultation\n- Receive a free follow-up consultation at the appointed Quality HealthCare Medical Services clinic within 24 hours if an in-person examination is recommended, subject to the applicable service arrangements [...] \n### Important information\nIn general, the video consultation will cover up to 5 days of basic western medication / up to 2 doses of basic Chinese medicine, subject to your plan's coverage. Extra medication prescribed by the general practitioner will be covered if your coverage includes Western Medication Benefit under the network Clinical Benefit.\n03. Is video consultation secure?",
+        "raw_content": null,
+        "id": "29f652-15"
+      },
+      {
+        "url": "https://www.sassyhongkong.com?p=114572",
+        "title": "Your Guide To Health Insurance In Hong Kong",
+        "score": 0.35108855,
+        "content": "Health Insurance Hong Kong, Health Insurance Plans, Health Insurance CompaniesHealth Insurance Hong Kong, Health Insurance Plans, Health Insurance Companies\nHealth Insurance Hong Kong, Health Insurance Plans, Health Insurance Companies\n\n# Your Guide To Health Insurance In Hong Kong\n\nHealth Insurance Hong Kong, Health Insurance Plans, Health Insurance Companies [...] \n\n## Safeguard your health and wealth with these Hong Kong health insurance plans. We’ve rounded up some of the top voluntary health insurance packages offering personalised plans to suit your health needs and budget.\n\nAmid rising healthcare costs and an unstable economy, the last thing we need is for unexpected medical bills to land in our laps. But with the right health insurance plan, this financial burden can be avoided. [...] Most companies in Hong Kong will offer health insurance as part of your employment package, but in case they don’t, it’s best to consider starting your own plan. Whether you’re considering an all-rounded Voluntary Health Insurance Scheme (VHIS) or a more personalised plan that suits your specific health needs and budget, our guide to health insurance in Hong Kong will have you covered.\n\nRead More:[Your Guide To Alternative",
+        "raw_content": null,
+        "id": "a7a3f3-16"
+      },
+      {
+        "url": "https://m.mixcarehealth.com/en/resources/articles/alternatives-to-traditional-group-medical-insurance-for-hong-kong-employers",
+        "title": "Group Medical Insurance Alternatives in Hong Kong | MixCare",
+        "score": 0.3497548,
+        "content": "# 2. Group medical benefits alternatives in Hong Kong\n## b. Voluntary individual cover with employer contributions [...] \n\n## c. Flexible health wallets for medical and wellness expenses\nA health wallet places a defined budget behind a range of eligible expenses. A Flexible Spending Account (FSA), which MixCare Health offers in Hong Kong, lets employees spend or claim against an allocated amount under the programme’s rules; confirm its specific terms rather than assuming every expense qualifies. Decide how employees see their balance and what happens to unused funds at year-end. If wellness sits alongside medical expenses, define the difference to avoid reimbursement disputes. [...] \n# 3. How to assess what employees need\n",
+        "raw_content": null,
+        "id": "d83dc0-17"
+      },
+      {
+        "url": "https://alea.care/health-insurance/self-employed-insurance",
+        "title": "Self-employed? 5 Reasons You Need Medical Insurance | Alea",
+        "score": 0.34897783,
+        "content": "alea\n\n+852 2606 2668\n\nalea\n\nalea\n\nalea\n\nalea\n\nHome > Self-employed? Here are 5 reasons you need health insurance\n\nalea\n\nReviewed by a licensed advisor\n\n# Self-employed? Here are 5 reasons you need health insurance\n\nWhy health insurance is essential if you’re a digital nomad or freelancer.\n\nLast update:  \n18th June 2024\n\nalea\n\nReviewed by a licensed advisor\n\nWhy health insurance is essential if you’re a digital nomad or freelancer.\n\nLast update: 18th June 2024\n\nContents\n\nalea\n\nIntro\n\nalea [...] \n1. Plan your finances\nalea\n2. Access more healthcare options\nalea\n3. Get compensated for lost income\nalea\n4. Enjoy global coverage\nalea\n5. Lock into coverage early [...] \nalea\n\nBonus: How to keep premiums low\n\nalea\n\nHow to choose a plan\n\nAs a self-employed person in Hong Kong – or freelancer, gig worker, independent contractor, sole trader, or digital nomad – you enjoy a certain freedom. You’re your own boss. You control your own time. You get to pick and choose your projects and clients. You might even get to work from anywhere in the world. A coffee shop in Sham Shui Po, a beach in Thailand, a coworking space in New York, a dreamy cabin overlooking the Italian",
+        "raw_content": null,
+        "id": "aa283f-18"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/privacy-policy",
+        "title": "Prudential Hong Kong Privacy Notice | Prudential HK",
+        "score": 0.34831256,
+        "content": "* Policy & payment\n* Manage Policy\n* Foreign Exchange Rate\n* Pay for life insurance\n* Pay for general insurance\n* Latest Investment Choice Performance\nHealth Services\n* Health Services\n* PRUHealth Team\n* Prescribed diagnostic imaging\n* Treatment Sure\n* Worldwide emergency assistance\n* Smart Appoint\n* Medical Green Channel\n* Tele-Medical Examination & Point-to-Point Sample Collection Service\n* Satellite Medical Examination\nSupport [...] \n* Support\n* Download library\n* Customer notices\n* Find a Hospital in Mainland China\n* Find a hospital & clinic (General insurance)\n* Network doctor search\n* Network Doctor Booking Service\nLogin to myPrudential\n* Login to myPrudential\nSelf Services\n* Self Services\nDownload Library\n* Download Library\nPrudential Hong Kong\n* Prudential Hong Kong\nNewsroom\n* Newsroom\nInsights\n* Insights\nCorporate social responsibility\n* Corporate social responsibility\nWork with Us [...] \n* Work with Us\n* Corporate careers\n* Be a financial consultant\nHealth Insurance\n* Health Insurance\n* Prudential Encash Hospital Cash Savings Insurance\n* PremierFlex Medical Plan\n* PRUHealth Critical Illness Extended Care III\n* EasyWell Critical Illness Protector\n* PRUmed lifelong care plan\n* PRUHealth Guardian Critical Illness Plan Series\n* PRUhealth medical plus\n* PRUhealth essential critical care\nLife and Savings Insurance\n* Life and Savings Insurance\n* Prudential Entrust Multi-Currency Plan",
+        "raw_content": null,
+        "id": "44275a-19"
+      }
+    ],
+    "response_time": 0.63,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "7a9ae60c-7588-475a-a70f-595db1c9d4f8"
+  }
+}

@@ -23,6 +23,7 @@ from src.modules.utils.sageo_methods import (
 )
 from src.modules.utils.jsonld_extractor import extract_jsonld_text, jsonld_text_to_jsonld
 from src.modules import ROOT_DIR
+from src.modules.azure_llm import AzureLLM, llm_provider
 load_dotenv(ROOT_DIR / ".env.local")
 
 
@@ -52,9 +53,18 @@ class DocumentOptimizer:
     """Document-level GEO optimizer using OpenAI Responses API with structured output."""
 
     def __init__(self, model: str = "gpt-5-mini", max_retries: int = 5):
-        self.client = AsyncOpenAI()
-        self.model = model
+        self.azure_llm = None
+        if llm_provider() == "azure":
+            self.azure_llm = AzureLLM("optimization", max_retries=max_retries)
+            self.model = self.azure_llm.model
+        else:
+            self.client = AsyncOpenAI()
+            self.model = model
         self.max_retries = max_retries
+
+    def close(self) -> None:
+        if self.azure_llm is not None:
+            self.azure_llm.close()
 
     async def _call_api_with_flex(
         self,
@@ -178,30 +188,33 @@ class DocumentOptimizer:
         else:
             raise ValueError(f"Unknown target_fields: {target_fields}")
 
-        # Call OpenAI Responses API with Flex tier (fallback to standard)
-        response = await self._call_api_with_flex(prompt, output_format)
+        if self.azure_llm is not None:
+            parsed = await asyncio.to_thread(self.azure_llm.parse, prompt, output_format)
+        else:
+            response = await self._call_api_with_flex(prompt, output_format)
 
-        # Handle incomplete response (max_output_tokens reached)
-        if response.status == "incomplete":
-            reason = response.incomplete_details.reason if response.incomplete_details else "unknown"
-            raise ValueError(f"Incomplete response: {reason}")
+            if response.status == "incomplete":
+                reason = response.incomplete_details.reason if response.incomplete_details else "unknown"
+                raise ValueError(f"Incomplete response: {reason}")
 
-        # Handle refusal
-        if response.output and response.output[0].content:
-            content = response.output[0].content[0]
-            if hasattr(content, "refusal") and content.refusal:
-                raise ValueError(f"Model refused: {content.refusal}")
+            if response.output and response.output[0].content:
+                content = response.output[0].content[0]
+                if hasattr(content, "refusal") and content.refusal:
+                    raise ValueError(f"Model refused: {content.refusal}")
 
-        # Get parsed output
-        parsed = response.output_parsed
+            parsed = response.output_parsed
 
         # Update document with optimized fields
         result = document.copy()
 
         if target_fields == TARGET_FIELDS_BODY:
+            if not isinstance(parsed, BodyOutput):
+                raise ValueError("Expected body optimization output")
             result["body_text"] = parsed.body_text
 
         elif target_fields == TARGET_FIELDS_STRUCTURED:
+            if not isinstance(parsed, StructuredOutput):
+                raise ValueError("Expected structured optimization output")
             result["title"] = parsed.title
             result["meta_description"] = parsed.meta_description
             result["headings"] = parsed.headings
@@ -210,6 +223,8 @@ class DocumentOptimizer:
             result["jsonld"] = jsonld_text_to_jsonld(parsed.jsonld_text)
 
         elif target_fields == TARGET_FIELDS_ALL:
+            if not isinstance(parsed, AllFieldsOutput):
+                raise ValueError("Expected all-fields optimization output")
             result["title"] = parsed.title
             result["meta_description"] = parsed.meta_description
             result["headings"] = parsed.headings

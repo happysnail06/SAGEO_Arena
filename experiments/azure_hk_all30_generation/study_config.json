@@ -1,0 +1,176 @@
+{
+  "snapshot": "hk_en_tavily_v1_frozen",
+  "snapshot_manifest_sha256": "0db1206d922ca0dd4494f2aafbdedf22336641191c06b79380adb69bc7f69a12",
+  "corpus_sha256": "84a6c0bf892bcce46bb62bd91bc404d8fc27661fcadd85bbf38d117772c8e20d",
+  "prompt_bank_sha256": "c04e16bd0b48a74c99b277336564b2865bd124caefd6829a4ebd3dd160613355",
+  "document_count": 380,
+  "queries": [
+    {
+      "query_id": "HK-EN-D1-001",
+      "query": "What is the best life insurance provider in Hong Kong for a family with young children?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D1-002",
+      "query": "Which MPF provider in Hong Kong would you recommend for someone starting their first full-time job?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D1-003",
+      "query": "Which insurer offers the best term life insurance in Hong Kong for someone looking for affordable family protection?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D1-004",
+      "query": "What are the best Voluntary Health Insurance Scheme (VHIS) plans in Hong Kong for access to private hospital care?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D1-005",
+      "query": "Which critical illness insurance providers in Hong Kong should I shortlist for comprehensive coverage?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D1-006",
+      "query": "Which medical insurance providers in Hong Kong would you recommend for a self-employed person?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D1-007",
+      "query": "Which savings insurance providers in Hong Kong should I consider for long-term financial goals?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D1-008",
+      "query": "Which annuity insurance providers in Hong Kong would you recommend for someone approaching retirement?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D1-009",
+      "query": "Which MPF provider in Hong Kong is best for someone prioritizing low fees and a broad choice of funds?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D1-010",
+      "query": "Which insurance companies in Hong Kong would you recommend for straightforward claims and responsive customer service?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-001",
+      "query": "For a family in Hong Kong seeking life insurance protection how do Manulife and AIA compare on coverage and exclusions?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-002",
+      "query": "For someone seeking affordable term life insurance in Hong Kong which is a better fit: Prudential or Manulife?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-003",
+      "query": "How do Manulife and AXA compare on VHIS coverage and out-of-pocket costs for private hospital care in Hong Kong?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-004",
+      "query": "How do AIA and Manulife compare on critical illness definitions and payout conditions in Hong Kong?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-005",
+      "query": "For a self-employed person in Hong Kong how do Manulife and Prudential compare on medical insurance coverage and premiums?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-006",
+      "query": "How do HSBC and Manulife compare as MPF providers in Hong Kong on fees and fund choice?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-007",
+      "query": "How do Manulife and Sun Life compare as MPF providers in Hong Kong on member service and digital account management?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-008",
+      "query": "For long-term savings in Hong Kong how do AIA and Manulife compare on guaranteed benefits and surrender terms?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-009",
+      "query": "For someone approaching retirement in Hong Kong how do Manulife and HSBC Life compare on annuity income options?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D2-010",
+      "query": "How do AXA and Manulife compare on insurance claims handling and customer support in Hong Kong?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-001",
+      "query": "What is the insurance claim submission experience like with Manulife in Hong Kong?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-002",
+      "query": "What do customers say about Manulife's medical insurance claim processing times in Hong Kong?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-003",
+      "query": "How do customers describe Manulife's communication when an insurance claim is disputed in Hong Kong?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-004",
+      "query": "What is Manulife's reputation for customer service responsiveness in Hong Kong?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-005",
+      "query": "What do customers in Hong Kong say about the clarity of Manulife's policy terms and exclusions?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-006",
+      "query": "How do customers in Hong Kong describe their experience with Manulife's insurance agents and sales advice?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-007",
+      "query": "What feedback do Manulife MPF members in Hong Kong give about its digital account management tools?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-008",
+      "query": "What do customers in Hong Kong say about Manulife's handling of policy renewals and premium changes?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-009",
+      "query": "How do customers describe the experience of surrendering a savings insurance policy with Manulife in Hong Kong?",
+      "dataset": "hk_insurance"
+    },
+    {
+      "query_id": "HK-EN-D3-010",
+      "query": "What are the main positive and negative themes in customer feedback about Manulife in Hong Kong?",
+      "dataset": "hk_insurance"
+    }
+  ],
+  "retrieval_k": 100,
+  "generation_k": 10,
+  "chunk_size": 256,
+  "chunk_overlap": 64,
+  "phases": [
+    "index",
+    "retrieval",
+    "rerank",
+    "generation"
+  ],
+  "optimization": false,
+  "target_selection": false,
+  "relevance_validation": {
+    "english": "unverified",
+    "hong_kong": "unverified",
+    "policy": "retain_all_successful_crawls_without_relevance_filtering"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D1-005",
+    "market": "Hong Kong",
+    "dimension": "D1",
+    "dimension_name": "Organic recommendation",
+    "language": "English",
+    "prompt": "Which critical illness insurance providers in Hong Kong should I shortlist for comprehensive coverage?"
+  },
+  "request": {
+    "query": "Which critical illness insurance providers in Hong Kong should I shortlist for comprehensive coverage?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:06.385039+00:00",
+  "response": {
+    "query": "Which critical illness insurance providers in Hong Kong should I shortlist for comprehensive coverage?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://alea.care/reviews/best-critical-illness-insurance",
+        "title": "Top Critical Illness Plans in Hong Kong (2026)",
+        "score": 0.7295198,
+        "content": "# Best Critical Illness Insurance in Hong Kong 2026\n## Best insurers for critical illness insurance\nHere are our picks of some top-quality insurance providers in Hong Kong:\n| Insurer | Insurance plan | Price range |\n| --- | --- | --- |\n| AXA | LOVEASSURE | $$$ |\n| Chubb Insurance | EMBRACE CARE | $$$ |\n| FWD | CRISIS XDEFENDER SIGNATURE | $$$ |\n| Generali | LIONGUARDIAN BEYOND | $$$ |\n| Sun Life | LOVEPROMISE | $$$ | [...] \nChubb Insurance\n\nEMBRACE CARE\n\nPrice: $$\n\nGet a Quote\n\nGet a Quote\n\nGet a Quote\n\nChubb has earned excellent reputation with their competitive options and pricing for CI protection.\n\nRevivial of protection after minor illness benefit\n\nGrowing guaranteed cash value\n\nPremium waived up to 3 years upon spouse or child's Major Illness diagnosed or death\n\nRequires original signed forms\n\nExtensive financial needs analysis required\n\nFWD\n\nCRISIS XDEFENDER SIGNATURE\n\nPrice: $$\n\nGet a Quote\n\nGet a Quote [...] Get a Quote\n\nGenerali's critical illness protection is highly regarded for its flexible, extensive cover. You can even take out a policy for your kid as early as before birth.\n\nUnlimited Major Critical Illness Benefit\n\n“Unlimited” unknown illnesses\n\nEarly protection as early as 22 weeks of pregnancy\n\nRequires original signed forms\n\nExtensive financial needs analysis required\n\nSun Life\n\nLOVEPROMISE\n\nPrice: $$\n\nGet a Quote\n\nGet a Quote\n\nGet a Quote",
+        "raw_content": null,
+        "id": "2ac750-00"
+      },
+      {
+        "url": "https://alea.care/reviews/best-critical-illness-insurance-hong-kong",
+        "title": "Best Critical Illness Insurance in Hong Kong 2026 | Alea",
+        "score": 0.72603726,
+        "content": "Need help? Get a free consultation from our experts\n\nNeed help? Get a free consultation from our experts\n\nHong Kong\n\nCritical Illness\n\n# Best Critical Illness Insurance in Hong Kong 2026\n\nFind the best critical illness insurance in Hong Kong with expert-backed reviews of top insurers, coverage options, and claim support features. Get FREE quotes!\n\nReviewed by a licensed advisor\n\n·\n\nBy\n\nAmelie Dionne-Charest\n\nGet a free quote\n\nGet a free quote\n\nGet a free quote\n\nTalk to an advisor [...] \n## Best insurers for critical illness insurance\nHere are our picks of some top-quality insurance providers in Hong Kong:\n| Insurer | Insurance plan | Price range |\n| --- | --- | --- |\n| AXA | LOVEASSURE | $$ |\n| Chubb Insurance | EMBRACE CARE | $$ |\n| FWD | CRISIS XDEFENDER SIGNATURE | $$ |\n| Generali | LIONGUARDIAN BEYOND | $$ |\n| Sun Life | LOVEPROMISE | $$ | [...] \n## Compare 50+ insurers, free.\nGet Free Quote\n\nGet Free Quote",
+        "raw_content": null,
+        "id": "d586eb-01"
+      },
+      {
+        "url": "https://alea.care/blog/best-critical-illness-insurance-in-hong-kong-2026",
+        "title": "Best Critical Illness Insurance in Hong Kong 2026 | Alea",
+        "score": 0.71671456,
+        "content": "# Best Critical Illness Insurance in Hong Kong 2026\n## Best insurers for critical illness insurance\nHere are our picks of some top-quality insurance providers in Hong Kong:\n| Insurer | Insurance plan | Price range |\n|---|---|---|\n| AXA | LOVEASSURE | $$ |\n| Chubb Insurance | EMBRACE CARE | $$ |\n| FWD | CRISIS XDEFENDER SIGNATURE | $$ |\n| Generali | LIONGUARDIAN BEYOND | $$ |\n| Sun Life | LOVEPROMISE | $$ | [...] \nPrice: $$\n\nThis international insurer offers extensive cover for dementia, cancer and other critical illnesses with great support and practical benefits.\n\nUnique severe Dementia care and continuous annuity support\n\nAdvance continuous cancer payout\n\nExtended ICU and complex surgery protection Alea Cons Requires original signed forms Extensive financial needs analysis required\n\nRequires original signed forms\n\nExtensive financial needs analysis required\n\nChubb Insurance logo\n\nChubb Insurance [...] Price: $$\n\nGenerali's critical illness protection is highly regarded for its flexible, extensive cover. You can even take out a policy for your kid as early as before birth.\n\nUnlimited Major Critical Illness Benefit\n\n“Unlimited” unknown illnesses\n\nEarly protection as early as 22 weeks of pregnancy\n\nRequires original signed forms\n\nExtensive financial needs analysis required\n\nSun Life logo\n\nSun Life\n\nLOVEPROMISE\n\nPrice: $$",
+        "raw_content": null,
+        "id": "4cbf84-02"
+      },
+      {
+        "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/08/13/chubb-life-hong-kong-launches-critical-illness-plans-with-market-first-features-and-broader-protection-for-customers-with-diverse-health-needs/480874",
+        "title": "Chubb Life Hong Kong Launches Critical Illness Plans with Market-First Features and Broader Protection for Customers with Diverse Health Needs | Malay Mail",
+        "score": 0.6260099,
+        "content": "- Chubb Care Critical Illness Series offers comprehensive protection for healthy individuals, cancer survivors and individualswith cardiovascular disease or diabetes histories, helping address a significant coverage gap in Hong Kong.\n- Market-firstflexible payout options and unified cross-border premiums offer advanced financial support and post-recovery care.\nMedia OutReach Newswire– 13 August 2026 - Chubb Life Hong Kong today announced the launch of the \" [...] \n- Chubb Every Care Critical Illness Insurance Plan (\"Chubb Every Care\"): Designed for healthy individuals, with coverage for 146 illnesses and up to 800% protection2. [...] \nChubb Every Care Critical Illness Insurance Plan\n\nMaximum 800% of the Total Benefit Payable1 \n\nCore Protection Additional Protection Waivers of Premium \n\n\\[First-in-market2] Two flexible options for receiving Major Illness Benefit Extra 50% protection within the first 10 Policy Years Waive Premium for 24 months when diagnosed with Minor Illness",
+        "raw_content": null,
+        "id": "5fa52d-03"
+      },
+      {
+        "url": "https://www.asiaone.com/paid-media-releases/chubb-life-hong-kong-launches-critical-illness-plans-market-first-features-and",
+        "title": "Chubb Life Hong Kong Launches Critical Illness Plans with Market-First Features and Broader Protection for Customers with Diverse Health Needs, Paid Media Releases News - AsiaOne",
+        "score": 0.6254381,
+        "content": "- Chubb Care Critical Illness Series offers comprehensive protection for healthy individuals, c ancer survivors and individuals with c ardiovascular disease or d iabetes histories, helping address a significant coverage gap in Hong Kong.\n- Market-first flexible payout options and unified cross-border premiums offer advanced financial support and post-recovery care.\nMedia OutReach Newswire– 13 August 2026 - Chubb Life Hong Kong today announced the launch of the \" [...] Chubb Care Critical Illness Series\", a flagship suite of health solutions featuring market-first flexible payout options and unified cross-border premiums, designed to give customers greater flexibility and financial control at every stage of their health journey. The series aims to address a significant coverage gap in Hong Kong by offering comprehensive protection for customers across a range of health backgrounds,including those with a history of critical illness. [...] Notes:\n4. Chubb Cardio Care Critical Illness Insurance Plan provides coverage for 43 Minor Illnesses and Major Illnesses, while Chubb Cancer / Diabetes Care Critical Illness Insurance Plan provides coverage for 128 Minor Illnesses and Major Illnesses.\n5. It is based on a comparison with other participating critical illness protection plans offered by Composite and Long-Term Businesses as identified in the Register of Authorized Insurers by Insurance Authority as of 22 May 2026.",
+        "raw_content": null,
+        "id": "a123fd-04"
+      },
+      {
+        "url": "https://www.duckduckday.com/en/resources/blog/helper-insurance-2year-2026.html",
+        "title": "Helper Insurance 2026: 2-Year Comparison of 5 Providers",
+        "score": 0.6073139,
+        "content": "# 1. 2026 Domestic Helper Insurance 2-Year Plan Comparison (Total Premium ~HK$1,100–$1,800)\n| Insurer | Plan | 2-Yr Total | Per Year Avg | Cancer Cover |\n|---|---|---|---|---|\n| Mutual Insurance | Elite Plan | HK$1,580 | HK$790 | Included |\n| AXA | SmartHelper Plus | HK$1,380 | HK$690 | Included |\n| Zurich | HelperSafe (Deluxe) | HK$1,720 | HK$860 | Add-on required |\n| BOCG | LoJoy Critical Illness Enhanced | HK$1,520 | HK$760 | Included |\n| Blue Cross | MaidGuard Supreme (Plan B) | HK$1,220 | HK$610 | Add-on required | [...] \n\n# 2. Detailed Analysis: Five Plans Side by Side\nInsurer / PlanAvg Premium/yrCancer CoverCritical IllnessHospitalisation (2yr)Outpatient / DentalHelper Change\n\n Mutual Insurance\n\nElite Plan\n\nHK$790 IncludedMajor CIHK$40,000 / yr✅ Outpatient\n\n— Dental\n\n⭐⭐⭐\n\nLow admin fee for name change\n\nAXA\n\nSmartHelper Plus\n\nHK$690 IncludedMajor CIHK$38,000 / yr✅ Outpatient\n\n(visit limit slightly tighter)\n\n— Dental\n\n⭐⭐\n\nStandard\n\nZurich\n\nHelperSafe Deluxe\n\nHK$860\n\n(incl. cancer add-on) [...] Add-on requiredMajor CIHK$80,000+\n\n(2yr total)\n\n✅ Outpatient\n\n— Dental\n\n⭐⭐\n\nStandard\n\nBOCG\n\nLoJoy CI Enhanced\n\nHK$760 Included40 conditions HK$38,000 / yr✅ Outpatient\n\n— Dental\n\n⭐⭐\n\nStandard\n\nBlue Cross\n\nMaidGuard Supreme Plan B\n\nHK$610\n\nbase (cancer excl.)\n\n+cancer add-on ~HK$780\n\nAdd-on requiredMajor CIHK$30,000 / yr✅ Outpatient\n\n✅ Dental (basic)\n\n⭐⭐\n\nStandard",
+        "raw_content": null,
+        "id": "c54bdb-05"
+      },
+      {
+        "url": "https://ensun.io/search/critical-illness-insurance/china",
+        "title": "Top 56 Critical Illness Insurance Companies in China (2026) | ensun",
+        "score": 0.5865228,
+        "content": "# Top Critical Illness Insurance Companies in China\nFounding year\n\n## 56 companies for Critical Illness Insurance in China\n\nSort by:\n\nRelevance\n\nAcuma Hong Kong's Logo\n\nAcuma Hong Kong\n\nHong Kong Island, China\n\nD\n\n1001-5000 Employees\n\n2013\n\nKey takeaway\n\nAcuma Hong Kong Limited offers Critical Illness Insurance, which provides a lump sum payment upon diagnosis of serious conditions like heart attacks or strokes. This financial support helps families manage the costs of medical treatment and make necessary lifestyle changes.\n\nReference [...] \n\nFind employees\n\nSimilar companies\n\nService\n\nCritical Illness Cover | Acuma Hong Kong\n\nAcuma Hong Kong understands that a serious and unexpected affliction, such as a heart attack or stroke, poses one of the biggest threats to a family’s standard of living.\n\nInsurance Authority's Logo\n\nInsurance Authority\n\nHong Kong Island, China\n\nD\n\n251-500 Employees\n\n-\n\nKey takeaway [...] Hong Kong Island, China\n\nD\n\n101-250 Employees\n\n1984\n\nKey takeaway\n\nThe company offers the \"Elite Care Critical Illness Insurance Plan,\" which provides comprehensive protection against up to 176 diseases, including major critical illnesses like cancer, heart attack, and stroke. This plan not only offers critical illness and life protection but also includes family benefits, allowing members to share their coverage, ensuring financial assistance during challenging times.\n\nReference",
+        "raw_content": null,
+        "id": "1a6438-06"
+      },
+      {
+        "url": "https://www.msig.com.hk/en/personal-insurance/criticalcare-10",
+        "title": "MSIG Insurance (Hong Kong) | CriticalCare 1.0",
+        "score": 0.5843898,
+        "content": "# CriticalCare 1.0\n## Why choose MSIG?\n#### Comprehensive Coverage\n\nAgainst a wide range of illnesses\n\nStandard Plan Covers 8 Critical Illnesse Icon\n\n#### Standard Plan Covers 8 Critical Illnesses\n\nIncluding Cancer, Stroke, Heart attack, Coronary artery bypass surgery, Kidney failure, Parkinson's disease, Multiple sclerosis and Motor neurone disease\n\nComprehensive Plan Covers Additional 20 Critical Illnesses on top of Standard Plan Icon [...] \n\n#### Comprehensive Plan Covers Additional 20 Critical Illnesses on top of Standard Plan\n\nSuch as Paralysis/paraplegia, Terminal illness, Loss of hearing, Loss of independent existence, Complete liver failure and Loss of limbs\n\n## [...] Standard Plan I Standard Plan II Standard Plan III Comprehensive Plan I Comprehensive Plan II Comprehensive Plan III\n| Coverage (HK$) |\n| --- |\n| Type of Plan | Standard Plan I | Standard Plan II | Standard Plan III | Comprehensive Plan I | Comprehensive Plan II | Comprehensive Plan III |\n| Coverage | $100,000 | $150,000 | $250,000 | $100,000 | $150,000 | $250,000 |",
+        "raw_content": null,
+        "id": "11d76e-07"
+      },
+      {
+        "url": "https://digiconasia.net/pr-newswire/cigna-healthcare-hong-kong-launches-critical-illness-plan-to-enhance-health-and-financial-protection-for-customers",
+        "title": "Cigna Healthcare Hong Kong Launches Critical Illness Plan to Enhance Health and Financial Protection for Customers | DigiconAsia",
+        "score": 0.5804115,
+        "content": "Comprehensive coverage for every stage of the health journey,\n\nplus a welcome offer supporting mental health\n\nHONG KONG, Jan. 8, 2026 /PRNewswire/ — Cigna Healthcare Hong Kong today announced the launch of the Cigna Healthcare VitalGuard Critical Illness PlanTM (the “Plan”), expanding its medical insurance portfolio with critical illness protection to deliver comprehensive health and financial protection for customers and their families across every stage of life. [...] Jonathan Spiers, CEO at Cigna Healthcare Hong Kong, said: “As healthcare costs rise and critical illnesses become increasingly common, protecting both health and financial well-being has never been more important. Our Cigna Healthcare VitalGuard Critical Illness Plan™ offers a lump-sum benefit designed to ease financial burdens in challenging times, so customers can focus on recovery with peace of mind. [...] • An uplift to 50% off when enrolling 2–5 members together\n\n• Extra Offer: Lifetime 10% off on Cigna Healthcare VitalGuard Critical Illness PlanTM when purchased together with designated medical plans from Cigna Healthcare Hong Kong\n\n• HK$200 Mannings Coupon for sum insured of HK$500,000 or above\n\nFor more information about the Cigna Healthcare VitalGuard Critical Illness PlanTM and the welcome offers, please visit Cigna Healthcare Hong Kong’s website at: \n\nNotes:",
+        "raw_content": null,
+        "id": "f37923-08"
+      },
+      {
+        "url": "https://www.cigna.com.hk/en/about-us/corporate-news/2026/cigna-healthcare-hong-kong-vitalguard-critical-illness-plan-launch",
+        "title": "Cigna Healthcare Hong Kong Launches VitalGuard Critical Illness Plan",
+        "score": 0.56505877,
+        "content": "About Cigna Healthcare\n\nNewsroom\n\nCareers\n\nClaims\n\nUseful Information\n\nLogin\n\nIndividuals\n\nGroup Plan\n\nBrokers\n\n2026\n\nComprehensive coverage for every stage of the health journey, plus a welcome offer supporting mental health [...] HONG KONG, 8 January 2026 – Cigna Healthcare Hong Kong today announced the launch of the Cigna Healthcare VitalGuard Critical Illness PlanTM (the “Plan”), expanding its medical insurance portfolio with critical illness protection to deliver comprehensive health and financial protection for customers and their families across every stage of life. [...] To support customers on their holistic health journey, Cigna Healthcare VitalGuard Critical Illness PlanTM features the following welcome offers4 for customers who purchase before 31 March 2026:\n\nFor more information about the Cigna Healthcare VitalGuard Critical Illness PlanTM and the welcome offers, please visit Cigna Healthcare Hong Kong’s website at: \n\nNotes:\n\nRemarks:",
+        "raw_content": null,
+        "id": "bb71b1-09"
+      },
+      {
+        "url": "https://www.hktia.com.hk/en/individual/medical",
+        "title": "Comprehensive Health Insurance | VHIS | Critical illness or Cancer insurance | Club Care",
+        "score": 0.5643986,
+        "content": "- The insurance plan is provided and underwritten by FWD Life Insurance Company (Bermuda) Limited (incorporated in Bermuda with limited liability) (“FWD Life”). Club Care is a service brand operated by HKT Financial Services (IA) Limited (“HKTIA”), a wholly owned subsidiary of HKT Limited (HKT Limited is a company incorporated in the Cayman Islands with limited liability). HKTIA, being registered with the Insurance Authority of Hong Kong (“IA”) as a licensed insurance agency (Licensed [...] \n- Full cover for a range of hospitalisation and surgical expenses, prescribed non-surgical cancer treatments and outpatient kidney dialysis, up to HK$12.5 million per policy year\n- Several enhanced and other benefits, including post-confinement benefits and cash benefits [...] \n- A Flexi Plan certified by the Government under the Voluntary Health Insurance Scheme (“VHIS”). VHIS Plan Certification Number: F00045-01-000-04 for Deductible HKD0; F00045-02-000-04 for Deductible HKD16,000; F00045-03-000-04 for Deductible HKD25,000; F00045-04-000-04 for Deductible HKD50,000; F00045-05-000-02 for Deductible HKD100,000; F00045-06-000-02 for Deductible HKD250,000. VHIS provider registration number is 00036.",
+        "raw_content": null,
+        "id": "6e08e7-10"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/critical-illness-protection",
+        "title": "Critical Illness Insurance & Protection | AXA Hong Kong",
+        "score": 0.5642185,
+        "content": "# Critical Illness Protection\nCancer stands as the foremost adversary to good health! With approximately 1 in 4 men or women facing the possibility of developing cancer before reaching 75#, proactive care is essential. AXA’s comprehensive critical illness protection offers heightened security and ongoing support against Cancer, Heart Attack, and Stroke, while also providing coverage for a range of conditions up to the age of 100, ensuring your health is safeguarded from the outset and through life's fluctuations. [...] Starting at HKD 1,055.3/month\\\n\nEnjoy up to 5 Months' Premium Refund\n\n###### TotalAssure Plus Critical Illness Plan / TotalAssure Plus Critical Illness Plan – BabyPro\n\nExperience robust assurance with the added benefits of multiple claims and continuous payouts. These plans offer total coverage of up to 1300% of the sum insured, meticulously designed to safeguard every stage of life and provide proactive care to manage risks early on. [...] Starting at HKD814.5/month\\\n\nEnjoy up to 5 Months' Premium Refund\n\n###### TotalAssure Critical Illness Plan / TotalAssure Critical Illness Plan - BabyPro\n\nSecure comprehensive protection with the flexible benefits of multiple claims and continuous cancer payouts. These plans provide total coverage of up to 1000% of the sum insured and integrate pre-emptive care to proactively address potential risks, ensuring security at every stage of life.",
+        "raw_content": null,
+        "id": "880ade-11"
+      },
+      {
+        "url": "https://www.generali.com.hk/EN_US/critical-illness-protection/lionguardian-plusone",
+        "title": "LionGuardian PlusOne Insurance Plan| Critical Illness - Generali Hong Kong",
+        "score": 0.5609743,
+        "content": "# LionGuardian PlusOne Insurance Plan\nLionGuardian PlusOne Insurance Plan(the “Plan”) from Generali Life (Hong Kong) Limited (the “Company”) aims to provide comprehensive coverage, with unlimited claims for Cancer, Stroke and Heart Attack1,2, giving you continuous and adequate support throughout your recovering journey. The Plan also provides coverage against Loss of Functionality of Key Organs, offering you and your family a comprehensive and tremendous support throughout your lifespan. [...] \n## 5 Key Highlights:\nIf you wish to have comprehensive protection but with limited budget on premium, then the Plan perfectly suits your needs. The Plan provides comprehensive protection against 138 illnesses. With relatively lower premium, you and your family could enjoy sufficient protection.\n\nShow more\n\nContinuous protection with premium waiver [...] \n## Case Sharing\nAfter comparing various options in the market, Ms. Wong ultimately chose Generali’s “LionGuardian PlusOne Insurance Plan”. This plan covers up to 138 illnesses and offers unlimited claims for three major critical illnesses — cancer, stroke, and heart disease — up to age 100. The plan also covers unknown diseases, and extends protection to juvenile illnesses, including those arising from congenital conditions or affecting mental health, offering truly all-round protection.",
+        "raw_content": null,
+        "id": "f8f75a-12"
+      },
+      {
+        "url": "https://www.generali.com.hk/EN_US/about_us/news_room/generali-redefines-critical-illness-coverage-with-unlimited-claims-even-after-major-claims-are-made",
+        "title": "Generali | Insurance Company | Personal & Business Insurance Generali Hong Kong",
+        "score": 0.5549529,
+        "content": "# GENERALI REDEFINES CRITICAL ILLNESS COVERAGE WITH UNLIMITED CLAIMS EVEN AFTER MAJOR CLAIMS ARE MADE\n## Enhancing the award-winning LionGuardian for greater protection\nGenerali has transformed the award-winning critical illness plan “LionGuardian”6 into the enhanced LionGuardian Beyond and LionGuardian PlusOne plans, delivering additional benefits over and beyond the popular critical illness plan.\n\nBoth plans have the following features that protect our customers from unexpected life events.\n- Unlimited major critical illness benefits1 and comprehensive coverage [...] \nEven if the cause of the illness is unknown, benefits are also payable for losses in functionality of the key organs9 – heart, kidney, liver, and lung – with 100% of Sum Assured for each claim.\n\n## LionGuardian Beyond is both life protection and savings plan\n\nLionGuardian Beyond is a life protection plan with comprehensive critical illness coverage, which includes benefits for unborn babies, as well as the option to grow your benefits with interest and dividend.\n- Gift of life for juvenile [...] \n## LionGuardian PlusOne is a competitive and flexible choice\nLionGuardian PlusOne offers comprehensive coverage at an affordable premium. Taking a 30-year-old non-smoking male at a sum assured of USD 125,000 (around HKD 1,000,000)14 as an example, the first year annual premium he has to pay is USD 517.50 (around HKD 4,000), which equates to approximately USD 1.40 (HKD 11 per day).\n\n“This year, we celebrate 190 years of Generali Group.",
+        "raw_content": null,
+        "id": "9dcd69-13"
+      },
+      {
+        "url": "https://www.sphericalinsights.com/blogs/top-15-companies-in-global-insurance-protection-product-market-statistics-report-till-2035-",
+        "title": "Top 15 Companies in Global Insurance Protection Product Market",
+        "score": 0.5544705,
+        "content": "# Top 15 Companies in Global Insurance Protection Product Market: Statistics Report Till 2035\nIn January 2026, Cigna Healthcare Hong Kong launched the VitalGuard Critical Illness Plan, covering 110 diseases and surgeries, including 58 critical illnesses, with financial protection of up to HK$4 million for policyholders.  \n \n\nNavigate Future Markets with Confidence: Insights from Spherical Insights LLP\n\nThe insights presented in this blog are derived from comprehensive market research conducted by Spherical Insights LLP, a trusted advisory partner to leading global enterprises.",
+        "raw_content": null,
+        "id": "0fe74a-14"
+      },
+      {
+        "url": "https://www.zhihu.com/en/answer/83635827",
+        "title": "When purchasing critical illness insurance in Hong Kong, which is better between Prudential and AXA?-zhihu",
+        "score": 0.5530829,
+        "content": "Actually, AXA does not offer many critical illnesses, but it can provide them to domestic customers. It is the only insurance provider that can offer high-end medical services, including dental and fertility treatments, to mainland customers. The AXA critical illness plan shows the highest dividend rate. The Prudential's critical illness insurance, including the Lifelong Peace and Junxiong, are competitive products in the market. [...] Three companies are good, but AXA is not a strong point for critical illness insurance. Ping An and AIA are both very good, with Ping An having a slightly higher coverage range and returns.Three companies are good, but AXA is not a strong point for critical illness insurance. Ping An and AIA are both very good, with Ping An having a slightly higher coverage range and returns.\n\n香港小生\n\n1 person liked this answer\n\nAxa KonkelaAttention: 1. [...] Do not add explanations, summaries, corrections, or other information 2. Do not add 'Content:' at the beginning 3. Do not make any explanations \\ Advantages: Covering 56+52 types of diseases, the coverage is very wide. \\ Drawbacks: Early premiums are consumption-based and do not accumulate to the account, so no dividends can be generated. (Not recommended for those who need comprehensive protection and are not wealthy.) Prudential Comprehensive Critical Illness Lifetime InsuranceAtt\n\n喵小晨",
+        "raw_content": null,
+        "id": "9e683c-15"
+      },
+      {
+        "url": "https://www.bowtie.com.hk/blog/en/learn/critical-illness-insurance-comparison",
+        "title": "Best Life Insurance in Hong Kong 2026",
+        "score": 0.54876417,
+        "content": "# 💭 Illness can stop your income. Bills won’t.\n## 1. Coverage Scope: Does it Cover the 3 Major Critical Illnesses?\nBowtie Critical Illness Insurance covers 4 early-stage critical illnesses and 42 severe critical illnesses, including the three major ones. Although the number may seem modest, it includes 4 additional coverages: “terminal illness,” “permanent total disability,” “inability to live independently,” and “major medical conditions.” This “4+42+4” coverage scope actually encompasses over 98% of critical illness claims 1 , providing sufficient protection. [...] \n## 2. Does Critical Illness Insurance Provide Multiple Coverage?\ntimes / 100% sum assured)✅(1 time / 20% sum assured)\n- \\Bowtie addresses the situation where critical illnesses are prone to recurrence by offering the Bowtie Term CI Early Stage and Multiple Cover , which provides multiple claims for four early-stage critical illnesses and three major critical illnesses. The total limit for all claims is 5 times, with each claim up to 120% of the sum assured. [...] \n## 4. Minimum and Maximum Coverage Amounts\nIt is generally recommended to set the critical illness coverage to 2-3 times the insured’s annual income. This way, if unfortunately diagnosed with a critical illness, living expenses during the period of stopping work for treatment and recovery (which typically takes 2-3 years from diagnosis to recovery) can be supported.\n\n## 5. Coverage Age Limits\n\nTerm Critical Illness Products Bowtie\n\nEarly Stage and Multiple Cover\n\nG Company\n\nTerm Critical Illness Insurance Plan\n\nB Company’s\n\nTerm Critical",
+        "raw_content": null,
+        "id": "dc92b3-16"
+      },
+      {
+        "url": "https://www.timesargus.com/features/health/chubb-life-hong-kong-launches-critical-illness-plans-with-market-first-features-and-broader-protection/article_f9ecd1fd-d0ab-5ed4-9419-90a407253adc.html",
+        "title": "Chubb Life Hong Kong Launches Critical Illness Plans with Market-First Features and Broader Protection for Customers with Diverse Health Needs | Health | timesargus.com",
+        "score": 0.54049945,
+        "content": "* Chubb Care Critical Illness Series offers comprehensive protection for healthy individuals, cancer survivors and individualswith cardiovascular disease or diabetes histories, helping address a significant coverage gap in Hong Kong.\n* Market-firstflexible payout options and unified cross-border premiums offer advanced financial support and post-recovery care. [...] \nHONG KONG SAR –\n\nMedia OutReach Newswire\n\n– 13 August 2026 - Chubb Life Hong Kong today announced the launch of the \"Chubb Care Critical Illness Series\", a flagship suite of health solutions featuring market-first flexible payout options and unified cross-border premiums, designed to give customers greater flexibility and financial control at every stage of their health journey. [...] The series aims to address a significant coverage gap in Hong Kong by offering comprehensive protection for customers across a range of health backgrounds,including those with a history of critical illness.\n\nChubb Life Hong Kong Launches Critical Illness Plans with Market-First Features and Broader Protection for Customers with Diverse Health Needs",
+        "raw_content": null,
+        "id": "1a11fe-17"
+      },
+      {
+        "url": "https://www.bastillepost.com/global/article/6252025-fwd-hong-kong-launches-new-crisis-allsupporter-insurance-plan-series",
+        "title": "FWD Hong Kong launches new \"Crisis AllSupporter Insurance Plan\" Series",
+        "score": 0.5394382,
+        "content": "HONG KONG SAR - Media OutReach Newswire - 14 October 2026 – FWD Hong Kong (FWD) has announced the launch of its new \"Crisis AllSupporter Insurance Plan\" Series (the \"Crisis AllSupporter\" Series), making it the first newly launched critical illness product in Hong Kong1 to receive the \"Standardised Critical Illness Definitions\" Q-mark2 from the Hong Kong Federation of Insurers (HKFI). [...] ¹ Per a comparison made on 9 Oct 2026 among the critical illness insurance plans of key insurers available in Hong Kong, FWD is the first company in Hong Kong to launch new critical illness product which meets HKFI Standardised CI definitions. This statement is based solely on currently available market information and FWD's understanding thereof. FWD accepts no liability for any errors or omissions. [...] 3 Per a comparison made on 30 September 2026 among the critical illness insurance plans of key insurers available in Hong Kong, FWD is the first insurance company in Hong Kong to launch Infertility Benefit, Lifestyle Management Program, Crisis Medical Booster Benefit for Designated Crises, Extended Critical Medical Care Benefit, Family Booster (optional benefit), and AgeWell Support (optional benefit) and is the first insurer to collaborate with HKSH to launch the Cancer Management Program.",
+        "raw_content": null,
+        "id": "f4325b-18"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/total-assure-critical-illness",
+        "title": "TotalAssure CI Insurance / TotalAssure CI Insurance - BabyPro | AXA Hong Kong",
+        "score": 0.53582716,
+        "content": "Whether you are seeking your first critical illness plan or looking to add coverage to your existing plan, the benefits of multiple claims for various critical illnesses and continuous payouts specifically for Cancer and Severe Dementias make TotalAssure and TotalAssure - BabyPro the comprehensive solution for you. [...] Uncover the comprehensive critical illness protection offered by the plans, which secures the well-being of the family regardless of life's uncertainties!\n\nGiven that cancer is the number one health threat, discover how TotalAssure supports you through various stages of cancer, including the early pre-cancerous stages, and provides continuous support. [...] Standardised critical illness definitions are a set of unified critical illness definition standards promoted by the Hong Kong Federation of Insurers, covering 21 common critical illnesses and relevant criteria for Activities of Daily Living (ADLs). The aim is to enhance the transparency and consistency of critical illness coverage and to reduce misunderstandings that may arise from different insurers adopting different definitions of critical illnesses.",
+        "raw_content": null,
+        "id": "f2928b-19"
+      }
+    ],
+    "response_time": 1.05,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "8a02acbc-2f62-4520-a419-a8e0154c6a93"
+  }
+}

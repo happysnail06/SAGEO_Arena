@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-006",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "How do customers in Hong Kong describe their experience with Manulife's insurance agents and sales advice?"
+  },
+  "request": {
+    "query": "How do customers in Hong Kong describe their experience with Manulife's insurance agents and sales advice?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:57:00.234041+00:00",
+  "response": {
+    "query": "How do customers in Hong Kong describe their experience with Manulife's insurance agents and sales advice?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/newsroom/asia-care-survey-hk-20210210.html",
+        "title": "Survey Reveals Customer Financial Concerns | Manulife HK",
+        "score": 0.43488124,
+        "content": "“With its health expertise, Manulife can support Hong Kong people with our comprehensive range of tailored products, from the popular Voluntary Health Insurance Scheme plans to critical illness products and the ManulifeMOVE programme, which encourages healthy habits by rewarding customers with premium discounts for being active.”\n\nGreater appetite for insurance in Hong Kong, while consulting agents remains popular [...] More than a third (37%) of Hong Kong respondents say they prefer to manage their policies through digital means such as mobile apps, including for claims and payment. The survey also shows that 77% of those interested in purchasing insurance in the next six months have already consulted an insurance agent.\n\n“Insurance customers in Hong Kong are tech-savvy, in general, and appreciate the digital experience that’s safe, simple and convenient,” added Mr. Green. [...] “While that digital trend is here to stay and likely to grow, it’s very clear that a good many customers still like to speak to their agents for personalised advice and solutions. This really underscores the importance of our agency force as we strive to fully integrate digital, while tapping those human qualities of empathy, trust and a holistic understanding of our customers’ needs.”\n\n \n\nAbout Manulife Hong Kong",
+        "raw_content": null,
+        "id": "d3d360-00"
+      },
+      {
+        "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/manulife-posts-12-core-earnings-growth-in-q2-2026-585128.aspx",
+        "title": "Manulife's Asia business grows core earnings 21% to US$616 million in Q2 2026 | Insurance Business",
+        "score": 0.34598863,
+        "content": "For brokers and independent financial advisers placing private medical insurance in Hong Kong, that expansion is worth raising directly with clients at the next renewal, particularly those who have previously cited limited specialist access or long wait times as a reason for dissatisfaction with existing cover. [...] That statistic matters to brokers and IFAs working alongside, or in competition with, Manulife's tied agency channel across Hong Kong, Singapore and other regional markets. An insurer investing specifically in advisor training and production quality, rather than simply agent headcount, tends to produce a more experienced, better-resourced tied sales force, which can raise the bar for service and product knowledge that independent brokers are competing against in the same client conversations. [...] Brokers and IFAs working Hong Kong, Singapore or Japan client bases should treat this quarter's results as a prompt to revisit how Manulife's current proposition compares with what clients were offered even a year ago, rather than assuming the products and service levels have stayed static.",
+        "raw_content": null,
+        "id": "7eb441-01"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/demo-business-review/test/manulife-unveils-comprehensive-tax-deductible-health-and-retirement-solutions-to-support-the-governments-new-tax-policy.html",
+        "title": "Manulife unveils comprehensive tax-deductible health and retirement solutions to support the government’s new tax policy",
+        "score": 0.3261641,
+        "content": "“Our recent survey found that those without insurance protection expect to use their personal savings to pay over 80% of their medical bills in case of serious illness. That is a huge burden for most people and a significant stress to live with. We believe many Hong Kong people can fill this gap by buying the new VHIS plans while enjoying tax concessions,” said Mr. Mills. [...] The new offerings will be distributed through Manulife’s 8,800-strong agency force, whose advice and support are highly valued by the company’s 2.2 million customers in Hong Kong. Digital-savvy customers will enjoy the convenience and ease of buying VHIS plans or applying for MPF TVC directly online. These products will roll out on a one-stop shop buysimple.hk in phases, starting from today. [...] Customers who buy online will be assigned a dedicated financial advisor to help with claims and other after-sales services.\n\nThrough buysimple.hk, customers can access a purpose-built tax savings calculator. By answering a few simple questions about their tax profile and providing the sum they intend to pay for the tax-deductible solutions, taxpayers receive an instant estimate on applicable tax breaks.",
+        "raw_content": null,
+        "id": "fef842-02"
+      },
+      {
+        "url": "https://ca.trustpilot.com/review/manulife.ca?page=3&sort=recency",
+        "title": "Manulife is rated \"Bad\" with 1.2 / 5 on Trustpilot",
+        "score": 0.32146,
+        "content": "# Manulife Reviews\n## Review summary\nThough some reviewers were happy with specific staff members who provided polite assistance, professional guidance, and successfully resolved their questions. A few customers experienced quick responses, friendly communication, and smooth assistance when dealing with particular agents who took the time to help them.See more [...] \n## Payment\nClients share negative opinions on payment, reporting that reviewers often experience severe delays, long... See more\n\n## Staff\n\nCustomers consistently note negative experiences with staff, reporting unprofessional behavior,... See more\n\n### Reviews shaping this summary\n\nImage 4\n\nKasey Gibb Feb 6, 2026\n\nImage 5: Rated 1 out of 5 stars [...] Their customer service is awful, their claims process is a complete joke. They deny payouts for items on their benefits, then accept them when you submit them a second time wasting a full month as the... See more\n\nUseful 1\n\nShare\n\nAM\n\nAmy Nov 20, 2026\n\nImage 7: Rated 1 out of 5 stars\n\nI’m insured with them for medical coverage through my employer. In the last 6 months, every claim that was not billed directly from the pharmacy (ie any non-medication claim) has been incorrectly pro... See more",
+        "raw_content": null,
+        "id": "b024ec-03"
+      },
+      {
+        "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/manulife-hong-kong-promotes-40-agency-leaders-96116.aspx",
+        "title": "Manulife Hong Kong promotes 40 agency leaders | Insurance Business",
+        "score": 0.30239108,
+        "content": "Heading the list of promotions is George Lai, who was named senior regional director. He has been a part of Manulife since 1987 and has won multiple company awards, including senior branch manager of the year in 2000 and regional director of the year in 2011. He has also qualified for the Million Dollar Round Table (MDRT) seven times and received the International Quality Award (IQA) 13 times. [...] Nine agency leaders have been appointed as regional directors: Jennifer Lee, Patrick Cheng, Shelina Chung, Tong Kam Wing, Steven Wong, Jolly Wong, Ricky Lam, Alan Chung, and Sam Ho. They were recognised for their important roles in the success of the insurer’s sales force. They have received multiple awards, with most of them having qualified for MDRT multiple times. [...] “We take pride in having a strong team of professional advisors who are always ready to put our customers’ needs first and provide them with the right solutions,” commented Kareen Chow, vice president and chief agency officer of Manulife Hong Kong. “I’d like to offer my congratulations to all those so deservedly promoted and to assure our customers that they can rely on their personal advisors for an enhanced experience while planning for their future.”",
+        "raw_content": null,
+        "id": "63a203-04"
+      },
+      {
+        "url": "https://www.scmp.com/presented/business/topics/trusted-name-125-years/article/3180187/how-3-insurance-professionals-have",
+        "title": "How 3 insurance professionals have helped Hong Kong tackle challenges such as Covid-19 pandemic | South China Morning Post",
+        "score": 0.29695997,
+        "content": "# How 3 insurance professionals have helped Hong Kong tackle challenges such as Covid-19 pandemic\nThe public’s appreciation of Manulife Hong Kong is reflected in positive responses to surveys by global public opinion and data company YouGov. They show that the company was the city’s top “Customer Satisfaction Insurance Brand” and No 1 in “Brand Advocacy for \\[the] Hong Kong Insurance Sector” for four years in a row from 2018 to 2021. [...] Winvy Lung, a wealth management manager at Manulife Hong Kong, is well aware of the importance of insurance to the city’s residents.\n\nWinvy Lung says wealth management managers need to offer customers help with financial planning and also support and comfort when they have concerns.\n\nShe says an insurance agent must be able to act as both a rock and a pillow to the client by providing both support and comfort. [...] “We not only offer help with their financial planning, but also offer both support and comfort for our clients,” she says. “When they need someone to listen to their concerns, we are there.”\n\nThe insurance industry played an important part of her family life while she was growing up because her father, George Lung, has been one of Manulife Hong Kong’s most senior and respected agency leaders for more than 30 years.",
+        "raw_content": null,
+        "id": "17d1e7-05"
+      },
+      {
+        "url": "https://www.facebook.com/Manulife/photos/were-sharing-our-newly-released-2026-asia-care-survey-that-explores-how-people-a/1417742903722536",
+        "title": "Manulife on Facebook: \"We’re sharing our newly released 2026 Asia Care Survey that explores how people across Asia are reth…\"",
+        "score": 0.2934045,
+        "content": "# Comments\n- Emmanuel Galvan: A cautionary note to my network regarding MANULIFE. I am sharing my recent experience to raise awareness about the significant administrative delays and poor service standards at MANULIFE. I initiated a formal claim request on May 26, 2026, and promptly submitted all required documentation. Despite full compliance on my part and numerous follow-ups over the past month, the claim remains \"under process\" with no transparent explanation for the delay. When investing in insurance, [...] you expect reliability and professional support during critical times. Unfortunately, the lack of communication and accountability from their customer service team has been highly disappointing. I strongly advise colleagues and friends to look elsewhere for dependable coverage. #ConsumerAwareness #InsuranceIndustry #CustomerService #BusinessAccountability [...] \npolicyholders are being treated.\n- Dave Braun: Did you know Manulife will slowly steal your money through “miscellaneous fees” then it takes them a long time to explain what they are…. These crooks stole over $1500 from me…. Watch your accounts carefully!\n- Johnny Chan: Totally agree",
+        "raw_content": null,
+        "id": "4b043d-06"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/hong-kongs-affluent-rethink-retirement-and-wealth-strategies.html",
+        "title": "Hong Kong's affluent rethink retirement and wealth strategies | Manulife HK",
+        "score": 0.28726768,
+        "content": "The research also points to a strong demand for more coordinated professional advice. Seven in ten (70%) Hong Kong respondents say they would benefit from a single, trusted adviser who can help coordinate their overall wealth strategy, yet only 18% currently have a fully integrated plan. [...] When selecting financial advisers, respondents place a premium on those who can proactively identify emerging risks or planning opportunities (46%), offer a holistic understanding of their financial situation across products and jurisdictions (45%), and provide personalized guidance that reflects their specific circumstances and goals (42%). [...] In April and May 2026, Manulife surveyed 1,000 high-net-worth and mass affluent individuals across 11 locations: Australia, the Chinese Mainland, Hong Kong, India, Japan, Malaysia, Singapore, South Korea, Taiwan, Thailand and the United Arab Emirates. Respondents were aged between 18 and over 80 and had net worths ranging from US$3 million to more than US$50 million.",
+        "raw_content": null,
+        "id": "d3ef06-07"
+      },
+      {
+        "url": "https://hksar.org/hong-kong-insurance-agents-eye-mainland-chinese-clients-as-borders-reopen",
+        "title": "Hong Kong insurance agents eye mainland Chinese clients as borders reopen - Hong Kong News",
+        "score": 0.2649285,
+        "content": "# Hong Kong insurance agents eye mainland Chinese clients as borders reopen\nYuey Wong Hau-wan, a Hong Kong-born sales agent for the Canadian insurer Manulife, has been busy on WeChat, connecting with her mainland Chinese clients in anticipation of their return to the city for the first time in three years. [...] That perseverance paid off as Wong was among the top salespeople at Manulife over the past three years. Now with the border reopen, she is looking forward to connecting with her mainland customers. [...] To tap business from mainland clients crossing over into Hong Kong, Manulife, AIA and Prudential said they would hire a combined 10,000 new agents this year.  \n  \n“We are planning to recruit 5,000 financial planners this year to seize the huge market opportunities brought about by the overall economic recovery of the city and border reopening,” said Alger Fung, CEO of AIA Hong Kong and Macau.",
+        "raw_content": null,
+        "id": "d1b985-08"
+      },
+      {
+        "url": "https://www.scmp.com/business/banking-finance/article/3207487/wait-over-hong-kongs-120000-insurance-agents-look-forward-mainland-chinese-clients-after-enduring",
+        "title": "The wait is over. Hong Kong’s 120,000 insurance agents look forward to mainland Chinese clients after enduring 3 years of Covid hardship | South China Morning Post",
+        "score": 0.24908175,
+        "content": "# The wait is over. Hong Kong’s 120,000 insurance agents look forward to mainland Chinese clients after enduring 3 years of Covid hardship\n\n### Sales of insurance policies to mainland Chinese clients stood at HK$1 billion in the first nine months of 2022, a fraction of the record HK$72.68 billion clocked in 2016 Leading insurers Manulife, AIA and Prudential plan to hire a combined number of 10,000 new agents this year to tap business from returning mainland visitors\n\n5-MIN READ5-MIN [...] Illustration by Kakuen Lau\n\nYuey Wong Hau-wan, a Hong Kong-born sales agent for the Canadian insurer Manulife, has been busy on WeChat, connecting with her mainland Chinese clients in anticipation of their return to the city for the first time in three years.\n\nWith pandemic restrictions lifted and the [...] border between Hong Kong and mainland China open once again, the city is bracing itself for the estimated1 million visitorsfrom the mainland who are poised to pour into Hong Kong, Macau and Taiwan during the Lunar New Year holiday.\n\n“I am ready to serve my mainland clients and friends,” Wong said. “I am looking forward to welcoming and seeing them in Hong Kong. I know many of them already have plans to come here for dining, shopping and buying insurance.”",
+        "raw_content": null,
+        "id": "928d49-09"
+      },
+      {
+        "url": "https://www.insurancebusinessmag.com/asia/news/technology/hong-kong-insurers-take-ai-closer-to-the-point-of-sale-589343.aspx",
+        "title": "Hong Kong insurers take AI closer to the point of sale | Insurance Business",
+        "score": 0.24635197,
+        "content": "Prudential Hong Kong is not the only major insurer in the city putting AI tools into the hands of agents and consultants. But its September 9, 2026, deployment – a chatbot that returns preliminary underwriting indications at the point of sale, before any application is filed – makes the direction of travel in the Hong Kong market harder to ignore. [...] It now takes minutes.\n\nManulife Hong Kong, which joined the Hong Kong Insurance Authority’s (IA) AI Cohort Programme in June 2026, has separately deployed what it describes in its own announcement as an AI-powered assistant for agents supporting new business and underwriting enquiries – alongside a sales enablement tool that provides agents with data-driven insights. Manulife has also announced a strategic partnership with Alibaba Cloud to develop further AI use cases. [...] That changes in the next phase. Prudential has confirmed that future rollout stages will extend the tool into brokerage distribution channels. Manulife’s agent-facing AI assistant operates across its distribution network, which includes independent broker channels.",
+        "raw_content": null,
+        "id": "f84ddd-10"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/NpEDzdbYcbFs",
+        "title": "Manulife",
+        "content": "# Manulife\nwww.manulife.com\nLegal name: Manulife Financial Corporation\nAlso known as: the manufacturers life insurance company\nIndustry: Insurance\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/manulife-financial · 421,645 followers\n\nDescription: Manulife is a leading international financial services group that helps people make their decisions easier and lives better. [...] \n## Workforce\n- Employees on LinkedIn: 34,925\n- Company size: 10,001+ employees\n- Employee change: +1,678 yearly (+5.0%) · +193 quarterly · +36 monthly\n- By country: Canada 7,790, Philippines 4,245, Hong Kong 1,502, Indonesia 1,049, Singapore 519, Vietnam 507, United States 458, China 293\n- By department: Finance 3,937, Technical 2,179, Consulting 1,917, Other Department 1,617, Operations 1,331, General Management 1,147, Sales 1,108, Customer Service 830, HR 775, Project Management 592 [...] \n## Website traffic\n- Monthly visits (Nov 2026): 2.41M (+37.4% quarter over quarter)\n- Global rank: 18,814\n- Country rank: 725\n- Category rank: 9\n- Bounce rate: 35%\n- Pages per visit: 5.1\n- Average visit duration: 210 seconds\n- Top countries: Canada 62.6%, United States 14.4%, China 5.9%",
+        "score": 0.23060004800000003,
+        "raw_content": null,
+        "id": "608d5a-11"
+      },
+      {
+        "url": "https://www.chinadailyhk.com/hk/article/263549",
+        "title": "Manulife emerges as new leadership force in HK insurance",
+        "score": 0.22746934,
+        "content": "He said Manulife registered the strongest sales growth and strongest headcount growth among the key agency players in the market.\n\nGreen has been with Manulife since 2018 and has extensive experience in leadership roles in Asia-Pacific.\n\nALSO READ: Insurance a growing trend among middle-income group\n\n“Manulife Hong Kong has not only emerged as a new leadership force in the Hong Kong insurance industry but we are also the longest, continuously operating life insurer in Hong Kong,” Green said. [...] “Importantly, overall incomes of our agents grew by 14 percent in 2021 over 2020. This not only represents the growth of our business, the strength of our platform and the faith that our customers are placing in us and our agents, but also show that we are delivering considerable value and growth for our agents themselves, at a time when most of our competitors are struggling,” Green said. [...] Manulife Hong Kong has outlined a program of investment, focused on even further strengthening agency capabilities now and into the future.\n\nREAD MORE: Insurance agents evolve fast to serve 21st-century consumers in China\n\n“While it is not on the same scale as Hong Kong, Macao has become an increasingly important market for us. Our Macao branch posted robust growth driven by the reopening of the city’s border with the Chinese mainland,” he said.",
+        "raw_content": null,
+        "id": "024020-12"
+      },
+      {
+        "url": "https://hongkongbusiness.hk/insurance/in-focus/hong-kong-consumers-are-moderately-literate-in-insurance-study",
+        "title": "Hong Kong consumers are ‘moderately literate’ in insurance: study | Hong Kong Business",
+        "score": 0.2211824,
+        "content": "# Hong Kong consumers are ‘moderately literate’ in insurance: study\nHowever, the survey found that respondents were slightly less literate in behaviour. This was because most consumers have behavioural biases such as 72% of respondents often relied on the advice and experience drawn from family members or friends when contemplating acquiring insurance.\n\nMost consumers also seldom shop around for better insurance deals when purchasing or renewing insurance. [...] Only 32% of policy-holding respondents studied the fine print, like T&Cs, carefully and read them through before committing to acquire insurance coverage. 20% read neither policy details nor brochures. The rest simply focused on brochure information and verbal advice from agents, brokers, family members or friends.\n\nDemographical factors\n\nThe IA also found that insurance literacy can be affected by demographical factors such as age, education, and income. [...] “The perceived value of insurance is quite high and the level of trust in the insurance sector is moderate, but insurance purchase was adversely affected by choice overload. Behavioural issues, such as over-reliance on the advice and experience of family or friends, procrastination in dealing with insurance, limited policy comparison, focus on promotions and inadequate reading of T&Cs, were identified,” the IA said.\n\nJoin Hong Kong Business community",
+        "raw_content": null,
+        "id": "66dd19-13"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-hong-kong-reports-strong-results-for-third-quarter-and-first-nine-months-of-2018.html",
+        "title": "Solid Gowth for Q3 and first half of 2018 | Manulife HK",
+        "score": 0.21900326,
+        "content": "“Manulife remains focused on customers and meeting their needs with tailored product solutions and enhanced customer experiences. This customer-first strategy has brought us another quarter of solid growth,” said Guy Mills, Chief Executive Officer of Manulife Hong Kong. “At the same time, we have expanded the number of our agents to a record level to offer customers stronger expert support they need to plan for their financial and protection needs.” [...] APE sales were HK$1.3 billion, an increase of 12% from HK$1.2 billion in the third quarter of 2017, driven by a successful product launch, continued success of critical illness product and strong growth in agency force. Year-to-date APE sales in 2018 were HK$3.6 billion, up 12% from HK$3.2 billion in the same period of 2017. [...] Mills added.\n\nManulife Hong Kong has been enhancing customer experiences with a host of digital solutions. About 40% of its eligible customers are already using “claimsimple.hk”, a simple, fast and convenient online claims platform launched since early 2018. During the third quarter, the company further upgraded its electronic point of sales tools of its agency force to streamline the policy purchase process, giving customers a better experience.",
+        "raw_content": null,
+        "id": "10b835-14"
+      },
+      {
+        "url": "https://www.asiainsurancereview.com/News/ViewNewsLetterArticle/id/94040/Type/Agent/-a-href-News-ViewNewsLetterArticle-id-88120-Type-ARM-Almost-85-of-supply-chains-can-t-respond-to-disruptions-in-24-hours--Almost-85-of-supply-chains-can-t-respond-to-disruptions-in-24-hours-a-",
+        "title": "Hong Kong: Manulife launches 2 new participating savings plans",
+        "score": 0.21403356,
+        "content": "Hong Kong: Manulife launches 2 new participating savings plans\n\nImage 1\n*   Sales & Marketing\n*   Leadership\n*   Inspiration\n*   Awards\n*   Rolls of Honour\n*   News\n*   Videos\nImage 2\n\nNews \nHong Kong: Manulife launches 2 new participating savings plans\n\nBy AAN team | 06 Jan 2026\n\nShare On\n\nImage 3\n\nHong KongLife & HealthAgents/Advisors [...] \n# Related News\nAs revealed in the latest Manulife Asia Care Survey, 70% of respondents in Hong Kong view financial health as a key driver of longevity, and 61% believe insurance plays a vital role in sustaining physical health. These findings highlight the strong connection between financial planning and overall well-being. By offering solutions that combine growth potential and flexibility, Manulife empowers individuals to safeguard both their physical and financial well-being.\n\nPrint | \n\n Share On",
+        "raw_content": null,
+        "id": "50737f-15"
+      },
+      {
+        "url": "https://www.asiaadvisersnetwork.com/Article/aid/72857/Record-number-of-Manulife-agents-achieve-MDRT-membership",
+        "title": "Record number of Manulife agents achieve MDRT membership",
+        "score": 0.20995522,
+        "content": "# Record number of Manulife agents achieve MDRT membership\n## Related News\nSince the start of the Covid-19 pandemic, agents' commitment to serving customers has helped to show both the value and importance of the life insurance industry, and the role agents play assisting customers in need of support, service and financial advice during these challenging times. [...] Manulife was one of the first insurers to introduce COVID-19 coverage for customers across Asia and has contributed C$25 million as relief for customers, support for employees and aid for communities. In Hong Kong, Manulife was among the first insurers to launch its ‘Virtual Face-to-Face’ agency sales platform, allowing agents and customers to meet virtually and close sales digitally. [...] \"To stay connected with our customers, we moved quickly to digital ways of engaging our customers. As we in the industry draw on recent experiences I'd anticipate our digital ways of working to become a long-term trend – and that we'll see more customers shift to digital, while still expecting a personal connection with their agents,\" says Coburn.",
+        "raw_content": null,
+        "id": "387fe9-16"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/newsroom/manulife-announces-two-senior-executive-regional-directors-among-30-promotions-to-drive-agency-force-growth.html",
+        "title": "Manulife HK Announces 2 Senior Executive Regional Directors",
+        "score": 0.20641373,
+        "content": "Kareen Chow, Vice President and Chief Agency Officer, Manulife Hong Kong, said: “Our agency force is trusted to provide expert advice and ongoing support to individuals and families on financial planning. The promotions we are announcing today recognize outstanding agency leaders who inspire our people to reach new heights through professional development and an unwavering customer focus. [...] Each shows great dedication to helping Hongkongers plan for and protect their future, and their contribution to Manulife is exemplary.”\n\nManulife’s agency force is the mainstay of its distribution network in Hong Kong. In the first quarter of 2019, it grew 14% over the prior year period to approximately 8,700 professional advisors, reflecting strong local demand for high-quality, personal financial support.\n\nGeorge Lung, JP, has been promoted to Senior Executive Regional Director. [...] The following four agency leaders have been promoted to Regional Director in appreciation of their pivotal role in the success of Manulife Hong Kong’s sales force.\n\nCelebrating his 30th anniversary with Manulife this year, Clement Lam has consistently achieved outstanding results. He was honored in the Senior District Director awards in 2015 and has won various GAMA awards, dating back to 1998.",
+        "raw_content": null,
+        "id": "3756be-17"
+      },
+      {
+        "url": "https://www.scmp.com/presented/business/topics/rethinking-longevity-hong-kong/article/3342114/why-hong-kong-matters-manulifes-global-longevity-strategy",
+        "title": "Why Hong Kong matters in Manulife’s global longevity strategy | South China Morning Post",
+        "score": 0.20071429,
+        "content": "# Why Hong Kong matters in Manulife’s global longevity strategy\nFor Manulife Hong Kong and Macau, the city provides an environment where health innovation, financial and retirement planning and community partnerships intersect. Patrick Graham, chief executive officer of Manulife Hong Kong and Macau, said customer expectations have shifted.\n\n“Customers want access to care and practical support that helps them stay healthy and financially secure throughout their lives. That expectation now goes beyond traditional insurance protection,” he said. [...] What Hong Kong consumers are telling insurers\n\nCelia Ling, chief marketing officer, Manulife Hong Kong and Macau (left), and Jeanie Ho, head of Hong Kong and Macau retirement, Manulife (right), present key findings from the Manulife Asia Care Survey 2025.\n\nManulife Asia Care Survey 2025show that people define health in broader terms than simply avoiding illness. [...] “Independence, purpose and meaningful experiences are what people look for nowadays. Living well on their own terms requires confidence in both health and finances,” said Ling.\n\nAlongside the Longevity Institute as a framework, local-specific findings from the Asia Care Survey and the co-study with Mind HK have guided how Manulife Hong Kong and Macau designs health, protection and retirement solutions for customers.",
+        "raw_content": null,
+        "id": "1ea318-18"
+      },
+      {
+        "url": "https://pubrio.com/companies/3b075195-ec41-4c87-b90c-7cc508a9587f?data=d30e904757372862ed77167a9aaaa35e%3AOKXPU4Ka77G5t1lRPC7aR5q0CDA8Pe74plsFNNst9oPh1P4U",
+        "title": "Manulife Hong Kong And Macau - Pubrio Company Profile & Intent",
+        "score": 0.19208428,
+        "content": "# Manulife Hong Kong And Macau\nWe are the No. 1 MPF service provider in Hong Kong based on assets under management and net cash flows, according to the Mercer MPF Market Shares Report^. We are also the city's topmost-ranked insurance brand in terms of customer satisfaction and brand advocacy\\. © 2002-2026 Manulife (International) Limited ^As of 31 December 2025, Manulife was the No. 1 MPF service provider in Hong Kong in terms of market share of total MPF assets by MPS scheme provider. [...] \n## Ad activity\nActive\n\nLinkedInWe are delighted to be recognized at the Hong Kong Business Technology Excellence Awards 2026, receiving awards in: 🏆 Online Services – Insurance for ManuTouch 2.0 🏆 Automation – Life Insurance for Manulife DocumentAI ManuTouch 2.0 brings sales, policy servicing and claims together in one connected platform, helping financial advisors access information and serve customers more seamlessly. [...] \n## Media coverage\n### 16th World Chinese Insurance Congress Held\nThe 16th World Chinese Insurance Congress and 2026 IDA Annual Conference was held in Hong Kong, gathering over 10,000 insurance professionals from 17 countries and 250+ institutions, celebrating 30 years of industry advancement.\n\n## 1,500 people at Manulife Hong Kong And Macau\n\nNameTitleContactLocation\n\nVP of Sales\n\nHead of Marketing\n\nEngineering Manager\n\nFinancial Analyst\n\nHuman Resources Manager\n\nProduct Lead",
+        "raw_content": null,
+        "id": "8d9d03-19"
+      }
+    ],
+    "response_time": 1.28,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "b5f7d21d-228e-4385-93e8-1c10cabc610e"
+  }
+}

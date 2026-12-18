@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D2-007",
+    "market": "Hong Kong",
+    "dimension": "D2",
+    "dimension_name": "Pair-wise comparison",
+    "language": "English",
+    "prompt": "How do Manulife and Sun Life compare as MPF providers in Hong Kong on member service and digital account management?"
+  },
+  "request": {
+    "query": "How do Manulife and Sun Life compare as MPF providers in Hong Kong on member service and digital account management?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:39.300515+00:00",
+  "response": {
+    "query": "How do Manulife and Sun Life compare as MPF providers in Hong Kong on member service and digital account management?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/our-story/our-business.html",
+        "title": "Our Business",
+        "score": 0.3707948,
+        "content": "Manulife has been a trusted name in Hong Kong for more than 125 years and in Macau for nearly 30 years. With a global heritage spanning well over a century, we began serving customers in Asia as early as 1897. Today, we are one of the top-tier providers of financial services in Hong Kong and Macau, offering a diverse range of protection and wealth solutions to over 2.6 million customers across both markets. We are committed to making decisions easier and lives better for our customers. [...] Our product portfolio encompasses individual and group life and health plans, MPF products, ORSO schemes, mutual funds and wealth management solutions.\n\nWe are the No. 1 MPF service provider in Hong Kong based on assets under management and net cash flows, according to the Mercer MPF Market Shares Report1. We are also the city's topmost-ranked insurance brand in terms of customer satisfaction and brand advocacy2. [...] 1 As of 30 September 2026, Manulife (International) Limited was the No.1 MPF service provider in Hong Kong in terms of market share of total MPF assets by MPF scheme provider. Source: “Mercer MPF Market Shares Report” as of 30 September 2026, by Mercer (Hong Kong) Limited.\n\n2 YouGov Brand Tracing during 2018-2021",
+        "raw_content": null,
+        "id": "4cc365-00"
+      },
+      {
+        "url": "https://scmpf.manulife.com.hk/en/products/mpf-for-individuals.html",
+        "title": "MPF for individuals",
+        "score": 0.3682921,
+        "content": "As Hong Kong's largest MPF service provider+, we offer unparalleled resources and insights to help you make informed decisions.\n\n\\+ As of 30 September 2026, Manulife (International) Limited was the No.1 MPF service provider in Hong Kong in terms of market share of total MPF assets by MPF scheme provider. Source: “Mercer MPF Market Shares Report” as of 30 September 2026, by Mercer (Hong Kong) Limited.\n\nDedicated MPF team [...] \n\nOur team of professional MPF intermediaries is ready to assist you with all your MPF needs, providing personalized support every step of the way to help you proactively manage your retirement savings.\n\nStay informed\n\nKeep up with monthly fund performance and market updates, and participate in regular webinars to stay on top of market trends and strategies. This proactive approach empowers you to effectively manage your MPF.\n\nSeamless digital access [...] Effortlessly view your MPF account details anytime via our website and mobile app. Stay updated with market insights and exclusive member offers, experiencing Manulife's expertise, support, and convenience throughout your retirement planning journey.\n\nUnderstand how Manulife can be your MPF partner and help you plan for your retirement.\n\nConsolidate your MPF accrued benefits in a personal account to simplify your MPF management.",
+        "raw_content": null,
+        "id": "4ccb87-01"
+      },
+      {
+        "url": "https://www.hongkongwatch.org/all-posts/2024/5/8/updated-analysis-manulife-and-sun-life-reject-over-80-percent-of-hong-kongers-who-have-tried-to-withdraw-their-mpf-pension-savings",
+        "title": "Updated analysis: Manulife and Sun Life reject over 80% of Hong Kongers who have applied for early MPF withdrawal — Hong Kong Watch",
+        "score": 0.3636469,
+        "content": "# Updated analysis: Manulife and Sun Life reject over 80% of Hong Kongers who have applied for early MPF withdrawal [...] \n\n- Manulife and Sun Life, both Canadian MPF trustees, are the MPF providers for almost 60% of respondents.\n- Among respondents whose MPF providers are Manulife and Sun Life, over 80% of those who have attempted to withdraw their MPF savings were unsuccessful.\n- Manulife and Sun Life rejected over 90% of respondents who failed to withdraw their MPF on the grounds that the BNO visa was either not a valid document or does not show permission to reside outside Hong Kong. [...] \n- Respondents who have over 5 years of contributions in their MPF are four times more likely to be unsuccessful when attempting to withdraw.\n- Over half of all respondents reported not having attempted to withdraw their MPF savings, with a majority citing discouragement from other Hong Kongers’ failure to do so as reason.",
+        "raw_content": null,
+        "id": "c74ae3-02"
+      },
+      {
+        "url": "https://scmpf.manulife.com.hk/content/dam/insurance/hk/en/documents/products/mpf/pa-manulife-bonus-unit-rebate-scb.pdf",
+        "title": "Live the Longevity Life",
+        "score": 0.3624049,
+        "content": "# Live the Longevity Life\n## and enjoy triple rewards\n##### Consolidate Your MPF\n\n##### Unlock More Rewards\n\n### Consolidate your MPF Personal Account(s)\n\n### into the Manulife Global Select (MPF) Scheme\n\nPromotion Period: 1 September 2026 - 31 October 2026\n\nscmpf.manulife.com.hk\n\nApplicable to both existing and new Manulife Personal Account members\n\nTerms and Conditions apply\n\n#### Special one-off bonus unit rebate of up to HK$120,000\n\n(the “Special one-off bonus unit rebate”) [...] \n## Why Manulife\n90 years\n\n##### pension management experience\n\nTaking care of Hong Kongers’ needs before and after retirement\n\n# No. 1\n\n##### MPF service provider in Hong Kong\n\n#\n\nA trusted partner on your retirement journey\n\n^\n\n# People’s Choice\n\naward winner\n\n##### Winner of MPF Ratings’ “People’s Choice\n\n^ ” award for eight consecutive years\n\nWe always put your needs above all else [...] #As of 30 June 2026, Manulife (International) Limited was the No.1 MPF service provider in Hong Kong in terms of market share of total MPF assets by MPF scheme provider. Source: “Mercer MPF Market Shares Report” as of 30 June 2026, by Mercer (Hong Kong) Limited.\n\n^ Source: MPF Ratings. Manulife (International) Limited won “People’s Choice” from 2019 to 2026. For details, click here: \n\nTerms and Conditions for the Special One-off Bonus Unit Rebate and Extra Special One-off Bonus Unit Rebate:",
+        "raw_content": null,
+        "id": "19222d-03"
+      },
+      {
+        "url": "https://www.manulife.com/en/news/manulife-spearheads-mpf-estatement-and-enotice-adoption.html",
+        "title": "Manulife spearheads MPF e-Statement & e-Notice adoption",
+        "score": 0.2949252,
+        "content": "# Manulife spearheads MPF e-Statement & e-Notice adoption\n## Launching ‘Go Paperless’ Education Aid Program motivates members to opt in\nAmong the survey’s 607 respondents, almost two-thirds (63%) still received annual statements in paper form, of which 36% were unaware whether electronic annual statements were available from their MPF scheme providers. Encouragingly, more than half of the respondents were supportive of electronic statement, which included those already receiving electronic statement (29%), and those who prefer electronic statement when reviewing their MPF schemes’ annual performances if available (26%). [...] In 2018, there were a total of 9.76 million MPF accounts held by a total of 4.37 million scheme members; up to 70 million pieces of paper were used in Hong Kong for various communications materials sent to MPF scheme members. That number is equivalent to about 8,000 trees being cut down. [...] “Manulife is actively working to digitize our services as much as we can to provide our customers with the most convenient and efficient experience possible,” said Isabella Lau, Chief Customer Officer at Manulife Hong Kong. “The results of our survey indicate great potential for encouraging take-up of e-Statement and e-Notice. We are excited to add extra meaning to this digital service by teaming up with MPF members to provide our next generation with better e-learning opportunities.”",
+        "raw_content": null,
+        "id": "868c88-04"
+      },
+      {
+        "url": "https://www.manulife.com.hk/mpf-en",
+        "title": "Mandatory Provident Fund (MPF) for Individuals | Manulife HK",
+        "score": 0.27289566,
+        "content": "Important Notice\n\nStarting from 1 August 2026, our Customer Service Centre will introduce new service arrangements. For any enquiries regarding MPF or ORSO schemes, please call our Customer Service Hotline for assistance or to schedule an appointment via the hotline.  \n  \nMember: (852) 2108 1388  \n  \nEmployer: (852) 2108 1234\n\nImportant Notice [...] \n\nWith effect from 2 July 2026, the Customer Service Centre of Manulife Investment Management (Hong Kong) Limited is relocated to 23/F., Manulife Tower, One Bay East, 83 Hoi Bun Road, Kwun Tong, Kowloon. This centre provides customer services in relation to Manulife InvestChoice Accounts, Manulife Advanced Fund SFC, Manulife Global Fund and Manulife Hong Kong Series. Please call Customer Contact Centre at 2108 1110 to make an appointment prior to your visit. [...] Also, if you notice any suspicious transaction activities in your account with Manulife, or any account that is under your name but not set up by you, please inform us immediately. If you are in doubt, please contact us at (852) 2108 1188 (HK) / (853) 8398 0383 (Macau) or by email at service\\_hk@manulife.com (HK & Macau) for assistance.\n\nLife\nLife\nSave\nSave\nHealth\nHealth\nMPF & 'eMPF' Hub\nMPF & 'eMPF' Hub\nORSO\nORSO\nManulifeMOVE\n![ManulifeMOVE](",
+        "raw_content": null,
+        "id": "96eaf2-05"
+      },
+      {
+        "url": "https://digiconasia.net/pr-newswire/sunlife-announces-senior-leadership-appointments-for-greater-china-and-hong-kong",
+        "title": "Sunlife announces senior leadership appointments for Greater China and Hong Kong | DigiconAsia",
+        "score": 0.2607658,
+        "content": "Sunlife has been serving Hong Kong for more than 130 years, providing life and health insurance, wealth management, retirement and MPF solutions. Today, one in seven people in Hong Kong is a Sunlife Client\\, reflecting the company’s longstanding presence and commitment to helping Clients build lifetime financial security and lead healthier lives.\n\nFacts about Sunlife: [...] \n- First multinational life insurer in Hong Kong\n- “AA” rating from S&P Global Ratings, with a stable outlook\\\n- Third-largest MPF scheme service provider in Hong Kong\\\n- Number of advisors in Hong Kong: 4,000+\n- Strategic investor in Bowtie, Hong Kong’s first virtual insurer\\ [...] \n\\ Source: S&P Global Ratings. Sun Life Hong Kong Ltd. Upgraded To ‘AA’ from ‘AA-‘ On Higher Group Status; Outlook Stable (March 16, 2026).\n\\ Based on assets under management. Source: Mercer MPF Market Shares Report (30 September, 2026). MPF refers to Mandatory Provident Fund. Sun Life Trustee Company Limited is the approved trustee of the Sun Life Rainbow MPF Scheme, Hong Kong’s third-largest MPF scheme.",
+        "raw_content": null,
+        "id": "03b1f0-06"
+      },
+      {
+        "url": "https://www.stocktitan.net/sec-filings/SLF/6-k-sun-life-financial-inc-current-report-foreign-issuer-9eb8a5e81860.html",
+        "title": "Sun Life sets 2026 AGM, ESOP share pool increase | SLF SEC Filing - Form 6-K",
+        "content": "# Sun Life sets 2026 AGM, ESOP share pool increase\n## FAQ\n### How did Sun Life (SLF) shareholders support executive compensation and the auditor in 2025?\n• Across Sun Life, we are making progress as a digital company to drive Client impact. Sun Life's virtual internal agent, \"Iris\", was a CIO Awards Canada winner. Using GenAI technology, in 2025, Iris handled 11,000 password and 12,000 employee queries, reducing the average resolution time by 83%, and serves as the foundation for scaling new Client-facing digital innovations.\n\n2025 Key  \nStrategic Priorities\n\n1 Scale a leading global asset and wealth management platform. [...] 2 Accelerate our momentum in Asia.\n\n3 Navigate and grow in U.S. health and benefits.\n\n4 Operate as a digital company to drive business and Client outcomes.\n\nExecutive compensation | Management information circular 2026 \\ | 62\n\nTable of Contents\n\n• In Asia, Sun Life continues to build on its momentum across the region and invested in digital-first Bowtie Life Insurance (Hong Kong) to deepen our collaboration and make insurance more accessible. [...] • Launched Sun Life Investment Management Asia to enhance regional investment capabilities and accelerate the delivery of competitive products to market.\n\n• Elevated support for Clients and Advisors through advanced digital tools including an AI-powered Robo- advisory for MPF Clients, unified onboarding for HNW Clients, and an AI-assisted workspace for Advisors in Hong Kong.",
+        "score": 0.256832,
+        "raw_content": null,
+        "id": "954e17-07"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=w2KFlhrt7a4",
+        "title": "Manulife vs Sunlife (2026) Which One Is BETTER?",
+        "score": 0.23669262,
+        "content": "# Manulife vs Sunlife (2026) Which One Is BETTER?\n## Paperclick\n### Description\nIn this comprehensive 2026 comparison, we dive deep into the key differences between Manulife and Sunlife, two of Canada’s biggest financial and insurance providers. Whether you're looking for the best life insurance, investment options, annuities, or customer service, this video breaks down everything you need to know to make the right choice.\n\n🔍 What We Cover:\n\nLife insurance plans and benefits comparison\n\nInvestment options including ETFs and annuities [...] Customer service experiences and reviews\n\nDisability insurance and other financial products\n\nPros and cons of Manulife vs Sunlife for 2026\n\nIf you’re trying to decide between Manulife or Sunlife, this video will help you understand which provider suits your financial and insurance needs best in 2026.\n\n💬 Have you had experience with Manulife or Sunlife? Share your thoughts in the comments below!\n\n#ManulifeVsSunlife #SunlifeVsManulife #Manulife2025 #Sunlife2025 #LifeInsuranceComparison [...] \n### Transcript:\nIf your priority is income stability, a proven track record of dividend growth and exposure to fast growing Asia markets, Manolife may be a fit. If you prefer more consistent risk adjusted returns, a slightly higher yield, and are comfortable paying a bit more in valuation for growth, Sun Life could align better with your goals. If you found this video helpful, make sure to hit the like button and subscribe for more videos like this. As always, thanks for watching. Until next time.",
+        "raw_content": null,
+        "id": "5e083c-08"
+      },
+      {
+        "url": "https://www.manulife.com/fr/news/manulife-and-allianz-global-investors-form-strategic-alliance-on-mpf-business-in-hong-kong.html",
+        "title": "Manulife and Allianz Global Investors form strategic alliance on MPF business in Hong Kong",
+        "score": 0.20545557,
+        "content": "Canada Client Sites\n\nManulife Bank\n\nOnline banking\n\nVisa credit card\n\nInsurance\n\nMy Manulife Vitality\n\nSecureServe® Claims\n\nFormerly with Standard Life\n\nGroup Plans\n\nMy Group Benefits\n\nMy Group Retirement or VIP Room\n\nRetirement Redefined\n\nPlan Sponsors & Administrators\n\nGroup Benefits\n\nGroup Retirement\n\nVIP Room\n\nAdvisor\n\nAdvisor Portal\n\nGroup Retirement\n\nVIP Room\n\nManulife Bank\n\nOnline banking                                               Visa credit card\n\nInsurance [...] \n# Manulife and Allianz Global Investors form strategic alliance on MPF business in Hong Kong\nThrough this alliance, Manulife will become the sponsor of Allianz Global Investors MPF Plan (the “Scheme”), subject to regulatory approvals, while AllianzGI continues to be the Scheme’s investment manager and to provide offerings in Manulife’s multi-manager MPF platform with its global investment expertise. [...] The alliance will enable Manulife to further solidify its No.1 position as the unparalleled scheme sponsor and product provider in the Hong Kong MPF market. Inclusive of AllianzGI’s market share, Manulife would be leading the market with a share of 25.6% based on assets under management as at September 30, 2020.",
+        "raw_content": null,
+        "id": "0fd540-09"
+      },
+      {
+        "url": "https://cdn.sunlife.com/static/hk/About%20Us/Client%20Support/Find%20a%20form/Rainbow_MPF_Scheme%20Brochure_E_.pdf",
+        "title": "MPF Scheme Brochure for Sun Life Rainbow ...",
+        "score": 0.16532344,
+        "content": "Sun Life Financial’s vision is to serve the workforce population in Hong Kong by providing a total and comprehensive financial solution for their retirement. This is Sun Life Financial’s vision of a “rainbow”.\nTo accomplish this long term goal, Sun Life Rainbow MPF Scheme is specifically designed to meet the needs of Hong Kong employers, their employees and self-employed persons. [...] The commencement date of the Scheme was December 1, 2000 when the mandatory provident fund regime came into full force.\n1. INTRODUCTION 3 2.1 Trustee and Major Service Providers of the Scheme Trustee: Sun Life Trustee Company Limited (the “Trustee”) 16th Floor, Cheung Kei Center, Tower A, No. 18 Hung Luen Road, Hunghom, Kowloon, Hong Kong Sponsor: Sun Life Hong Kong Limited (the “Sponsor”) 16th Floor, Cheung Kei Center, Tower A, No. 18 Hung Luen Road, Hunghom, Kowloon, Hong Kong Custodian: RBC [...] \n2. DIRECTORY OF TRUSTEE AND OTHER SERVICE PROVIDERS 4 2.1.4 Investment Manager Sun Life Asset Management (HK) Limited is a wholly-owned subsidiary of Sun Life Hong Kong Limited. Sun Life Asset Management (HK) Limited is licensed by the SFC to carry on Type 4 (advising on securities) and Type 9 (asset management) regulated activities under the Securities and Futures Ordinance. The licensee is subject to licensing conditions whereby it shall not hold client assets, and for Type 9 regulated ",
+        "raw_content": null,
+        "id": "c7db47-10"
+      },
+      {
+        "url": "https://www.facebook.com/ChinaAircraftServices/posts/%E5%85%A8%E8%83%BD%E7%A9%8D%E9%87%91%E5%A5%BD%E5%83%B1%E4%B8%BBbest-all-round-mpf-employer%E4%B8%AD%E9%A3%9B%E9%80%A3%E7%BA%8C%E7%AC%AC%E4%BA%8C%E5%B9%B4%E7%8D%B2%E7%A9%8D%E9%87%91%E5%B1%80%E9%A0%92%E7%99%BC%E5%85%A8%E8%83%BD%E7%A9%8D%E9%87%91%E5%A5%BD%E5%83%B1%E4%B8%BB%E7%8D%8E%E9%A0%85%E8%A1%A8%E6%8F%9A%E6%88%91%E5%80%91%E9%80%A3%E7%BA%8C%E4%B8%83%E5%B9%B4%E7%8D%B2%E5%98%89%E8%A8%B1%E7%82%BA%E7%A9%8D%E9%87%91%E5%A5%BD%E5%83%B1%E4%B8%BB%E4%B8%AD%E9%A3%9B%E5%A4%9A%E5%B9%B4%E4%BE%86%E4%B8%8D%E6%96%B7/399475438225066",
+        "title": "【全能積金好僱主】 【Best All-round MPF Employer】 中飛連續第二年獲 ...",
+        "content": "As an example, the difference between a high- performing HK Equity MPF and a low-performing one since 2000 could be $1.296 million Sun Life's",
+        "score": 0.16052906,
+        "raw_content": null,
+        "id": "491908-11"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1086888/000119312526127627/d45448dex993.htm",
+        "title": "EX-99.3",
+        "content": "Hong Kong\n|  | Defined contribution plan (Manulife Mandatory Provident Fund (MPF) Top-up) |\n|---|---|\n| Who participates | All Hong Kong permanent employees |\n| Terms | Participants contribute 5% of annual salary Contributions on salary up to the MPF maximum (HK$360,000 in 2025) go to the mandatory account. Contributions on salary above the MPF maximum go to the voluntary account Participants choose from a range of options to invest their account | [...] \n| Pension formula | We contribute based on length of service as follows: Less than 5 years 6% of annual salary 5 to 10 years 9% of annual salary More than 10 years 10% of annual salary All our contributions, other than the first 5% of annual salary up to the MPF maximum, go to the voluntary account Our contributions to the mandatory account vest immediately Our contributions to the voluntary [...] \naccount vest on a sliding scale based on length of service that grades by 10% per year starting at 10% after one year to 100% after 10 years |",
+        "score": 0.13916224,
+        "raw_content": null,
+        "id": "e2f3e7-12"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/1086888/000119312520080833/d844127dex993.htm",
+        "title": "EX-99.3",
+        "content": "Hong Kong\n|  | Defined contribution plan (Manulife Mandatory Provident Fund (MPF) Top-up) |\n|---|---|\n| Who participates | All Hong Kong permanent employees |\n| Terms | Participants contribute 5% of annual salary Contributions on salary up to the MPF maximum (HK$360,000 in 2019) go to the mandatory account. Contributions on salary above the MPF maximum go to the voluntary account Participants choose from a range of options to invest their account | [...] \n| Pension formula | We contribute based on length of service as follows: Less than 5 years 5% of annual salary 5 to 10 years 7.5% of annual salary More than 10 years 10% of annual salary All our contributions, other than the first 5% of annual salary up to the MPF maximum, go to the voluntary account Our contributions to the mandatory account vest immediately Our contributions to the voluntary [...] \naccount vest on a sliding scale based on length of service that grades by 10% per year starting at 30% after three years to 100% after 10 years |",
+        "score": 0.13083969,
+        "raw_content": null,
+        "id": "6aaef3-13"
+      },
+      {
+        "url": "https://www.manulife.com/content/dam/manulife-com/ca/financial-documents/investors/MFC_PC_2025_Y1_EN.pdf",
+        "title": "2025 Management information circular - Notice of annual meeting of shareholders",
+        "content": "# Phil Witherington\n• Enhanced our health proposition by partnering with innovative healthcare providers in Hong Kong and Singapore to help customers manage their health proactively. In Hong Kong, we strengthened cross-border healthcare offerings with holistic health management, cancer screening, and treatment services. In Singapore, eligible customers can access personalized advanced cancer care and gut microbiome health solutions [...] \n# Retirement benefits\nHong Kong \n\nDefined contribution plan (Manulife Mandatory Provident Fund (MPF) Top-up) \n\nWho participates  All Hong Kong permanent employees \n\nTerms  Participants contribute 5% of annual salary \n\nContributions on salary up to the MPF maximum (HK$360,000 in 2024) go to the mandatory account. Contributions on salary above the MPF maximum go to the voluntary account \n\nParticipants choose from a range of options to invest their account \n\nPension formula [...] \n\nWe contribute based on length of service as follows: \n\nLess than 5 years \n\n6% of annual salary \n\n5 to 10 years \n\n9% of annual salary \n\nMore than 10 years \n\n10% of annual salary \n\nAll our contributions, other than the first 5% of annual salary up to the MPF maximum, go to the voluntary account \n\nOur contributions to the mandatory account vest immediately",
+        "score": 0.12896329,
+        "raw_content": null,
+        "id": "bfa6b0-14"
+      },
+      {
+        "url": "https://www.manulife.com/content/dam/manulife-com/ca/financial-documents/investors/MFC_PC_2024_Y1_EN.pdf",
+        "title": "2024 Management information circular - Notice of annual meeting of shareholders",
+        "content": "# Paul Lorentz\n• Hong Kong Retirement business was the recipient of 19 awards during the year, including the “2023 MPF Awards — People’s Choice” award for the fifth consecutive year \n\n• Delivered the first ESG-themed products accessible to all Hong Kong pensioners with the launch of sustainable equity and fixed income funds in the Mandatory Provident Fund (MPF) market [...] \n# Retirement benefits\nParticipants receive the value of their account in 18 monthly instalments beginning the seventh month after leaving employment \n\nHong Kong  Defined contribution plan (Manulife Mandatory Provident Fund (MPF) Top-up) \n\n> Who participates\n\nAll Hong Kong permanent employees  \n\n> Terms\n\nParticipants contribute 5% of annual salary [...] Contributions on salary up to the MPF maximum (HK$360,000 in 2023) go to the mandatory account. Contributions on salary above the MPF maximum go to the voluntary account \n\nParticipants choose from a range of options to invest their account \n\n> Pension formula\n\nWe contribute based on length of service as follows: \n\nLess than 5 years \n\n5% of annual salary \n\n5 to 10 years \n\n7.5% of annual salary \n\nMore than 10 years \n\n10% of annual salary",
+        "score": 0.11961367,
+        "raw_content": null,
+        "id": "f35dfe-15"
+      },
+      {
+        "url": "https://www.fwd.com/files/v3/assets/blt7159ee3244a0ea01/blt9eea18ebcf165b63/685c01b912948f7455752139/FWD_Group_Holdings_Limited_Prospectus.pdf",
+        "title": "FWD_Group_Holdings_Limited_Prospectus.pdf",
+        "content": "# 富 衛 集 團 有 限 公 司\n## SUMMARY\n– 4 – Individual Life Insurance Market Share Rankings Across FWD Markets \n\n(APE 1 , 2023) \n\nTokio Marine Thai Samsung Bangkok Life Allianz Prudential AXA Thai Life Other AIA \n\nCompetitor FWD #2 \n\nMuang Thai \n\nThailand \n\n1.5% 10.1% 11.1% 23.3% \n\n17.7% \n\n11.8% 1.4% 6.6% 4.5% 5.5% 6.5% \n\nMarket Share Hong Kong & Macau Competitor \n\n20.3% \n\nMarket Share \n\n16.0% 14.1% 10.8% 7.0% \n\n3.6% \n\n3.7% 9.5% 6.2% 4.9% 4.0% Prudential BOC LIFE China Life Manulife Sun Life CTF Life \n\nFWD #10 [...] \n## HISTORY, REORGANISATION AND CORPORATE STRUCTURE\n– 140 – Year Milestone 2017 • In April 2017, we entered Japan by acquiring AIG Fuji Life Insurance Company, Limited which was subsequently rebranded as FWD Life Japan. • In October 2017, we completed the transfer of FWD Pension Trust to Sun Life Hong Kong Limited, such transfer being the first phase of the disposal of our MPF and ORSO business in Hong Kong. [...] 2021 • In February 2021, we completed the divestment of the remaining two companies of the GI Disposal Group, iFWD TW and Bolttech Digital Solutions, to our affiliate. • Also, in February 2021, we completed the final phase of the disposal of our MPF and ORSO business in Hong Kong, the first phase of which closed in 2017, with the completion of the transfer of certain Class G insurance policies issued by FWD Life (Bermuda) to Sun Life Hong Kong Limited.",
+        "score": 0.09534947,
+        "raw_content": null,
+        "id": "b49e59-16"
+      },
+      {
+        "url": "https://issuu.com/humanresourcesonline/docs/human_resources_online_hong_kong_h2_2026",
+        "title": "Human Resources Online, Hong Kong H2 2026",
+        "content": "comparison with major insurance companies in Hong Kong as of 18 May 2026. Manulife believes future readiness depends on more than skills alone.",
+        "score": 0.090896755,
+        "raw_content": null,
+        "id": "42f949-17"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/NpEDzdbYcbFs",
+        "title": "Manulife",
+        "content": "# Manulife\nwww.manulife.com\nLegal name: Manulife Financial Corporation\nAlso known as: the manufacturers life insurance company\nIndustry: Insurance\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/manulife-financial · 421,645 followers\n\nDescription: Manulife is a leading international financial services group that helps people make their decisions easier and lives better. [...] \n## Locations\n- Offices:\n  - 500 King St N, Waterloo, ON N2L, CA\n  - 223-231 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 25 Water St S, Kitchener, ON N2G 4Z4, CA\n  - 200 Bloor St E, Toronto, Ontario M4W, CA\n  - 250 Bloor St E, Toronto, ON M4W 1E6, CA\n  - 223 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 51 Bras Basah Rd, Singapore, Singapore 189554, SG\n  - Quezon Ave 1050, Quezon City, National Capital Region, PH\n  - Jalan Jenderal Sudirman, Lombok Barat, West Nusa Tenggara 83311, ID [...] \n## Similar companies\nsun life, ia financial group, rbc insurance, empire life, markel, fairfax, fairfax financial, cincinnati financial\n\nLast updated at: 2026-11-22",
+        "score": 0.082549304,
+        "raw_content": null,
+        "id": "9c90bf-18"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/vPaBmAiTThR8",
+        "title": "Sunlife",
+        "content": "# Sunlife\nwww.sunlife.com\nLegal name: Sun Life Financial Inc.\nAlso known as: sun life assurance company of canada, sun life\nIndustry: Financial Services\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/sun-life-financial · 543,043 followers\n\nDescription: Welcome to Sunlife: where our Purpose is to help our Clients build lifetime security and lead healthier lives. [...] \n## Products and services\n- Categories: finance, hr services providers, benefits consulting providers, sun life financial, benefits consulting, tax services, finance/financial_planning_and_management, financial services, investments, life insurance, health insurance, financial planning, asset management, employee benefits, insurance [...] \n## Similar companies\nia financial group, manulife, canada life, desjardins, rbc insurance, wawanesa insurance, bmo life, equitable life\n\nLast updated at: 2026-11-22",
+        "score": 0.078359805,
+        "raw_content": null,
+        "id": "eb4704-19"
+      }
+    ],
+    "response_time": 5.57,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "a1aaa479-a4c8-4e58-97d4-6905ff86c6a9"
+  }
+}

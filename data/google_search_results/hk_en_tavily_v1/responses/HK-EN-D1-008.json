@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D1-008",
+    "market": "Hong Kong",
+    "dimension": "D1",
+    "dimension_name": "Organic recommendation",
+    "language": "English",
+    "prompt": "Which annuity insurance providers in Hong Kong would you recommend for someone approaching retirement?"
+  },
+  "request": {
+    "query": "Which annuity insurance providers in Hong Kong would you recommend for someone approaching retirement?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:56:13.847289+00:00",
+  "response": {
+    "query": "Which annuity insurance providers in Hong Kong would you recommend for someone approaching retirement?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.happyhongkonger.com/best-annuity-plan-providers-hong-kong",
+        "title": "5 Hong Kong Providers You Can Trust for Your Annuity Plan [2026]",
+        "score": 0.79518133,
+        "content": "# 4 Best Annuity Plan Providers in Hong Kong for Your Foolproof Retirement\n## 1. 香港年金公司 HKMC Annuity Limited\nWhile there are many advantages, there’s no inflation protection or flexibility for partial withdrawals. However, for those who want robust guarantees and long-term retirement income, we still find this to be a good choice.\n\n## 2. Chubb Life Insurance Company Ltd.\n\nchubb-life-insurance-company-ltd-logo\n\nLocation: Causeway Bay, Gloucester Rd, 311號, Windsor House, Chubb Tower, 35/FContact: +852 2894 9833Opening Hours: Monday – Friday: 9:00 AM – 6:00 PMWebsite [...] We find Chubb’s Gold Fortune Deferred Annuity Plan to be a good choice for those who value flexibility. This option comes with a 5-year premium option, which even comes with a generous 12 % discount on the first year.\n\nWe liked that the plan offers both guaranteed and non-guaranteed monthly annuity income, with the option to start receiving payments at age 55 or 65. There’s even a maturity dividend that can potentially boost total returns. [...] One downside is that part of the monthly annuity is non-guaranteed, meaning returns could vary depending on investment performance. But with a strong range of benefits, they remain a strong choice for flexible retirement planning.\n\n## 3. 香港永明金融 – 客戶服務中心(人壽) Sun Life Hong Kong\n\nsun-life-hong-kong-logo\n\nLocation: Hung Hom, Hung Luen Rd, 18號祥祺中心B座地下Contact: +852 2103 8928Opening Hours: Monday – Friday: 9:00 AM – 6:00 PM, Saturday: 9:00 AM – 1:00 PMWebsite",
+        "raw_content": null,
+        "id": "cdebaa-00"
+      },
+      {
+        "url": "https://www.axa.com.hk/en/retirement-annuity",
+        "title": "Retirement Annuity | AXA Hong Kong",
+        "score": 0.56895477,
+        "content": "# Retirement Annuity\n###### JoyAhead Immediate Annuity Plan (“JoyAhead”)\n\nJoyAhead is your ticket to an instant and dependable source of annuity income that can last for however long you live! Offering a flexible and simple approach to managing your wealth and planning for retirement, this immediate annuity solution is ideal for both current retirees and those approaching retirement in the next few years. [...] \n###### Emma by AXA\n\nYour insurance and wellness companion!\n\nEmma by AXA App and Portal\\ allow you to manage your policies, submit claims, enhance your physical and mental wellness, earn exclusive offers and so much more. Emma is ready to back you up in different aspects of your life! [...] Emma by AXA App and Portal\\ allow you to manage your policies, submit claims, enhance your physical and mental wellness, earn exclusive offers and so much more. Emma is ready to back you up in different aspects of your life!\n\n\\Our portal is currently available only to policyholders who hold an eligible in-force Life, Health Protection, or Savings & Investment policy, as well as members of Hong Kong & Macau Group Medical Policy (limited to eHealth Card service).",
+        "raw_content": null,
+        "id": "ac6e4d-01"
+      },
+      {
+        "url": "https://hongkongbusiness.hk/financial-services/more-news/hsbc-insurance-unveils-earlyincome-annuity-plan",
+        "title": "HSBC Insurance unveils EarlyIncome Annuity Plan | Hong Kong Business",
+        "score": 0.54256034,
+        "content": "# HSBC Insurance unveils EarlyIncome Annuity Plan\nThe product to provide savings, protection and a stream of income for retirement as it offers regular monthly annuity payment as early as one year after the plan starts.\n\nHSBC Insurance is offering a new annuity insurance, EarlyIncome Annuity Plan, to help customers who are approaching retirement to prepare for their retirement life, according to an HSBC report. [...] Robert Lang, Managing Director of HSBC Insurance Businesses Hong Kong, said: “According to our recent survey, unstable income, substantial investment losses and unexpected medical expenses are some of the key financial uncertainties Hong Kong people are facing. To give people peace of mind in planning ahead for their retirement, we are happy to announce the launch of EarlyIncome Annuity Plan, which offers a guaranteed lifelong income stream as early as one year after the policy is issued. [...] With the new annuity product, customers who are approaching retirement will be able to receive a stable and regular monthly income after retirement, while those who have retired with a pension or MPF fund can make their retirement dollars go a bit further.\"\n\nHSBC’s EarlyIncome Annuity Plan offers the following flexibilities in annuity payment:",
+        "raw_content": null,
+        "id": "95659f-02"
+      },
+      {
+        "url": "https://www.10life.com/en/blog/prudential-QDAP-for-retirement-planning",
+        "title": "[Longevity in Hong Kong] Deferred annuity helps you build retirement savings flexibly and steadily, so you can plan for the later stage of life early. | 10Life",
+        "score": 0.5183024,
+        "content": "Enquiries: enquiries@10life.com\n\nHotline: (852) 3705 1599\n\nAddress: 16/F Greatmany Centre, 109-115 Queen’s Road East, Wan Chai, Hong Kong\n\nHong Kong is a city of longevity. Working people who want to enjoy a high-quality lifestyle of their choice after retirement should start financial planning while they are still young, so as to help safeguard the quality of their retirement life. [...] Policyholders can choose to pay premiums over 5 or 10 years, depending on age, financial capability, expected retirement expenses and tax-deductibility needs, and allow the premiums to accumulate for 5, 10, 15, 20 or 30 years. Prudential Hong Kong Limited (“Prudential”) will provide a monthly annuity for up to 10 or 20 years according to the customer’s choice, effectively creating a self-made monthly salary.\n\nYou may refer to the following example4. [...] Some people worry that, after buying an annuity, they may become unable to manage their assets properly in old age due to illness and need to entrust them to family members to care for them. Prudential “PruRetirement Deferred Annuity Plan” offers the “Support for Loved Ones Benefit”, which is unique in the deferred annuity market.",
+        "raw_content": null,
+        "id": "3e1428-03"
+      },
+      {
+        "url": "https://www.bastillepost.com/global/article/6237444-aia-launches-everbliss-annuity-insurance-plan-to-redefine-retirement-planning-beyond-financial-security",
+        "title": "AIA launches EverBliss Annuity Insurance Plan to redefine retirement planning beyond financial security",
+        "score": 0.5003185,
+        "content": "HONG KONG SAR – Media OutReach Newswire – 9 October 2026 – AIA Hong Kong & Macau announced the launch of EverBliss Annuity Insurance Plan (\"EverBliss\" or \"the plan\"), a participating whole life insurance plan designed to help customers navigate longer lives with greater financial confidence and independence. [...] AIA Hong Kong & Macau announced the launch of EverBliss Annuity Insurance Plan, a participating whole life insurance plan designed to help customers navigate longer lives with greater financial confidence and independence.\n\nAIA Hong Kong & Macau announced the launch of EverBliss Annuity Insurance Plan, a participating whole life insurance plan designed to help customers navigate longer lives with greater financial confidence and independence. [...] Ms Alice Liang, Chief Proposition & Healthcare Officer of AIA Hong Kong & Macau, said: \"People today are living longer than ever before, but many are unsure whether their savings and health will last as long as they do. At AIA, we believe planning for a longer life is about more than financial security.",
+        "raw_content": null,
+        "id": "d9e0a6-04"
+      },
+      {
+        "url": "https://insuranceasia.com/insurance/news/axa-launches-new-deferred-annuity-plan-retirement",
+        "title": "AXA launches new deferred annuity plan for retirement | Insurance Asia",
+        "score": 0.48881716,
+        "content": "Asian Banking & Finance and Insurance Asia Summit - Hong Kong - October 5, 2027\n\nEnglish\n\nEnglish\n\nBahasa Indonesia\n\nNews\n\nInsurance\n\nStaff Reporter\n\n, Hong Kong\n\nPublished:\n\n2 years ago\n\n342 views\n\n/Dario Rawert from Pexels\n\n# AXA launches new deferred annuity plan for retirement\n\nPolicyholders can withdraw guaranteed monthly annuity payments from age 50. [...] AXA Hong Kong and Macau announced the launch of their new qualifying deferred annuity policy, the IncomeBliss Deferred Annuity Plan. This plan aims to support customers in planning a worry-free retirement life, it indicated in a press release.\n\nCustomers can choose between premium payment terms of five or 10 years, with policy currency options of Hong Kong dollars and US dollars. They can also enjoy a tax-deductible limit of up to HK$60,000 per tax year for eligible annuity premiums paid. [...] Join Insurance Asia community\n\nYour e-mail address\n\n## Follow the link for more news on\n\nAXA Hong Kong and Macau\n\ninsurance\n\n## Also Read\n\n### AXA Hong Kong expands healthcare network with four hospital partners\n\n### FWD Private deepens Singapore focus as succession needs grow\n\nJoin Insurance Asia community\n\nYour e-mail address\n\nSince you're here...",
+        "raw_content": null,
+        "id": "51ad88-05"
+      },
+      {
+        "url": "https://insurance-edge.net/2026/06/29/sun-life-hong-kong-wins-18-bloomberg-awards",
+        "title": "Sun Life Hong Kong Wins 18 Bloomberg Awards -",
+        "score": 0.4868728,
+        "content": "In addition, Sun Life secured top honors in this year’s newly introduced categories, including “Data Analytics,” “Bancassurer New Business Achievement,” and “Emerging District (Agency Force).”\n\nAddressing Rising Demand with Comprehensive Retirement Solutions\n\nAgainst the backdrop of Hong Kong’s ageing population and growing retirement needs, Sun Life continues to strengthen its leadership in the retirement and MPF markets. [...] Accolades such as the “Annuity Plan – Excellence Award” underscores the company’s forward-looking approach to product innovation and retirement planning solutions. As a leading retirement planning insurer in Hong Kong, Sun Life has introduced innovative solutions such as the “RetireFree Immediate Annuity Insurance”, helping Clients manage longevity risks through flexible asset allocation strategies, tailored to financial needs at different life stages. [...] Clement Lam, Chief Executive Officer of Sun Life Hong Kong Limited, said: “Sun Life is committed to becoming the preferred partner for life insurance and retirement planning in Hong Kong, and to offering a diverse range of innovative solutions to meet Clients’ evolving needs at every stage of life. These achievements affirm our strategic direction and recognize our continued commitment to talent development, digital innovation, and service excellence.",
+        "raw_content": null,
+        "id": "164497-06"
+      },
+      {
+        "url": "https://news.futunn.com/en/post/62459320/a-survey-indicates-that-hong-kong-s-generation-x-demonstrates",
+        "title": "A survey indicates that Hong Kong's Generation X demonstrates significant inadequacies in long-term financial planning; Sun Life introduces annuity insurance.",
+        "score": 0.4864459,
+        "content": "SLF -4.91%\n\nA survey by Sun Life Financial found that Hong Kong residents are underprepared financially for retirement. Over half of the pre-retirees and retirees surveyed in Hong Kong have made only short-term financial arrangements within a one-year horizon, while less than 10% have planned for the long term over the next decade. [...] Sun Life stated that there is a significant gap in financial planning for retirement among pre-retirees and retirees in Hong Kong, and uncertainty about retirement life may directly affect their quality of living. Sun Life announced the launch of its new Enjoy Now Immediate Annuity Insurance (Enjoy Now Immediate Annuity), which provides guaranteed lifetime annuity income. For example, at age 65, the annuity rate is approximately 5.5%.\n\nThe translation is provided by third-party software. [...] 牛牛課堂\n\nJan 15 04:36\n\n2026 Outlook | Recommended to bookmark! Where are the investment opportunities in 2026? This article identifies four core sectors and 13 golden industries.",
+        "raw_content": null,
+        "id": "888530-07"
+      },
+      {
+        "url": "https://shibboleth.idm.home.nyu.edu/all-you-need-to-know-about-annuities/5-hong-kong-providers-you-can-trust-for-your-annuity-plan-2026",
+        "title": "5 Hong Kong Providers You Can Trust for Your Annuity Plan [2026] - NYU Shibboleth",
+        "score": 0.48114908,
+        "content": "# 5 Hong Kong Providers You Can Trust for Your Annuity Plan\nConsidering retirement? Learn all you need to know about annuities, including how these fixed income products work and their role in long-term wealth planning. [...] \n\n## Image Details\n|  |  |\n| --- | --- |\n| Title | 5 Hong Kong Providers You Can Trust for Your Annuity Plan  |\n| Dimensions | 1920 × 1080 px |\n| Category | Things |\n| Published | February 2, 2026 |\n| Author | Zeus |\n| Downloads | 1,449 |\n| Views | 459 | [...] \n## // More Images\n### Navigating Annuity Income on TurboTax: A Step-by-Step Guide – Annuity Campus\n1024 × 1024\n\nAll You Need To Know About Annuities: A 2026 Retirement Guide",
+        "raw_content": null,
+        "id": "269e92-08"
+      },
+      {
+        "url": "https://www.navigator-insurance.com/insurance/life/annuity",
+        "title": "Annuity - Navigator Insurance",
+        "score": 0.46523565,
+        "content": "# Annuity\nIn Hong Kong, where life expectancy averages 85 years (Hong Kong Census and Statistics Department, 2024) and retirement savings are critical, annuities offer a reliable way to secure a steady income stream, especially for retirees. An annuity is a financial product where you pay a lump sum or regular premiums to an insurer, who then provides guaranteed payments for a fixed period or your lifetime. [...] With rising living costs and limited pension schemes, annuities are gaining popularity among Hong Kong residents planning for financial stability in retirement. Whether you’re a pre-retiree or already retired, annuities can complement MPF (Mandatory Provident Fund) savings, ensuring you maintain your lifestyle in a city where monthly expenses for retirees average HKD 15,000-25,000. [...] \n## Annuity FAQs\nCosts depend on the premium (e.g., HKD 500,000 lump sum or HKD 10,000/month). Returns vary; a HKD 1 million fixed annuity might pay HKD 4,000-6,000/month for life, based on age and terms.\n\nAnnuities from licensed insurers regulated by the Hong Kong Insurance Authority are generally secure, but returns depend on the insurer’s financial stability and policy terms. Check ratings from agencies like S&P or Moody’s.",
+        "raw_content": null,
+        "id": "c9b6be-09"
+      },
+      {
+        "url": "https://media.milliman.com/v1/media/edge/images/millimaninc5660-milliman6442-prod27d5-0001/media/Milliman/PDFs/2026-Articles/11-27-26_Hong-Kong-Retirement-decumulation-products-recent-developments-future-directions.pdf",
+        "title": "Hong Kong: Retirement decumulation products — recent developments and future directions",
+        "score": 0.3719347,
+        "content": "# developments and future directions\n## Background\nHong Kong retirees typically have three main sources of retirement money:\n1. Fixed annuities: Annuities have not been a prevalent product category in Hong Kong. A small number of insurers have a long history of offering annuities locally. These have mainly been non-linked fixed annuity plans, offered either as single-premium or limited-pay immediate annuities, or structured as deferred annuities that start paying after an accumulation period. [...] \nNovember 2026\n(HKMC) officially launched the HKMC Annuity Plan, the first public annuity scheme, in July 2018. It was the first widely available Hong Kong product offering a guaranteed fixed monthly income for life. As at November 2026, a 60-year-old male paying a HKD 1 million single premium receives a guaranteed HKD 5,100 per month—an annuity rate of 6.1% p.a. [...] The HKMC Annuity Plan has shown that there is real demand for lifetime income, and its guaranteed payout remains highly competitive. Its design is deliberately straightforward: a single-premium, Hong Kong dollar plan for Hong Kong’s permanent residents that pays a fixed, level income for life.",
+        "raw_content": null,
+        "id": "305dfd-10"
+      },
+      {
+        "url": "https://www.bowtie.com.hk/blog/en/insurance101/is-hong-kong-annuity-worth-it",
+        "title": "Hong Kong Annuity: Returns, Pros, and Cons | Bowtie",
+        "score": 0.3451053,
+        "content": "# Hong Kong Annuity: Returns, Pros, and Cons\nShare\n\nInstant Quotes\n\nTransparent and fast.\n\nTry Now →\n\n> Disclaimer: This article is translated with the assistance of AI.\n\nDreaming of a steady monthly income after retirement, like a civil servant’s perk? Dive into whether Hong Kong annuities deliver with expert insights from Ray Lee, former chairman of the Hong Kong Institute of Financial Planners, brought to you by Bowtie.\n\n~Exclusive Blog Offer~\n\nSales Up To 65% first year's premium! [...] Save up on your first year's premium now until Dec 11! (Enjoy extra coverage with our wellness package for just HK$100/month in the first year!)\n\nGet the best offer now Quote Now\n\n## What is a Hong Kong Annuity?\n\nHong Kong Annuity was launched in July   2018   , as Hong Kong’s first public annuity plan. It offers an additional financial option for local seniors aged   60   and above, allowing policyholders to receive a monthly annuity income until the end of their lives. [...] \n## Common Myths About Annuity Return Rates\nWhat if you pass away earlier than expected—does that mean you’re out of luck? Not at all! The Hong Kong Annuity is an insurance product with a death benefit. If you’re successfully insured, the plan guarantees that you’ll receive at least   105%   of the premiums paid in annuity income.",
+        "raw_content": null,
+        "id": "38928e-11"
+      },
+      {
+        "url": "https://tax.hk/zh/navigating-hong-kongs-tax-deferred-retirement-annuity-schemes",
+        "title": "Navigating Hong Kong’s Tax-Deferred Retirement Annuity Schemes – Tax.HK",
+        "score": 0.3431216,
+        "content": "# Tax.HK\n## Eligibility Criteria and Enrollment Process\n### Enrollment Steps\n1. Research Providers: Compare QDAP offerings from licensed insurers\n2. Financial Assessment: Determine appropriate contribution level and retirement goals\n3. Complete Application: Submit forms with required documentation\n4. Underwriting: Provider reviews application (typically 1-2 weeks)\n5. Policy Issuance: Receive contract and start contributions\n6. Tax Filing: Claim deductions in your annual tax return [...] \n## Evaluating Annuity Provider Options\n### Payout Flexibility Options\nDifferent providers offer varying payout structures:\n| Payout Type | Features | Best For |\n| --- | --- | --- |\n| Lifetime Income | Guaranteed payments for life | Longevity protection |\n| Fixed Period | Payments for 10, 15, 20 years | Specific retirement timeframe |\n| Inflation-Adjusted | Payments increase with inflation | Purchasing power preservation |\n| Joint & Survivor | Continues for spouse after death | Couples/family protection | [...] \n\n### Financial Strength Assessment\nSince annuities are long-term commitments, the insurer’s financial stability is crucial. Check:\n* Credit ratings: AM Best, Standard & Poor’s, Moody’s\n* Regulatory compliance: Insurance Authority licensing\n* Financial reports: Solvency ratios and capital adequacy\n* Market reputation: Years in business and customer satisfaction",
+        "raw_content": null,
+        "id": "97bb0f-12"
+      },
+      {
+        "url": "https://www.manulife.com.hk/content/dam/insurance/hk/en/documents/services/others/financial-resilience-and-longevity-asia-2025.pdf",
+        "title": "The 40-year retirement— balancing quality and quantity",
+        "score": 0.3304712,
+        "content": "# reality\ncreating a steady stream of income that will safely take them through retirement. They \n\nneed proactive engagement and support to help them make informed decisions and \n\ntake action. \n\nAt Manulife, we want to help our \n\ncustomers achieve their goal to be \n\nfinancially independent in their older \n\nyears. With a focus on the markets \n\nwhere we offer retirement plans \n\n(Hong Kong, Malaysia, Indonesia, \n\nand the Philippines), we’ve come \n\nup with ways that we can work with [...] \n# 52% 7 Manulife / Financial resilience and longevity\nare heavily allocated to cash, as it makes up half of \n\ntheir non-property investments, followed by saving \n\ninsurance/annuity insurance and stocks (for Hong \n\nKong and Indonesia) or mutual funds (for Malaysia \n\nand the Philippines). \n\nAllocation of savings and \n\ninvestments  Hong Kong  Malaysia  Indonesia  The \n\nPhilippines \n\nCash/savings/fixed deposits  45%  51%  49%  51% \n\nSaving insurance/annuity insurance  21%  18%  19%  23% \n\nStocks  18%  10%  11%  8% [...] opportunities for pension contribution varying \n\nacross the region \n\nMost important financial products \n\nin your current preparation for \n\nretirement/older years \n\nHong Kong  Malaysia  Indonesia  The \n\nPhilippines \n\nCash/fixed deposits  55%  61%  73%  66% \n\nPension scheme  31%  57%  32%  38% \n\nProperty  28%  30%  42%  51% \n\nMutual funds with dividend/income \n\ndistribution  21%  23%  15%  23% \n\nStocks  25%  15%  20%  9% \n\nAnnuity  21%  5%  4%  5% \n\nBonds  12%  5%  6%  4%",
+        "raw_content": null,
+        "id": "a4f6ec-13"
+      },
+      {
+        "url": "https://annuities.hk/annuities-and-retirement-psychology-the-impact-of-financial-security-on-life-sa",
+        "title": "Annuities and Retirement Psychology: The Impact of Financial Security on Life Satisfaction · Annuity Review HK",
+        "score": 0.25851312,
+        "content": "# Annuities and Retirement Psychology: The Impact of Financial Security on Life Satisfaction\n## The Income Certainty Premium: Why Guaranteed Cash Flows Reduce Retirement Anxiety\nThis “income certainty premium” is observable in Hong Kong’s annuity market, where the average monthly payout from a HKD 1 million single-premium deferred annuity purchased at age 65 is approximately HKD 5,800 to HKD 6,500, depending on the insurer and the gender of the annuitant (Hong Kong Federation of Insurers, 2024 Product Comparison Report). [...] \n## Empirical Evidence from the Hong Kong Annuity Market\nThe effect was strongest among retirees with total retirement assets below HKD 3 million, where the annuity functioned as a “floor” of guaranteed income that prevented catastrophic depletion.\n\n## Cross-Market Comparison: Singapore’s CPF LIFE and Taiwan’s National Annuity\n\nHong Kong’s voluntary annuity market operates in the shadow of two mandatory or quasi-mandatory systems in the region. [...] \n## Lessons for Hong Kong’s Policy and Product Design\nThe SFC’s revised Code of Conduct (effective January 2026) will require intermediaries to present a “retirement income comparison” for any client aged 60 or above, showing the projected monthly income from an annuity versus a systematic withdrawal plan, based on the client’s actual asset allocation and assumed market returns.\n\n## The Regulatory Framework: HKMA and SFC Oversight of Annuity Sales\n\nThe sale of annuity products in Hong Kong is governed by a dual regulatory framework.",
+        "raw_content": null,
+        "id": "4ed21a-14"
+      },
+      {
+        "url": "https://www.schroders.com/en-us/us/institutional/media-center/interest-in-annuity-products-apparent-amongst-hong-kong-retirees-schroders-finds",
+        "title": "Interest in annuity products apparent amongst Hong Kong retirees, Schroders finds",
+        "score": 0.25776508,
+        "content": "# Interest in annuity products apparent amongst Hong Kong retirees, Schroders finds\nHK\n\nHongkongers’ interest in annuity products is apparent, according to findings in the Schroders Hong Kong Retirement Research. From interviews with 700 people who were approaching retirement or already in retirement, 19% were either very interested or quite interested in annuities as an investment option. [...] Lesley-Ann Morgan, Global Head of Defined Contribution and Retirement, said: “Hong Kong people have quite a high interest in annuity compared to many other places around the world. That could be because the initial proposed rates of the HKMC annuity scheme looks attractive, possibly more attractive than other similar types of annuities in the market today in a sense that it covers across the life time. [...] From our retirement research, we also saw another 34% of people who said they were ‘neutral’ on the HKMC scheme, which we interpret as them waiting for more information about this programme. We are glad with this direction of travel as we believe annuity should play a role in retirement financial planning.”\n\nOverall, participants of the Schroders research target to save an average of HK$2 million for retirement, and on average expect to spend HK$12,800 per month when they have stopped working.",
+        "raw_content": null,
+        "id": "0845fa-15"
+      },
+      {
+        "url": "https://www.thewealthmosaic.com/needs/client-engagement-management",
+        "title": "Client Engagement & Management - The Wealth Mosaic",
+        "content": "Annuities, reimagined for RIAs Licensed expertise at your service Flourish's Outsourced Insurance Desk (OID) eliminates the need for advisor insurance licensing and provides end-to-end support for new and replacement annuity contracts. Simplified process Digital experience eliminates complex paperwork. Advisors can submit an annuity application or replacement inquiry in as little as 5 minutes. Curated marketplace Fee-based......",
+        "score": 0.22151907,
+        "raw_content": null,
+        "id": "cb51f2-16"
+      },
+      {
+        "url": "https://library.standardlife.co.uk/phoenix_group_annual_report_and_accounts_2024.pdf",
+        "title": "Annual Report",
+        "content": "£41m Introducing our divisions continued Retirement Solutions Helping customers secure income certainty in retirement Our Retirement Solutions business is our capital-utilising business and includes our BPA and individual annuity offerings. These are supported by Phoenix Asset Management’s asset-liability management capabilities. [...] Fixed-term annuity product The Standard Life Guaranteed Fixed-term Income, a guaranteed income product designed to offer more certainty for people approaching or in retirement but with added flexibility to adapt their plans once the fixed-term period comes to an end. This can help bridge an income gap, such as retirement before state pension payments begin, or to ensure the length of time a guaranteed income will be paid.",
+        "score": 0.20481864,
+        "raw_content": null,
+        "id": "0cbe53-17"
+      },
+      {
+        "url": "https://www.happyhongkonger.com/top-business-insurance-providers-hong-kong",
+        "title": "Top 4 Insurance Providers in Hong Kong Businesses Love [2026 ]",
+        "score": 0.20481864,
+        "content": "# Big Bosses Name the 4 Best Business Insurance Providers in Hong Kong\n## 1. Red Asia Insurance\nBest advice and professional help\n\n“Have been working with Red Asia Insurance since we founded Weavit one year ago. Best advice and professional help I got so far!”\n\nEmmanuel Lefort | Google Review\n\nVery responsive and efficient\n\n“Red asia insurance team is very responsive and efficient! Very good and professional advices,.”\n\nValentin Maurel | Google Reviews\n\n## 2. CCW Global Hong Kong\n\nLocation: 11/F Unit 4 – 6 Strand 50, 50 – 54 Bonham Strand, Sheung Wan\n\nContact: +85221142840 [...] She was extremely responsive and helpful in making sure I understood my policy options.  I highly recommend CCW as a great choice for others looking for an insurance partner that strives to meet your needs.”\n\nMelissa Au | Google Reviews\n\n## 3. AXA China Region Insurance Company Limited\n\nLocation: 20/F, Vertical Square, 28 Heung Yip Rd, Wong Chuk Hang\n\nContact: +85228022812 [...] However, because AXA is a major insurance provider, you may have trouble finding a broker you can immediately trust",
+        "raw_content": null,
+        "id": "60a241-18"
+      },
+      {
+        "url": "https://www.chubb.com/content/dam/annual-corporate-governance/2023/a--chubb-limited/chubb_limited_annual_report_2022.pdf",
+        "title": "Chubb Limited Summary Annual Report 2022",
+        "content": "The opportunity to introduce a wider palette of life and 40 non-life products and services to LINA and Chubb customers and distributors in Korea, in a digitally integrated manner, provides a tremendous growth platform into the future.” Through the Cigna acquisition, we have also expanded Chubb Life’s presence in Taiwan, where we are now the market leader in direct marketing and A&H, complementing our wealth capabilities through banks and brokers there as well as in Indonesia and Hong Kong. [...] Chubb Life’s existing operations demonstrated recovery at different paces in the second half of 2022, as markets emerged from aggressive COVID lockdowns, and agents and brokers were finally able to start personally reconnecting with customers. The resumption of cross-border travel between Hong Kong and mainland China in early 2023, along with the rapid evolution and increasing integration of the Greater Bay Area, provides growth engines for both Huatai Life and Chubb Life Hong Kong. [...] Products and Distribution Chubb Life provides individual life and group benefit insurance primarily in Asia, including Hong Kong, Indonesia, South Korea, Taiwan, Thailand, Vietnam, and Myanmar. On July 1, 2022, we expanded our presence in Asia with the acquisition of Cigna’s A&H and life insurance operations. Predominantly writing a portfolio of personal accident and supplemental health insurance and term life, the operations are located in Korea, Taiwan, Hong Kong, New Zealand, and Indonesia.",
+        "score": 0.18892181,
+        "raw_content": null,
+        "id": "91c583-19"
+      }
+    ],
+    "response_time": 4.45,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "e8abff4b-be45-4e31-9a86-29bc26bf850e"
+  }
+}

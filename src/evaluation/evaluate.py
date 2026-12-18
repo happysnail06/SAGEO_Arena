@@ -1,5 +1,5 @@
 """
-Evaluation logic for SAGEO experiments.
+Evaluation logic for GMAI GEO Simulation experiments.
 
 Compares baseline vs GEO results across all phases:
 - Retrieval: Hit@20, delta_rank (k=100 pool)
@@ -38,7 +38,7 @@ def run_evaluation_phase(
     exp_dir: Path,
     force: bool = False,
 ) -> dict:
-    """Evaluate SAGEO vs baseline across all phases.
+    """Evaluate optimized content vs baseline across all phases.
     
     Args:
         targets: Dict mapping query_id to target info.

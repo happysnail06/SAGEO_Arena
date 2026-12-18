@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-007",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "What feedback do Manulife MPF members in Hong Kong give about its digital account management tools?"
+  },
+  "request": {
+    "query": "What feedback do Manulife MPF members in Hong Kong give about its digital account management tools?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:57:02.096179+00:00",
+  "response": {
+    "query": "What feedback do Manulife MPF members in Hong Kong give about its digital account management tools?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.asiaasset.com/pension-funds/singapore-robo-adviser-syfe-teams-up-with-manulife-to-develop-advisory-tool-for-hong-kongs-mpf",
+        "title": "Singapore robo adviser Syfe teams up with Manulife to develop advisory tool for Hong Kong’s MPF - Asia Asset Management",
+        "score": 0.65742844,
+        "content": "Become a Member\n\n## Pension Funds\n\n## Technology\n\n# Singapore robo adviser Syfe teams up with Manulife to develop advisory tool for Hong Kong’s MPF\n\n55snSb\n\nBy     Goh Theaneu\n\nMay 13, 2024\n\nShare\n\nSingapore robo adviser Syfe and Canadian insurer Manulife Financial Corp have, in a “groundbreaking collaboration”, launched a digital advisory tool for members of Hong Kong’s Mandatory Provident Fund (MPF). [...] According to the statement, a Manulife survey of MPF members found that 71% of respondents have problems managing their investments and 53% felt they lacked enough knowledge about portfolio management.\n\nManulife will ask “digitally enabled” fund members to try out the tool during a four-month pilot period, and expand it to more members in subsequent phases, says Jeanie Ho, the firm’s head of Hong Kong and Macau retirement. [...] “We are confident that this groundbreaking collaboration will elevate our MPF customer experience and contribute positively towards grooming a more proactive and healthier attitude amongst MPF members in their retirement portfolio management,” she says.\n\nHong Kong has one of the highest life expectancies in the world, but most of its people are not saving enough for retirement, according to Kevin Li, general manager and head of Syfe Hong Kong.",
+        "raw_content": null,
+        "id": "e5ef8d-00"
+      },
+      {
+        "url": "https://hongkongbusiness.hk/co-written-partner/event-news/manulife-drives-digital-adoption-in-mpf-industry-through-its-pioneering-online-application-platform",
+        "title": "Manulife drives digital adoption in the MPF industry through its pioneering online application platform | Hong Kong Business",
+        "score": 0.34114337,
+        "content": "# Manulife drives digital adoption in the MPF industry through its pioneering online application platform\nIn this regard, Manulife has introduced the “MPFTransferSimple.hk” website for its intermediaries to provide a simple, flexible, and straight-through processing digital journey for its customers to onboard and/or transfer to Manulife’s designated MPF scheme for Personal  Account (PA), as well as Tax Deductible Voluntary Contribution Account (TVC). \n\nMPFTransferSimple.hk offers both face-to-face sales journeys and non-face-to-face sales journeys for intermediaries as well as customers. [...] Personal information of customers can be pre-populated by scanning the HKID card to capture their personal details using the OCR technology, offering a seamless journey. In traditional paper-based applications, multiple signatures from customers are required for several administration forms. With the MPFTransferSimple.hk, customers are given the convenience of signing once as compared to multiple signatures in traditional paper-based applications. [...] This web application also includes a dashboard for the intermediaries to manage and review the status of all applications and transfers served by them within 45 days. \n\nApart from assistance provided by intermediaries, there is also an option of a link shared by intermediaries to customers via WhatsApp, email or WeChat for non-face-to-face sales journeys, whereby customers can perform the application and/or transfer journey by themselves.",
+        "raw_content": null,
+        "id": "082853-01"
+      },
+      {
+        "url": "https://fundselectorasia.com?p=38180",
+        "title": "Manulife MPF: Active account reviews amid turbulence - Fund Selector Asia",
+        "score": 0.29017562,
+        "content": "# Manulife MPF: Active account reviews amid turbulence\n## New money\n“Nor should one hold too many low-risk assets for an extended period, as this would not meet the growth needs of an MPF portfolio over a three to four-decade investment horizon,” Ho warned.\n\n## Consolidating accounts digitally\n\nIndeed, less knowledgeable customers face significant challenges in managing their MPF portfolios, particularly in understanding when to adjust allocations and how to compare funds. ​ [...] Ho suggests that “customers should consolidate their retirement accounts amid stock and bond market volatility, and to better manage and review their portfolio exposures”.\n\nIn fact, the top three concerns for customers are: identifying the right time to make MPF portfolio adjustments, understanding MPF funds and comparing them. To help them make better choices, they require data on the latest performance and historical track record of Manulife MPF funds, and regular alerts. [...] “Customers can receive regular updates and alerts regarding their MPF accounts through digital channels such as the Manulife app,” Ho said.",
+        "raw_content": null,
+        "id": "fc78c9-02"
+      },
+      {
+        "url": "https://www.mpfa.org.hk/en/mpf-system/mpf-account-management/digitalized-mpf-account-management",
+        "title": "Digitalized MPF Account Management - MPFA",
+        "content": "# MPF System\n## Digitalized MPF Account Management\n### Use digital channels to manage your MPF with ease [...] \n\n1. One-stop mobile management: You can easily manage your MPF anytime, anywhere through a single platform using your mobile phone or computer, including switching funds, changing investment portfolios and updating personal information, etc. The eMPF also has a notification function enabling you to stay informed if your employer has made timely contributions. [...] \n2. One account for lifetime use: You need to register only once with the eMPF. The same eMPF account will be available for use throughout your entire MPF journey, even if you change jobs and open accounts with different MPF schemes in the future. This eliminates the hassle of logging into multiple MPF accounts.",
+        "score": 0.28071496,
+        "raw_content": null,
+        "id": "be6dd6-03"
+      },
+      {
+        "url": "https://fundselectorasia.com/manulife-mpf-active-account-reviews-amid-turbulence",
+        "title": "Manulife MPF: Active account reviews amid turbulence - Fund Selector Asia",
+        "content": "# Pantheon raises $10.1bn for infrastructure secondaries fund\nIn this environment, some members of the Mandatory Provident Fund (MPF), a compulsory saving scheme (or pension fund) for Hong Kong residents, “feel the current market volatility has exceeded an acceptable level, and are tempted to move part of their accrued benefits into low-risk funds as a short-term refuge and reduce the volatility of their overall investment portfolio,” Jeanie Ho, head of Hong Kong and Macau retirement at Manulife, told FSA in an interview. [...] “Customers can receive regular updates and alerts regarding their MPF accounts through digital channels such as the Manulife app,” Ho said. [...] Manulife has launched a new MPF personal account(s) consolidation double rewards member offer to celebrate its 90th anniversary in pension management in Hong Kong. It has a promotional period of 1 May to 30 June 2025, and the objective is to incentivise customers to consolidate their MPF accounts while giving back to its customers with gratitude for their support.\n\n“Regular management of MPF accounts is essential for better retirement planning and investment performance,” said Ho. ​",
+        "score": 0.2501793,
+        "raw_content": null,
+        "id": "399fa2-04"
+      },
+      {
+        "url": "https://www.manulife.com/advisory/content/dam/insurance/hk/en/documents/products/mpf/retirechoice-scheme/rc-communication-pack-cover-letter-employer.pdf",
+        "title": "Embrace your new digital MPF experience – eMPF Platform has started operation",
+        "content": "# Embrace your new digital MPF experience – eMPF Platform has started operation\n#### What’s in it for me?\n\nThe eMPF Platform is a centralized electronic platform and your one-stop online hub for managing your MPF anytime anywhere through mobile app or web portal. Whether you are an employer, a scheme member or a self-employed person, the eMPF Platform will bring your MPF experience to a whole new level. The eMPF Platform will bring you benefits which include:\n\n#### Employers and Self-employed Persons Scheme Members and Self-employed\n\nl Make MPF contributions with different [...] e-Persons<sup>l</sup> For MPF accounts which <u>have got onboard</u> the eMPF Platform: payment options-View account balance and manage all accounts via a one- l Automate calculation of contributions stop app/portal l Receive e-reminders of contribution due dates-Consolidate accounts and switch investment choices l Reduce paper work and human errors anytime anywhere -Make voluntary contributions in a breeze -Apply for withdrawal of MPF under different MPF schemes in one go [...] \n\n#### When can I start using the eMPF Platform?\n\nMPF trustees and their schemes will get onboard the eMPF Platform in sequence one by one (details @www.empf.org.hk). Information of accounts under BCT’s Manulife RetireChoice (MPF) Scheme will be transferred to the eMPF Platform from the following date²:",
+        "score": 0.24635197,
+        "raw_content": null,
+        "id": "a3690e-05"
+      },
+      {
+        "url": "https://www.prudential.com.hk/en/about-us/newsroom/hong-kong-people-are-managing-their-MPF-accounts-more-actively-during-covid-19-pandemic",
+        "title": "Hong Kong people are managing their MPF accounts more actively during COVID-19 pandemic | Prudential HK",
+        "score": 0.24095316,
+        "content": "# More frequent MPF account balance enquiries\nInterestingly, the key drivers behind more frequent MPF account enquiries were the improved convenience of checking MPF accounts via digital means (54%), followed by the desire to keep track of account balances and fund performance (49%). Only 34% of respondents checked their accounts more often due to market volatility. [...] \n# Young professionals look for simpler and faster ways to manage their MPF accounts\nThe survey also emphasises the ongoing shift from paper documentation towards digital communications. An easier-to-access digital platform (59%), regular MPF account updates via SMS and email (42%), and push notification alerts about fund prices and performance (37%), were all major drivers behind the more proactive management of MPF accounts. [...] Another important observation is the common lack of knowledge about funds and how to switch between them (45%). While most respondents (71%) do their own research, over half (57%) still rely on information from insurance agents to help them in their decision-making process.",
+        "raw_content": null,
+        "id": "89a1c7-06"
+      },
+      {
+        "url": "https://www.asiaasset.com/analysis/how-hong-kongs-e-mpf-can-deliver-on-its-promise",
+        "title": "How eMPF can deliver on its promise",
+        "content": "It’s the most significant reform to the MPF since the retirement scheme was launched in December 2000, and marks the first time that its assets have been centralised onto a single digital utility, ending the era of fragmented administration by individual trustees.\n\nHowever, the onboarding process over the past two years has frustrated many MPF members, employers, and industry participants, leaving a lengthy list of problems yet to resolve. [...] The eMPF Platform Company, a non-profit entity wholly owned by the industry supervisor, the Mandatory Provident Fund Schemes Authority (MPFA), was created in 2021 to operate the digital platform. The MPFA received hundreds of complaints soon after migrations started in mid-2024.\n\nBy February 2026, it had logged more than 11,500 complaints, including reports of delayed contribution postings, missing data, faulty facial recognition, and even a HK$1.8 million security breach.\n\nStructural issues [...] Trustees must invest heavily upfront to build their own administrative platform and run a call centre for thousands of members. Because the MPF is inherently retail in nature, handling large volumes of accounts involves labour-intensive manual processing, and these costs ultimately fall on members.\n\nAccording to MPFA data, combined administration, trustee, and custodian fees averaged 58 basis points in the system’s early days, almost half of the MPF’s average fund expense ratio of 1.44%.",
+        "score": 0.23196201,
+        "raw_content": null,
+        "id": "3459f2-07"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/manage-your-account/manage-your-funds-pf.html",
+        "title": "All-new Manulife Fund Management Platform | Manulife HK",
+        "score": 0.22661245,
+        "content": "The non-customer facing application is not part of Manulife’s core technology infrastructure. Our core services have not been affected and continue to operate as usual. No passwords, health records or banking information were compromised, and customers' policies and coverage remain unaffected. [...] Whether you want to switch funds or change instructions for future investment allocations, you can look forward to an even smoother and more effortless user experience. With the launch of new fund management platform, Manulife is bringing its ORSO and Pension customers three advantages.\n\nResponsive design\n\nThe platform's layout designs are automatically optimized for computers, tablets and mobile to let you navigate intuitively and do things quickly.\n\nClear interface [...] \n\nComplete, at-a-glance listings of your current fund allocations and available fund choices to help you make investment instructions easier.\n\nEasy record-keeping\n\nOnce you've submitted your instructions, you can save or print them right away for convenient record-keeping and peace of mind.\n\nForm submitted on each business day will be handled and responded to within the next two business days.\n\nSorry, please refresh the page and try again",
+        "raw_content": null,
+        "id": "fba478-08"
+      },
+      {
+        "url": "https://apps.apple.com/us/app/manulife-hk-macau/id645797935",
+        "title": "‎Manulife HK & Macau App - App Store",
+        "content": "# Manulife HK & Macau\nManulife HK & Macau app offers a seamless digital experience at your fingertips. Download now to access and manage your policies and accounts, easily and securely. Key features include: • View individual insurance and group life and health policy details and MPF / Pension / Investment funds account details (including current holdings and gain / loss) • Make policy/account changes, such as direct debit authorization setup, transfer / withdraw policy value, and change payment mode or method • [...] Discover the Health section for your medical card, healthcare network, book doctor, and HealthCompanion in one place • Explore the exclusive offers and latest events, and redeem and manage rewards at ease • Submit claims, view claims balance and track claims in-progress • Set fund/investment choice price alerts, switch funds and change investment instructions • Opt for and view e-Statements / e-Notices • Grasp the changing market with explore insights • Set up push [...] notifications for the latest information\n\n## Ratings & Reviews\n\nThank you for using the Manulife HK & Macau app. Our latest version includes a host of new features, as well as minor fixed issues to enhance customer experience. • Book doctor\n\nThe developer, Manulife (International) Limited, indicated that the app’s privacy practices may include handling of data as described below. For more information, see the developer’s privacy policy .\n- ### Data Not Collected",
+        "score": 0.22524615,
+        "raw_content": null,
+        "id": "526c51-09"
+      },
+      {
+        "url": "https://scmpf.manulife.com.hk/en/products/mpf-for-individuals.html",
+        "title": "MPF for individuals",
+        "score": 0.2193375,
+        "content": "Exclusive to Manulife MPF Personal Account / Tax Deductible Voluntary Contributions Account holders\n\nSimply register each year during your birthday month via Manulife’s customer website or the Manulife HK & Macau App to enjoy exclusive bonus rebates (if any)\\.\n\nComplete simple Boost Actions to boost your bonus rebates (if any) even further!\n\n\\Terms and conditions apply. [...] Dedicated MPF team\n\nOur team of professional MPF intermediaries is ready to assist you with all your MPF needs, providing personalized support every step of the way to help you proactively manage your retirement savings.\n\nStay informed\n\nKeep up with monthly fund performance and market updates, and participate in regular webinars to stay on top of market trends and strategies. This proactive approach empowers you to effectively manage your MPF.\n\nSeamless digital access [...] Effortlessly view your MPF account details anytime via our website and mobile app. Stay updated with market insights and exclusive member offers, experiencing Manulife's expertise, support, and convenience throughout your retirement planning journey.\n\nUnderstand how Manulife can be your MPF partner and help you plan for your retirement.\n\nConsolidate your MPF accrued benefits in a personal account to simplify your MPF management.",
+        "raw_content": null,
+        "id": "982c3d-10"
+      },
+      {
+        "url": "https://hk.indeed.com/cmp/Manulife/reviews",
+        "title": "Working at Manulife: 69 Reviews | Indeed.com",
+        "content": "# Manulife Employee Reviews\n## 69 reviews\n#### Senior Manager, Fund Monitoring & Investment Services\n  \n  Hong Kongcan WFH and work-life balance is good, management can be helpful and reasonable. But the technology and system are not very good, some working tools / system are not in high tech standard....Show more\n- September 27, 2022Fair",
+        "score": 0.17738296,
+        "raw_content": null,
+        "id": "d54928-11"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=com.manulife.mpf&hl=en_NZ",
+        "title": "Manulife HK & Macau – Apps on Google Play",
+        "content": "Manulife HK & Macau app offers a seamless digital experience at your fingertips. Download now to access and manage your policies and accounts,",
+        "score": 0.15662019,
+        "raw_content": null,
+        "id": "d0bbbd-12"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TTuZFjlQvZc",
+        "title": "【Chat eMPF | Plan early and pay attention to 4 cut-off dates for administration instructions】",
+        "content": "# 【Chat eMPF / Plan early and pay attention to 4 cut-off dates for administration instructions】\nThis video is applicable to Manulife Global Select (MPF) Scheme Members\n\nManulife Global Select (MPF) Scheme (“Scheme“) is targeted to onboard the eMPF Platform (“eMPF”) on 6 November this year. Starting from this date, you can start managing all MPF administration instructions through eMPF. [...] \n## Transcript\nHi, I am Morris. Manulife Global Select MPF scheme is targeted to onboard the EMPF platform on November 6th this year. Starting from this date, your MPF account information and related records will be transferred to EMPF and you can start managing all MPF administration instructions through EMPF such as accessing MPF account details, switching funds, transferring or withdrawing MPF, consolidating personal accounts, and more. [...] Before onboarding to EMPF, remember to download and save your account information from the Manual Life Hong Kong customer website so you can easily access it in the future. Check more, check better. [Music]",
+        "score": 0.1538032,
+        "raw_content": null,
+        "id": "d7c8c6-13"
+      },
+      {
+        "url": "https://www.manulife.com/hk",
+        "title": "https://www.manulife.com/hk",
+        "score": 0.14330755,
+        "content": "Security Alert:\n\n Stay vigilant for suspicious phone calls, emails, websites, apps and hyperlinks embedded in instant electronic messages, etc. all ... View more\n\nView more\n*          Personal customer login\n    *   Employer login\n    *   Learn more about our digital service platform\n    *   Individual\n    *   Corporations\n*   English 繁體 简体   \n*          Search \nSkip to main contentSkip to notification content [...] \n    *   Image 47: MOVE FAQImage 48: MOVE FAQMOVE FAQ\n    *   Image 49: Useful calculatorsImage 50: Useful calculatorsUseful calculators\n    *   Image 51: Manage your accountImage 52: Manage your accountManage your account\n    *   Image 53: Useful informationImage 54: Useful informationUseful information\n    *   Image 55: Customer feedbackImage 56: Customer feedbackCustomer feedback [...] *   Image 57: MPF Annual Member Benefit StatementImage 58: MPF Annual Member Benefit StatementMPF Annual Member Benefit Statement\n*   BuySimple\n    *   Image 59: VHISImage 60: VHISVHIS\n    *   Image 61: MPF TVCImage 62: MPF TVCMPF TVC\n    *   [Image 63: MPF Personal Account![Image 64: MPF Personal Account]",
+        "raw_content": null,
+        "id": "a049bc-14"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5_nX3R6iu6I",
+        "title": "【Chat eMPF | 3 essential tips for a smooth transition to the eMPF Platform】",
+        "content": "# 【Chat eMPF / 3 essential tips for a smooth transition to the eMPF Platform】\nVisit Manulife eMPF Hub page: \n\nIf you have any questions, don't hesitate to contact your MPF intermediary.\n\n#ManulifeHK #宏利香港 #宏利MPF #WhereWillBetterTakeYou #與你同行成就更好 #ChatMPF #Chat多啲不如Check真啲 #AIMaurice\n\nThe date of onboarding to eMPF is subject to a legal notice to be published in the Gazette of the Government of the Hong Kong Special Administrative Region. In case of a subsequent adjustment, we will promptly communicate this to you. [...] \n## Transcript\nHi, I am Morris. Manulife Global Select MPF scheme is targeted to onboard the EMPF platform on November 6th this year. This means that from this date onwards, you'll manage your MPF and handle various MPF administrative instructions through EMPF. This includes switching funds, transferring or withdrawing MPF, consolidating personal accounts, and more. A brand new platform means a brand new experience. We'll share three tips to help you transition smoothly to EMPF. [...] [Music] When you receive the EMPF communication pack sent by Manual Life, remember to take note of the important dates listed, including the EMPF onboarding date, the registration start date, and the cutoff dates for submitting MPF administration instructions. You can register in three easy steps using the EMPF web portal or mobile app. Step one, verify your identity with Hong Kong Identity Card or through the IMS Smart mobile app. Step two, fill in your personal details.",
+        "score": 0.12808825,
+        "raw_content": null,
+        "id": "4c6576-15"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/products/mpf.html",
+        "title": "Mandatory Provident Fund (MPF) for Individuals | Manulife HK",
+        "content": "Offers you a wide range of constituent funds for an investment portfolio that can be tailored to individual needs and risk appetites, backed by all-round MPF services. You can select from a comprehensive MPF platform offering 29 different constituent funds.\n\nSpecial Voluntary Contribution\n\nKey Scheme Information Document (KSID)\n\nStrengthen your retirement reserve and manage your account more efficiently. [...] Manulife (International) Limited is the MPF scheme provider of the Manulife RetireChoice (MPF) Scheme (formerly known as Allianz Global Investors MPF Plan). The scheme offers 13 constituent funds managed by Allianz Global Investors Asia Pacific Limited.\n\nRetirement. The time to live your dreams.\n\nRead our articles and watch videos to help you manage your financial well-being in retirement.\n\nRetirement Income Forecaster\n\nSee a simulation of your projected income after you retire [...] Tax Savings Calculator\n\nEstimate how much tax savings you may enjoy through selected tax-deductible product(s)\n\nManulife Global Select (MPF) Scheme\n\nManulife RetireChoice (MPF) Scheme\n\nTalk to us\n\nRemarks:\n\n1\\. As of 31 December 2025, Manulife (International) Limited was the No.1 MPF service provider in Hong Kong in terms of market share of total MPF assets by MPF scheme provider. Source: “Mercer MPF Market Shares Report” as of 31 December 2025, by Mercer (Hong Kong) Limited.",
+        "score": 0.114566505,
+        "raw_content": null,
+        "id": "4a2c69-16"
+      },
+      {
+        "url": "https://www.manulife.com.hk/content/dam/insurance/hk/en/documents/products/mpf/manulife-global-select-mpf-scheme-member-operation-manual.pdf?MOD=AJPERES",
+        "title": "Table of Contents",
+        "score": 0.112405084,
+        "content": "# Member Operation Manual\n## • SECTION 3: MANAGING YOUR MPF ACCOUNT\n- 3.1 Know Your Benefit\n3.1.1 Member Benefit Statement\n3.1.2 Fund Updates\n3.1.3 Investment Seminar\n3.1.4 Electronic Services\n- 3.2 Fund Choice Management\n3.2.1 A Wide Array of Funds for Your Choice\n3.2.2 Monitoring Fund Performance\n3.2.3 How to Perform Fund Switching\n3.2.4 Fund Switching Confirmation Notice\n## • SECTION 4: WITHDRAWAL AND TRANSFER OF ACCRUED BENEFITS\n- 4.1 Withdrawal of Accrued Benefits [...] \n## • SECTION 5: PERSONAL ACCOUNT\n- 5.1 Consolidating your MPF Accrued Benefits\n- 5.2 Setting Up A Personal Account with Manulife\n- SECTION 6: ADMINISTRATIVE FORMS\n- SECTION 7: MANULIFE AT YOUR SERVICE\n- 7.1 Member Smart Call (852) 2108 1313\n- 7.2 Member Hotline (852) 2108 1388\n- 7.3 Manulife Customer Website\n- 7.4 Manulife HK Mobile App\n- 7.5 Customer Service Center\n- 7.6 Office of Hong Kong Retirement Operations\n- 7.7 Quality Intermediary Service [...] \n3 / 30\n\n### PREFACE\n\nOn behalf of Manulife Provident Funds Trust Company Limited, we would like to thank you for joining our MPF scheme.\n\nWith the commencement of the MPF system in the Hong Kong SAR in December 2000, it is important for you to understand and know your privileges and interests under the MPF system. To this end, Manulife has therefore prepared this manual to provide reference for you to manage your MPF account.",
+        "raw_content": null,
+        "id": "018dda-17"
+      },
+      {
+        "url": "https://scmpf.manulife.com.hk/en.html",
+        "title": "Hong Kong MPF | Manulife HK",
+        "content": "If you are in doubt, please contact us at (852) 2108 1188 or by email at service\\_hk@manulife.com for assistance.\n\n\\For Standard Chartered customers who set up MPF account with Manulife with Global Select Scheme [...] In addition to the terms stated in Manulife's Legal Notices, Manulife disclaims liability for any loss, damage and any other consequence resulting directly or indirectly from or relating to your access to the 3rd Party Website or any information that you may provide or any transaction conducted on or via the 3rd Party Website or the failure of any information, goods or services posted or offered at the 3rd Party Website or any error, omission or misrepresentation on the 3rd Party Website or any [...] If you have any questions with regard to this message, please call our Manulife MPF Member Hotline 2108 1388 or Employer Hotline 2108 1234.\n\nBy clicking \"Proceed\", you will be confirming that you have read and agreed to the terms herein and in the Manulife's Legal Notices.\n\nStrong partnership  \nfrom Standard Chartered & Manulife​\n\nLearn more about registration\n\nManulife ‘eMPF’ Hub",
+        "score": 0.07290027,
+        "raw_content": null,
+        "id": "c56c95-18"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/manage-your-account/customer-website-existing-user-login-guide.html",
+        "title": "Customer website – Existing user login guide",
+        "content": "We immediately acted to contain the unauthorized access and have reported it to the relevant authorities, including relevant law enforcement, privacy and regulatory authorities in Hong Kong and Macau and will continue to work closely with them. [...] Manulife Hong Kong and Macau has been alerted to a fraudulent website impersonating Manulife’s official site, with the domain “ We want to emphasize that this website and all the information it contains — including the phone number, contact address, email address, and QR codes — are not owned, operated, associated with, or endorsed by Manulife. [...] ManulifeMOVE is moving to the Manulife HK & Macau App - You can continue using the ManulifeMOVE App. From 25 January 2027, please switch to the Manulife HK & Macau App to access MOVE services and continue your wellness journey.",
+        "score": 0.06500873,
+        "raw_content": null,
+        "id": "3968b3-19"
+      }
+    ],
+    "response_time": 1.38,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "2998e393-79d8-43e0-b12c-75e8b1afc2dd"
+  }
+}

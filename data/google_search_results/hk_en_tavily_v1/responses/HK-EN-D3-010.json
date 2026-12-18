@@ -1,0 +1,197 @@
+{
+  "prompt": {
+    "id": "HK-EN-D3-010",
+    "market": "Hong Kong",
+    "dimension": "D3",
+    "dimension_name": "Sentiment and reputation",
+    "language": "English",
+    "prompt": "What are the main positive and negative themes in customer feedback about Manulife in Hong Kong?"
+  },
+  "request": {
+    "query": "What are the main positive and negative themes in customer feedback about Manulife in Hong Kong?",
+    "topic": "general",
+    "search_depth": "basic",
+    "max_results": 20,
+    "language": "en",
+    "filter_by_language": true,
+    "auto_parameters": false,
+    "include_answer": false,
+    "include_raw_content": false,
+    "include_images": false,
+    "include_usage": true
+  },
+  "searched_at": "2026-12-18T01:57:07.631519+00:00",
+  "response": {
+    "query": "What are the main positive and negative themes in customer feedback about Manulife in Hong Kong?",
+    "follow_up_questions": null,
+    "answer": null,
+    "images": [],
+    "results": [
+      {
+        "url": "https://www.manulife.com.hk/en/individual/services/customer-feedback.html",
+        "title": "Customer Feedback | Insurance Services | Manulife HK",
+        "score": 0.66443145,
+        "content": "Providing you with world-class customer service is part of our mission. We want to hear about your experience with us. Whether it is a compliment or complaint, your feedback will help us serve you better.\n\nPlease have a look at our FAQ for some common answers to general concerns. [...] We are committed to always putting you first throughout the customer journey. If you feel you have not been treated in this way or if you want to share with us your experience, good or bad, we’d love to hear from you.\n\nWe treat all customer feedback and concerns with the highest priority. Please reach out to us either through your Manulife Insurance Advisor or one of the channels listed below.\n\nHow to Contact Us?\n\nHK [...] For example:  \nCompliment – \"Your contact center representative was very knowledgeable and helped answer my policy question in less than 5 minutes!\"  \nComplaint – \"I would like to know why my claim is taking so long to process? I was expecting an outcome 2 days ago.\"\n\nWe have several channels you can use to provide us with feedback.\n\nYour concerns are our concerns - it is best for you to contact us as soon as you feel something isn’t meeting your expectations.",
+        "raw_content": null,
+        "id": "338398-00"
+      },
+      {
+        "url": "https://www.glassdoor.com/Reviews/Manulife-Hong-Kong-Reviews-EI_IE9373.0,8_IL.9,18_IN106.htm",
+        "title": "Manulife Reviews in Hong Kong | Glassdoor",
+        "score": 0.62897736,
+        "content": "Pros\n\nManulife is a really great company. It was good working with smart people from across Asia and globally. Interesting projects, budgets available, opportunities there if you want them, Comp was decent, hours were good (but note night calls) and way better than banks in HK. Hybrid working was good. Pretty good senior management - strategy was always good when i worked there. Travel opportunities if you had a business case and wanted to.\n\nCons [...] \n\nNight calls were draining with US and Canada (and these folks all are fully remote) , some times a bit cliquey, difficult to get promoted to AVP level. Location of the office wasn't great. More and more pressure to speak Mandarin wasn't great. Some things aren't joined up with global and regional teams going in different directions. A rush to AI in a Microsoft environment meaning the tooling wasnt great (but seemed to be getting better)",
+        "raw_content": null,
+        "id": "11a488-01"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-survey-taxpayers-missing-out-on-full-benefits-of-tax-deductible-solutions-and-tax-savings.html",
+        "title": "Taxpayers Overlooked on Tax Saving Opportunities | Manulife HK",
+        "score": 0.49951196,
+        "content": "March 15, 2022\n\nTSX/NYSE/PSE: MFC SEHK: 945\n\nHong Kong – A recent Manulife survey has revealed that even though tax-deductible products were launched three years ago, Hong Kong taxpayers still do not fully understand the characteristics and benefits of the products. [...] Respondents answered just four out of fifteen questions correctly, suggesting that taxpayers are missing out on the full benefits of tax-deductible solutions and tax savings. The survey also highlights that the pandemic has pushed people to consider increasing medical protection for themselves and their families.\n\n“The majority of respondents remain unfamiliar with the benefits of tax-deductible solutions,” said Mr. Danny Lee, Chief Product Officer, Manulife Hong Kong and Macau. [...] “People often underestimate the added value these solutions provide. For example, regarding VHIS knowledge, while respondents are aware there is no ‘lifetime benefit’ limit for VHIS, over two in five are not aware VHIS plans offer guaranteed renewal for people up to the age of 100 years. Only slightly more than a third know that day case procedures, prescribed diagnostic imaging tests, and prescribed non-surgical cancer treatments are covered.",
+        "raw_content": null,
+        "id": "ab2276-02"
+      },
+      {
+        "url": "https://manulife.pissedconsumer.com/review.html",
+        "title": "Manulife Reviews | manulife.com @ PissedConsumer",
+        "score": 0.48747516,
+        "content": "# Manulife Reviews\n## Manulife Overview\n- Customer complaints include long waits, dropped calls and poor customer service.\n- Reviewers report premium increases, billing concerns and difficulty accessing funds or receiving payments. [...] \nPositive Feedback\n\n1 reviewer said their credit card claim was eventually paid.\n\nThe generated data is based on reviews and questionnaires provided by PissedConsumer.com users.\n\nManulife reviews average 1.0 star from 5 customer reviews. Consumers are mostly dissatisfied, though 50% would likely recommend the company.\n\nKey Takeaways for Future Customers\n- Reviewers advise checking insurance coverage, exclusions and premiums.\nNegative Feedback / Risk Areas [...] \n## Not authorized withdraw\n<!--THE END-->\n- Do not use this company\n- Lot of people complain about manulife\nPreferred solution: Full refund\n\nUser's recommendation: Do Not use this Company\n\n## Worst insurance\n\nAI Highlights\n- \\- -Exclusion clause on plan prompted cancellation.\n- \\- -Cancellation involved long waits and dropped calls.\n- \\- -Deana was rude and policies and support were poor.",
+        "raw_content": null,
+        "id": "94a0ab-03"
+      },
+      {
+        "url": "https://nz.trustpilot.com/review/www.manulife.ca",
+        "title": "Manulife is rated \"Bad\" with 1.2 / 5 on Trustpilot",
+        "score": 0.46068314,
+        "content": "# Manulife Reviews\n## Review summary\nConsidering 132 reviews, most reviewers were let down by their experience overall. Customers frequently struggled with unresponsive customer support, exceedingly long phone hold times, and severely delayed claim processing across multiple departments. Many people reported that financial requests were frequently denied or ignored without proper explanation, creating immense stress for individuals w aiting on payments. [...] Some reviewers were happy with helpful individual staff members who resolved issues efficiently and professionally. These customers noted that specific representatives provided polite assistance, clear answers, and courteous communication during phone calls. A few users also experienced smooth policy signups and quick documentation handling when dealing with specific agents.See more [...] \n\n## Customer service\n### Was this summary helpful?\n\n### What people talk about most\n\nConsumers find customer service to be a source of deep frustration, reporting extremely long wait times and... See more\n\n## Claim\n\nReviewers highlight deep frustration with claim processing, noting that consumers frequently face extended... See more\n\n## Payment\n\nCustomers had negative experiences with payment, reporting immense frustration over prolonged delays and a... See more",
+        "raw_content": null,
+        "id": "2e644a-04"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/people-in-hk-face-big-gap-in-achieving-desired-financial-mental-and-physical-well-being.html",
+        "title": "People in Hong Kong Face Big Gap in Achieving Desired Financial, Mental, and Physical Well-being | Newsroom | About us | Manulife HK",
+        "score": 0.42220682,
+        "content": "In the Manulife survey, conducted between January and February 2024 with over 1,000 adults aged 25-60 in Hong Kong, respondents were asked about their confidence in achieving their desired financial, mental, and physical well-being in ten years. They aimed for scores of 85 for financial and mental well-being, and 86 for physical well-being, on a scale of 1 to 100. However, their expectations fell short, estimating to reach only 70 for financial, 71 for mental, and 71 for physical well-being. [...] This shortfall of 15, 14, and 15 points, respectively, indicate the potential challenges individuals may face in achieving their future well-being goals.\n\nDifficult choices in balancing financial stability and physical health amid rising healthcare costs\n\nIn addition, when asked about challenges impacting their ability to achieve desired financial well-being, 69% of respondents cited rising health costs. [...] This concern is magnified by a perceived 18% surge in healthcare expenses over the past year, particularly in areas like out-patient services (22%), drugs (15%), and preventive healthcare (14%). These numbers highlight the significant financial burden that healthcare costs can inflict on individuals, thereby negatively impacting their financial well-being.",
+        "raw_content": null,
+        "id": "64049c-05"
+      },
+      {
+        "url": "https://tradersunion.com/reviews/www-manulife-ca",
+        "title": "Manulife Review – Is it Safe and Legit? (October 2025)",
+        "score": 0.39776295,
+        "content": "# Manulife Review – Is it Safe and Legit?\n## Customer Loyalty and Perception of Manulife\nBuilt on data from Trustpilot, a globally recognized platform for consumer feedback, this index provides valuable insight into how the brand is perceived by its customers. A high ratio of positive reviews signals strong loyalty, while a prevalence of negative feedback highlights areas for improvement in the customer experience.\n* ### How Does Manulife Show Up in Online Feedback? [...] \nThe majority of reviews about company Manulife are negative, significantly undermining trust. Under these circumstances, collaboration with the company is not recommended. The reviews highlight real issues and risks that should be considered before making any decisions.\n\n  It is unclear whether Manulife monitors user reviews. A lack of visible reputation-management activity might be interpreted as limited openness to dialogue, potentially impacting trust. [...] \nTop 5 common reasons why customers are dissatisfied with service-oriented companies:\n  |  |  |\n  | --- | --- |\n  | Unresponsive support | Long wait times or unresolved inquiries. |\n  | Hidden fees or terms | Important details become clear only after a commitment is made. |\n  | Privacy or security concerns | Uncertainty about how personal data is managed. |",
+        "raw_content": null,
+        "id": "888660-06"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/hong-kongs-affluent-rethink-retirement-and-wealth-strategies.html",
+        "title": "Hong Kong's affluent rethink retirement and wealth strategies | Manulife HK",
+        "score": 0.38966265,
+        "content": "Hong Kong records the highest proportion of respondents in the survey who feel unprepared for key health-related shocks, including a large uninsured medical bill (29%), a critical illness (26%) and funding a family member’s long-term care (23%). Over longer lifespans, these risks can compound and place growing pressure on family finances if they are not anticipated early. [...] KC Cheung, Chief Product Officer of Manulife Hong Kong and Macau, said: “People consistently underestimate three things: how long they will live, how quickly healthcare costs rise, and how expensive access to the best treatments can become. Longevity means we now need an entirely new model for retirement and wealth planning. [...] Longer lives also mean families need to make financial decisions together over a much longer horizon. Yet many wealthy families in Hong Kong have not fully brought the next generation into those conversations. More than half (53%) of respondents say they have not yet involved future heirs in wealth planning discussions, and 41% are not confident that the next generation will manage family wealth effectively – the highest level of concern among all surveyed locations.",
+        "raw_content": null,
+        "id": "604f4a-07"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/newsroom/retirement-survey-20200513.html",
+        "title": "Survey Finds Demand for Post-Retirement MPF | Manulife HK",
+        "score": 0.38001087,
+        "content": "For Immediate Release\n\nMay 13, 2020\n\nTSX/NYSE/PSE: MFC SEHK: 945\n\nHong Kong – New research by Manulife Hong Kong1 has revealed that around one-third of working people in Hong Kong are likely to invest their retirement savings – including accrued Mandatory Provident Fund (MPF) benefits – in stocks when they retire, exposing them to the risk of high volatility. Manulife’s findings underscore the lack of effective post-retirement solutions that offer retirees a regular, stable income stream. [...] Although they may be faced with insufficient savings for the retirement they had hoped for, more than half of the survey respondents indicated that they would not withdraw their MPF accrued benefits in a single lump sum when they retire, or they have yet to make their decision. [...] The top three features most welcomed by respondents were dividend payments (52%), a stable income after retirement (48%), and low risk (30%).",
+        "raw_content": null,
+        "id": "ec5993-08"
+      },
+      {
+        "url": "https://www.manulife.com/sg/about-us/news/manulife-asia-care-survey-hong-kong-public-keen-to-learn-more-about-long-covid",
+        "title": "Manulife Asia Care Survey: Hong Kong public keen to learn more about “Long COVID” as pandemic continues | Manulife",
+        "score": 0.34875605,
+        "content": "# Manulife Asia Care Survey: Hong Kong public keen to learn more about “Long COVID” as pandemic continues\nWhile the symptoms of “Long COVID” share some similarities with seasonal influenza, its potential long-term impact is not fully appreciated or understood by the majority of people in Hong Kong, with two thirds even confessing that they had not heard of it before the survey.\n\nAfter learning about “Long COVID” during the survey, 86% of respondents said it is now something they worry about, with 90% of respondents keen to learn more about it. [...] Hong Kongers’ assessment of their mental health has dipped a little, with 47% saying it was good compared to 49% in 2020. Yet, more than half (58%) said they have experienced some mental health issues in the past six months, such as significant tiredness, low energy or problems with sleeping (35%). [...] Isabella Lau, Chief Customer Officer of Manulife Hong Kong, said: “Manulife strives to foster better health and well-being for our customers and community, and we believe engaging in a more active lifestyle helps to achieve that goal. With our industry-leading health products and home-grown behavioural insurance platform, ManulifeMOVE, we encourage our customers to maintain an active and healthy lifestyle by rewarding every step they take.”",
+        "raw_content": null,
+        "id": "36b231-09"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/demo-business-review/test/manulife-hong-kong-garners-four-major-awards-at-imoney-insurance-excellence-awards.html",
+        "title": "Manulife Hong Kong garners four major awards at iMoney Insurance Excellence Awards",
+        "score": 0.337531,
+        "content": "Guy Mills, Chief Executive Officer of Manulife Hong Kong, said, “These awards are a testimony to our determination to do the right thing for our customers. We excel in the areas that are important to customers in Hong Kong — from MPF to critical illness protection and the claims experience. We will keep pushing limits to bring best-in-class products and services to our customers, helping make decisions easier and lives better.” [...] The longer MPF members stay with Manulife and the more MPF assets they maintain with Manulife, the better the privileged rates they may enjoy3.\n\nManulife provides customers with a holistic suite of protection solutions, including the newly released ManuLove Care – the winner of the “Best Critical Illness Insurance Product” award. [...] Launched in January 2018, this online claims service with easy access from any digital device and a no-fuss login radically simplifies and automates the claims process so that submissions can be completed in as little as one minute. About 40% of eligible customers are already using this web-based platform to submit claims. As measured by the Net Promoter Score (NPS), customer satisfaction for eClaims is 30 points higher than traditional paper-based claims.",
+        "raw_content": null,
+        "id": "58177e-10"
+      },
+      {
+        "url": "https://uk.trustpilot.com/review/www.manulife.ca?page=6",
+        "title": "Manulife Reviews | Read Customer Service Reviews of www.manulife.ca | 6 of 24",
+        "score": 0.3361131,
+        "content": "# Manulife Reviews 507\n## Review summary\nCustomers express widespread dissatisfaction with various facets of the company's services. People are particularly unhappy with the level of customer service they receive, and they feel that the service provided is generally subpar. Consumers also report negative experiences with claims processing, noting issues with response times and payment procedures. Many reviewers report that the time it takes to receive their money is excessively long. [...] Overall, reviewers suggest that there are significant shortcomings in the way the business handles its customer interactions and service delivery.\n\n### Based on these reviews\n\nWorst Benefts insurer! Go somewhere else! They don’t pay claims for weeks. Their website to submit is useless. The customer support says they will expedite your claim AND YOU STILL HAVE TO CALL AGA... See more [...] Demanding supporting documents with ever claim. They have covered this long term condition for over a year and several claims but demand the prescription one every claim or it will be denied. Not like... See more\n\nManulife. This insurance company does not care about its customers. They refuse to provide clear explanations, show no effort to understand claims, and completely ignore the human side of people’s sit... See more",
+        "raw_content": null,
+        "id": "fa8a1e-11"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/QYZz2idE00Q5",
+        "title": "Manulife Hong Kong and Macau",
+        "content": "# Manulife Hong Kong and Macau\nwww.manulife.com.hk\nLegal name: Manulife (International) Limited\nAlso known as: manulife, manulife hong kong\nIndustry: Financial Services\nHeadquarters: Hong Kong\nLinkedIn: www.linkedin.com/company/manulife-hong-kong-and-macau · 35,982 followers [...] Description: Manulife Hong Kong has been a trusted name for more than 125 years, while we have served the Macau market for three decades. Since our operations began in Asia in 1897, we have grown into one of the top-tier providers of financial services, offering a diverse range of protection and wealth products and services to over 2.6 million customers in Hong Kong and Macau. We are committed to helping make decisions easier and lives better for our customers. [...] \n## Products and services\n- Categories: insurance, finance/insurance, wealth management, pension, mandatory provident fund, retirement, protection, financial planning, medical, accident, life, health, personal insurance plans, financial services, life insurance",
+        "score": 0.334866416,
+        "raw_content": null,
+        "id": "f3ae2f-12"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/newsroom/manulife-wins-15th-straight-readers-digest-trusted-brand-awards.html",
+        "title": "Manulife wins 15th straight Reader’s Digest Trusted Brand Awards",
+        "score": 0.3098584,
+        "content": "For Immediate Release\n\nJuly 12, 2018\n\nHong Kong – Manulife’s unwavering commitment to providing customers best-in-class products and services has struck Gold in the Reader’s Digest Trusted Brand Awards’ Hong Kong insurance company category for the 15th consecutive year. It also notched up its seventh straight Gold in the provident fund category. [...] Guy Mills, Chief Executive Officer, Manulife Hong Kong, said, “Manulife has had a strong presence in Hong Kong for more than a century. Being named a trusted brand is a great compliment to our dedicated team of employees and professional advisors who work tirelessly to understand our customers’ needs and to provide them with tailor-made solutions. We would like to thank our customers and the general public who have cast their votes for us.” [...] The annual Reader’s Digest Trusted Brands Survey is one of the most representative consumer surveys in Asia. This year, around 8,000 consumers were polled across five key markets in the region including Hong Kong, Malaysia, the Philippines, Singapore and Taiwan. Respondents were asked to name their most trusted brands based on the criteria of trustworthiness and credibility, quality, value, understanding of customer needs, innovation and social responsibility.",
+        "raw_content": null,
+        "id": "5a01d9-13"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/hk-en-testing/hong-kong.html",
+        "title": "Hong Kong | Investment Choice / Fund Price | Manulife HK",
+        "score": 0.29007506,
+        "content": "• Investment involves risks and not all investment choices available under the Scheme or the DIS would be suitable for everyone. Investors should consider the risks associated with the constituent funds and the DIS before investing.\n\n• Investing in any of the constituent funds may be subject to various risks (including, but not limited to, country and region risk, concentration risk, risk of interest rate changes, counterparty risk, liquidity risk and general market risk). Investment according [...] the DIS beyond the age of 64). There is no assurance on investment returns and investors could suffer significant loss on their investments/accrued benefits. [...] • You should consider your own risk tolerance level and financial circumstances before making any investment choices. When, in your selection of constituent funds or the Default Investment Strategy (“DIS”), you are in doubt as to whether a certain constituent fund or the DIS is suitable",
+        "raw_content": null,
+        "id": "3f247f-14"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/NpEDzdbYcbFs",
+        "title": "Manulife",
+        "content": "# Manulife\nwww.manulife.com\nLegal name: Manulife Financial Corporation\nAlso known as: the manufacturers life insurance company\nIndustry: Insurance\nHeadquarters: Toronto, Ontario, Canada\nLinkedIn: www.linkedin.com/company/manulife-financial · 421,645 followers\n\nDescription: Manulife is a leading international financial services group that helps people make their decisions easier and lives better. [...] \n## Workforce\n- Employees on LinkedIn: 34,925\n- Company size: 10,001+ employees\n- Employee change: +1,678 yearly (+5.0%) · +193 quarterly · +36 monthly\n- By country: Canada 7,790, Philippines 4,245, Hong Kong 1,502, Indonesia 1,049, Singapore 519, Vietnam 507, United States 458, China 293\n- By department: Finance 3,937, Technical 2,179, Consulting 1,917, Other Department 1,617, Operations 1,331, General Management 1,147, Sales 1,108, Customer Service 830, HR 775, Project Management 592 [...] \n## Locations\n- Offices:\n  - 500 King St N, Waterloo, ON N2L, CA\n  - 223-231 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 25 Water St S, Kitchener, ON N2G 4Z4, CA\n  - 200 Bloor St E, Toronto, Ontario M4W, CA\n  - 250 Bloor St E, Toronto, ON M4W 1E6, CA\n  - 223 Wai Yip St, Kwun Tong, Hong Kong, HK\n  - 51 Bras Basah Rd, Singapore, Singapore 189554, SG\n  - Quezon Ave 1050, Quezon City, National Capital Region, PH\n  - Jalan Jenderal Sudirman, Lombok Barat, West Nusa Tenggara 83311, ID",
+        "score": 0.23765933840000003,
+        "raw_content": null,
+        "id": "67ec56-15"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/about/newsroom/manulife-hong-kong-reports-strong-growth-for-fourth-quarter-and-full-year-2017.html",
+        "title": "Robust Growth for Q4 and Full-Year 2017 | Manulife HK",
+        "score": 0.23722234,
+        "content": "“By focusing on the customer, listening to them proactively and using technology to enhance the customer experience, we have successfully launched new products and services that are meeting their needs and eliminating the pain points,” Mr. Mills said. “An example is the claimsimple.hk solution which was launched in early 2018 to allow customers to submit their medical claims online via their mobile devices within one minute. [...] We expect more innovative services will be introduced to the market in the future so that it becomes easier and simpler for our customers to buy and manage their insurance plans and enjoy a better experience.”\n\nAbout Manulife Hong Kong [...] Manulife Hong Kong offers a diverse range of protection and wealth products and services to individual and corporate customers via Manulife (International) Limited, Manulife Asset Management (Hong Kong) Limited and Manulife Provident Funds Trust Company Limited, which are members of the Manulife group of companies.\n\nAbout Manulife",
+        "raw_content": null,
+        "id": "e8cecd-16"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/newsroom/manulife-hong-kong-garners-a-slew-of-wins-at-two-industry-awards.html",
+        "title": "Manulife Hong Kong garners a slew of wins at two industry awards",
+        "score": 0.2359876,
+        "content": "Guy Mills, Chief Executive Officer at Manulife Hong Kong, said, “At Manulife, we understand that people have different needs at different life stages and we work hard to offer a full range of solutions to help them reach their goals. This makes it even more gratifying to see our innovation and customer focus recognized in these prestigious awards. We will keep striving to bring best-in-class products and services to different customer groups in Hong Kong.” [...] Manulife Hong Kong’s Bloomberg Businessweek Financial Institution Awards are:\n| Product | Category | Award |\n|---|---|---|\n| ManuLove Care | Product Innovation | Excellence |\n| ManuDelight Annuity Plan | Retirement Plan | Excelllence |\n| ManuLove Care | Critical Illness | Outstanding |\n| ManuDelight Annuity Plan | Annuity Plan | Outstanding | [...] \nAt the Metro Finance Greater Bay Area Insurance Awards, Manulife Hong Kong won the following accolades:\n| Product | Award |\n|---|---|\n| ManuDelight Annuity Plan | Outstanding Annuity Product Award |\n| Investment-linked product | Outstanding Investment-Linked Life Product Award |\n| Manulife First VHIS Flexi Plan | Outstanding Voluntary Health Insurance Scheme Award |",
+        "raw_content": null,
+        "id": "ba089e-17"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/individual/fund-price-test/hong-kong.html",
+        "title": "Hong Kong",
+        "score": 0.2220247,
+        "content": "The non-customer facing application is not part of Manulife’s core technology infrastructure. Our core services have not been affected and continue to operate as usual. No passwords, health records or banking information were compromised, and customers' policies and coverage remain unaffected. [...] We deeply regret any concern or inconvenience this incident may have caused. We take the protection of customer information very seriously and are taking appropriate measures to protect our customers and their information. \n\nCustomer Safety Guidance [...] • Past performance is not indicative of future performance",
+        "raw_content": null,
+        "id": "0c9226-18"
+      },
+      {
+        "url": "https://www.manulife.com.hk/en/corporations/about/newsroom/manulife-hong-kong-reports-record-high-results-for-fourth-quarter-and-full-year-2018.html",
+        "title": "Record-High Results for Q4 and Full-Year 2018 | Manulife HK",
+        "score": 0.2193375,
+        "content": "“Our agency force has also undergone remarkable growth, and we aim to expand it further to give customers the best professional support as they plan for their health, investment and retirement needs.” [...] In 2018, Manulife Hong Kong delivered a number of digital initiatives to enhance customer experience. Nearly half of the eligible medical claims are now submitted through its fast and simple eClaims solution. More than 65% of its agency force has used its electronic point of sales tools to assist customers in applying for their insurance policies. [...] The Company’s MPF business brought home prestigious awards for its market leadership, fund performance, investment capabilities and quality customer services, including those from Benchmark, Bloomberg Businessweek, iMoney and Hong Kong Call Centre Association. Further, Manulife’s eClaims solution and critical illness product ManuLove Care were both honoured with the inaugural Insurance Excellence Awards organized by iMoney.",
+        "raw_content": null,
+        "id": "2bb87a-19"
+      }
+    ],
+    "response_time": 1.21,
+    "usage": {
+      "credits": 1
+    },
+    "request_id": "9552d2e4-839d-486f-b985-b14ae2acae44"
+  }
+}
